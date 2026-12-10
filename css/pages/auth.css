@@ -1,0 +1,39 @@
+/* ==========================================================================
+   Page: Authentication (register.html, login.html)
+   ========================================================================== */
+
+.registration-container {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: #F7F1E5;
+}
+
+.registration-content {
+    display: grid;
+    background: fixed;
+    background-color: #2a251a;
+    color: #e2d7c0;
+    padding: 5px 10px;
+    font-size: 16px;
+    text-align: center;
+    position: relative;
+    max-width: 500px;
+    gap: 10px;
+}
+
+.title {
+    font-size: 2.2rem;
+    color: #3C3C3C;
+    margin-bottom: 10px;
+}
+
+.registration-image {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    max-width: 250px;
+    height: 100%;
+    max-height: 250px;
+}

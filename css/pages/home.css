@@ -1,0 +1,133 @@
+/* ==========================================================================
+   Page: Home (index.html)
+   ========================================================================== */
+
+/* Hero */
+.above-the-fold {
+    min-height: 100vh;
+    width: 100%;
+    background-image:
+        linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+        url("../../assets/images/hero/home-hero.jpg");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.text-box {
+    display: grid;
+    gap: 10px;
+    position: absolute;
+    text-align: center;
+    width: 90%;
+    color: #FAF7F2;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Recipe categories */
+.home-recipes {
+    color: #3C3C3C;
+    width: 85%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-size: large;
+}
+
+.home-recipes h2 {
+    font-size: 2.5rem;
+    text-decoration: underline;
+    color: #3C3C3C;
+}
+
+.row {
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.recipe-category {
+    color: #3C3C3C;
+    background-color: #D4B483;
+    border: #F7F1E5 2px solid;
+    border-radius: 10px;
+    font-style: oblique;
+    margin-bottom: 5%;
+    padding: 40px 15px;
+    flex-basis: 100%;
+    transition: 1s;
+}
+
+.recipe-category:hover {
+    transform: scale(1.1);
+    transition: 1s;
+}
+
+.recipe-category h3 {
+    font-size: 1.5rem;
+    color: #3C3C3C;
+    font-style: normal;
+    margin-bottom: 20px;
+    text-shadow: #af7a3c 1px 1px;
+}
+
+.recipe-category img {
+    width: 100%;
+    height: 100px;
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Text sections */
+.secondary-info {
+    color: #3C3C3C;
+    width: 85%;
+    margin: auto;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-size: large;
+}
+
+.main-text-right {
+    text-align: right;
+}
+
+.main-text-left {
+    text-align: left;
+}
+
+/* Testimonials */
+.testimonials {
+    color: #3C3C3C;
+    width: 85%;
+    margin: auto;
+    font-size: large;
+    padding-top: 50px;
+    padding-bottom: 100px;
+}
+
+.testimonial img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 20px;
+}
+
+/* Partners */
+.partners img {
+    width: 200px;
+    height: 100px;
+    margin: 20px;
+}
+
+/* Newsletter */
+.newsletter {
+    color: #3C3C3C;
+    text-align: center;
+}

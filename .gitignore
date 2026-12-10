@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# Dependencies & build output (if tooling is added later)
+node_modules/
+dist/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Secrets: API keys belong in a local config, never in the repo
+.env
+.env.*
+!.env.example
+js/config.local.js

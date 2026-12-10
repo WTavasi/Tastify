@@ -1,0 +1,67 @@
+/* ==========================================================================
+   Base: reset, typography, links, buttons, form controls
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, input {
+    font-family: 'Gill Sans', 'Trebuchet MS', sans-serif;
+}
+
+/* Links */
+a {
+    color: #F7F1E5;
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+a:hover {
+    color: #927039;
+    text-decoration: underline;
+    transition: color 0.3s;
+}
+
+/* Forms */
+form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.input-field {
+    padding: 5px 10px;
+    font-size: 16px;
+    width: 100%;
+    max-width: 380px;
+    height: 100%;
+    max-height: 50px;
+    display: grid;
+    position: relative;
+}
+
+/* Buttons */
+.button {
+    width: 250px;
+    background-color: #3C3C3C;
+    border: none;
+    outline: none;
+    height: 49px;
+    border-radius: 49px;
+    color: #eae4dd;
+    text-transform: uppercase;
+    font-weight: bolder;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #69482f;
+    transition: background-color 0.3s;
+}
