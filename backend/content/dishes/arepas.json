@@ -1,0 +1,108 @@
+{
+  "slug": "arepas",
+  "name": "Arepas",
+  "otherNames": ["Arepa"],
+  "summary": "Round maize cakes, crisp outside and soft inside, eaten plain, cheesy or split and stuffed.",
+  "facts": {
+    "cooked": "Browned in a pan, sometimes finished in the oven",
+    "tastes": "Toasted maize, salt, butter",
+    "servedWith": "Cheese, shredded meat, avocado or eggs"
+  },
+  "story": [
+    "People in what are now Colombia and Venezuela were making arepas long before Europeans arrived. Tools for grinding maize and the clay slabs used for cooking them turn up at archaeological sites. The name is related to erepa, a word for maize bread in the Cumanagoto language.",
+    "For most of that history the maize was soaked and ground at home. Precooked maize flour, developed in Venezuela in the 1950s, cut the work to a few minutes. Both countries hold the arepa dear, and each has many versions."
+  ],
+  "sources": [
+    {
+      "title": "Arepa, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arepa"
+    },
+    {
+      "title": "Arepas colombianas, My Colombian Recipes",
+      "url": "https://www.mycolombianrecipes.com/arepas-colombianas-everything-you-need-to-know/"
+    }
+  ],
+  "origins": ["colombia", "venezuela"],
+  "families": ["maize-and-cassava"],
+  "related": [
+    {
+      "slug": "ugali",
+      "why": "Maize flour and water again, stirred in a pot until firm instead of shaped and browned."
+    },
+    {
+      "slug": "gallo-pinto",
+      "why": "From nearby Central America, and just as welcome at breakfast."
+    }
+  ],
+  "photo": {
+    "file": "arepas",
+    "alt": "Three grilled arepas stacked on a grey plate, with a bowl of shredded beef behind",
+    "author": "Nano Erdozain",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/traditional-colombian-arepas-with-shredded-beef-29465176/",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Three-ingredient arepas",
+      "author": "Minimalist Baker",
+      "url": "https://minimalistbaker.com/how-to-make-arepas/",
+      "minutes": 30,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Stir the flour into warm salted water until it forms a soft dough that does not stick, then rest it for five minutes. Shape it into rounds, brown them in a pan and finish them in the oven.",
+      "ingredients": [
+        ["480 ml", "warm water"],
+        ["1 heaped tsp", "sea salt"],
+        ["about 300 g", "masarepa"],
+        ["1 tbsp", "cooking oil"]
+      ]
+    },
+    {
+      "title": "Colombian cheese arepas",
+      "author": "Laylita’s Recipes",
+      "url": "https://www.laylita.com/recipes/colombian-cheese-arepas/",
+      "minutes": 20,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegetarian", "gluten-free"],
+      "summary": "Work grated cheese into the dough and divide it into balls. Press a slice of mozzarella into each one, seal it in, then cook the arepas in butter for about five minutes a side.",
+      "ingredients": [
+        ["350 ml", "milk or warm water"],
+        ["250 g", "masarepa"],
+        ["1 tsp", "sugar"],
+        ["125 g", "mozzarella, grated"],
+        ["70 g", "costeño cheese, grated"],
+        ["125 g", "mozzarella, sliced"],
+        ["1 tsp", "butter or oil"]
+      ]
+    },
+    {
+      "title": "Chicken and avocado arepas",
+      "author": "Yasmin Newman, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/chicken-avocado-arepas/qlf10h1ba",
+      "minutes": 40,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Fry thick rounds of dough until crisp, then bake them until they sound hollow. Slit each one while it is warm and fill it with chicken, mashed avocado, lime and chilli.",
+      "ingredients": [
+        ["500 ml", "warm water"],
+        ["2 tsp", "sea salt"],
+        ["310 g", "masarepa"],
+        ["1 tbsp", "vegetable oil"],
+        ["1 large", "avocado"],
+        ["Juice of 1", "lime, plus wedges to serve"],
+        ["60 g", "mayonnaise"],
+        ["250 g", "poached chicken, shredded"],
+        ["½ small", "onion, finely chopped"],
+        ["A handful", "fresh coriander, chopped"],
+        ["½", "jalapeño chilli, finely chopped"]
+      ]
+    }
+  ],
+  "variations": []
+}

@@ -7,7 +7,7 @@ import { createSearch, IDEAS } from '../src/search/index.js';
 // These run on the real catalogue, and hold however many dishes it has.
 const catalogue = openCatalogue('build/catalogue.db');
 const search = createSearch(catalogue);
-const names = (q) => search.find({ q }).data.map((dish) => dish.name);
+const names = (q) => search.find({ q, pageSize: 100 }).data.map((dish) => dish.name);
 
 let server, base;
 before(async () => {
@@ -41,6 +41,12 @@ test('every dish can be found by its name and its other names', () => {
     const { name, otherNames } = catalogue.getDish(slug);
     for (const each of [name, ...otherNames]) assert.ok(names(each).includes(name), each);
   }
+});
+
+test('a dish name wins over the ingredients inside it, even half typed', () => {
+  assert.equal(names('rice and peas')[0], 'Rice and peas');
+  assert.equal(names('rice and pe')[0], 'Rice and peas');
+  assert.ok(names('rice, peas').includes('Paella'), 'a list still means ingredients');
 });
 
 test('a vegan recipe also suits vegetarians, pescatarians and people avoiding dairy', () => {

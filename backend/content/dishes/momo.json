@@ -1,0 +1,122 @@
+{
+  "slug": "momo",
+  "name": "Momo",
+  "otherNames": ["Momos", "Momocha"],
+  "summary": "Steamed, pleated dumplings from the Himalayas, always with a bright, hot sauce on the side.",
+  "facts": {
+    "cooked": "Steamed",
+    "tastes": "Ginger, garlic, coriander, cumin",
+    "servedWith": "Achar, a tomato and chilli dip"
+  },
+  "story": [
+    "Momo are eaten across Nepal, Tibet, Bhutan and northern India. Nobody has settled whether they travelled from Tibet to the Kathmandu Valley or the other way. One common account credits Newar merchants from the valley, who traded in Tibet.",
+    "Tibetan momo were traditionally filled with meat such as beef or mutton. In Nepal the filling took on cumin, turmeric and coriander, and chef Suraj Pradhan says it is these spices that set them apart from other dumplings."
+  ],
+  "sources": [
+    {
+      "title": "Momo: the Nepali style Tibetan dumpling, SBS Nepali",
+      "url": "https://www.sbs.com.au/language/nepali/en/article/momo-the-nepali-style-tibetan-dumpling-that-all-australians-need-to-know-about/gmy8g3adw"
+    },
+    {
+      "title": "Momo, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Momo_(food)"
+    }
+  ],
+  "origins": ["nepal"],
+  "families": ["stuffed-doughs"],
+  "related": [
+    {
+      "slug": "pierogi",
+      "why": "Europe’s answer to the filled dumpling: boiled, mild and topped with fried onions."
+    }
+  ],
+  "photo": {
+    "file": "momo",
+    "alt": "Ten pleated momo arranged around a small bowl of yellow dipping sauce on a white plate",
+    "author": "Laxman Khadka",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/dumplings-on-plate-20780686/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Nepali chicken momo",
+      "author": "Suraj Pradhan, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/nepali-chicken-dumplings-momo/j6gsx3t89",
+      "minutes": 75,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Simmer tomatoes with garlic, ginger and fenugreek, then blend them into a dip. Mix the spiced chicken filling and let it rest. Pleat it into ready-made wrappers and steam for eight to ten minutes.",
+      "ingredients": [
+        ["500 g", "chicken thigh mince"],
+        ["½", "red onion, finely chopped"],
+        ["2 handfuls", "fresh coriander, chopped"],
+        ["4 tsp each", "ginger and garlic, minced"],
+        ["½ tsp", "ground coriander"],
+        ["¼ tsp each", "turmeric and ground cumin"],
+        ["1", "long green chilli"],
+        ["2 tbsp", "vegetable oil"],
+        ["60", "round wonton wrappers"],
+        ["1 tbsp", "mustard oil"],
+        ["¼ tsp", "fenugreek seeds"],
+        ["1", "dried red chilli"],
+        ["1 pinch", "jimbu, a Himalayan herb"],
+        ["500 g", "ripe tomatoes"],
+        ["1 pinch", "ground Sichuan pepper"]
+      ]
+    },
+    {
+      "title": "Vegetable momos",
+      "author": "Romy Gill, Great British Chefs",
+      "url": "https://www.greatbritishchefs.com/recipes/momos-recipe",
+      "minutes": 140,
+      "serves": "Makes about 30",
+      "difficulty": "Medium",
+      "diets": ["vegan"],
+      "summary": "Knead a simple dough and rest it. Stir together finely grated vegetables and chilli for the filling. Roll the dough into thin rounds, pinch them closed and steam until they look slightly see-through.",
+      "ingredients": [
+        ["300 g", "plain or atta flour"],
+        ["200 ml", "water"],
+        ["2 tsp", "sunflower oil"],
+        ["30 g", "white cabbage, finely grated"],
+        ["30 g", "carrots, finely grated"],
+        ["30 g", "potatoes, finely grated"],
+        ["20 g", "onion, finely chopped"],
+        ["20 g", "spinach, finely chopped"],
+        ["1", "green chilli"],
+        ["1 tsp", "ground coriander"],
+        ["1 tsp", "salt"]
+      ]
+    },
+    {
+      "title": "Nepalese chicken momos",
+      "author": "Anjum Anand, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/nepalese-chicken-momos/2c1lmtddd",
+      "minutes": 70,
+      "serves": "Makes 20",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Make a soft flour and water dough, roll it into small rounds and gather them around a spiced chicken and carrot filling. Steam, and serve with a sauce of blackened tomatoes and chilli.",
+      "ingredients": [
+        ["100 g", "plain flour"],
+        ["1 tbsp", "vegetable oil"],
+        ["200 g", "chicken mince"],
+        ["½", "onion, finely chopped"],
+        ["4 cloves", "garlic"],
+        ["25 g", "ginger"],
+        ["60 g", "carrot, finely grated"],
+        ["A handful", "fresh coriander, chopped"],
+        ["¾ tsp", "garam masala"],
+        ["¾ tsp", "ground cumin"],
+        ["½ tsp", "black pepper"],
+        ["1 large", "red chilli"],
+        ["2 large", "tomatoes"],
+        ["⅓ tsp", "red wine vinegar"],
+        ["1 pinch", "sugar"]
+      ]
+    }
+  ],
+  "variations": []
+}

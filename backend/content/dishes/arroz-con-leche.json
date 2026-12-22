@@ -1,0 +1,89 @@
+{
+  "slug": "arroz-con-leche",
+  "name": "Arroz con leche",
+  "otherNames": ["Spanish rice pudding"],
+  "summary": "Spanish rice pudding stirred for hours until creamy, with lemon, cinnamon and sometimes a caramel crust.",
+  "facts": {
+    "cooked": "Stirred slowly in milk",
+    "tastes": "Cinnamon, lemon peel, milk",
+    "servedWith": "Ground cinnamon or burnt sugar"
+  },
+  "story": [
+    "Rice pudding is made all over Spain and Latin America, and Asturias, in Spain’s green dairy country, is especially proud of its own. The rice cooks for so long that the grains almost melt.",
+    "There, the top is often dusted with sugar and burnt to a thin, crackling crust. Elsewhere a dusting of cinnamon is more usual."
+  ],
+  "sources": [
+    {
+      "title": "Rice pudding from Asturias, spain.info",
+      "url": "https://www.spain.info/en/recipe/rice-pudding/"
+    },
+    {
+      "title": "Asturian rice pudding, Asturias.com",
+      "url": "https://en.asturias.com/receta-arroz-con-leche/"
+    }
+  ],
+  "origins": ["spain"],
+  "families": ["rice-puddings"],
+  "related": [
+    {
+      "slug": "kheer",
+      "why": "Rice and milk again, cooked down with cardamom, saffron and nuts."
+    },
+    {
+      "slug": "paella",
+      "why": "Spain’s most famous rice, and the opposite approach: once the rice is in, nobody stirs."
+    }
+  ],
+  "photo": {
+    "file": "arroz-con-leche",
+    "alt": "Arroz con leche dusted with cinnamon in a brown clay dish, with a piece of lemon peel",
+    "author": "Francesc Fort",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Taverna_Basca_Che_-_Arroz_con_Leche.jpg",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Rice pudding from Asturias",
+      "author": "spain.info",
+      "url": "https://www.spain.info/en/recipe/rice-pudding/",
+      "minutes": 150,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegetarian", "gluten-free"],
+      "summary": "Simmer the rice in water until nearly dry, then add hot milk infused with cinnamon and lemon rind. Cook for an hour, stir in butter and cook for another. Finish with sugar, caramelised on top.",
+      "ingredients": [
+        ["150 g", "rice"],
+        ["100 g", "butter"],
+        ["150 g", "sugar"],
+        ["2 litres", "milk"],
+        ["Rind of ½", "lemon"],
+        ["1 stick", "cinnamon"],
+        ["A little", "vanilla"]
+      ]
+    },
+    {
+      "title": "Casa Gerardo’s arroz con leche",
+      "author": "Casa Gerardo, on Explore Parts Unknown",
+      "url": "https://www.explorepartsunknown.com/asturias/recipe-arroz-con-leche/",
+      "timeNote": "The source does not give a time",
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["vegetarian", "gluten-free"],
+      "summary": "Cook the rice with cinnamon and vanilla until almost a paste. Add it to boiled milk and stir until thick, then work in the butter a little at a time. Sweeten, cool, and caramelise sugar on top.",
+      "ingredients": [
+        ["about 185 g", "rice"],
+        ["240 ml", "water"],
+        ["5", "cinnamon sticks"],
+        ["1", "vanilla pod"],
+        ["1.2 litres", "milk"],
+        ["4 tbsp", "butter"],
+        ["½ tsp", "salt"],
+        ["200 g", "sugar"]
+      ]
+    }
+  ],
+  "variations": []
+}

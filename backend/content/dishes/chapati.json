@@ -1,0 +1,119 @@
+{
+  "slug": "chapati",
+  "name": "Chapati",
+  "otherNames": ["Chapatti", "Roti", "Phulka"],
+  "summary": "Thin, soft wheat flatbread cooked on a hot pan, and torn by hand to scoop up whatever is beside it.",
+  "facts": {
+    "cooked": "Cooked on a flat griddle, called a tava, or a frying pan",
+    "tastes": "Toasted wheat, sometimes ghee",
+    "servedWith": "Dal, curry, beans, stew or tea"
+  },
+  "story": [
+    "Chapati comes from the Indian subcontinent, where it is made from atta, a finely ground wholemeal wheat flour, and water. There is no yeast. A hot pan cooks it, and steam trapped inside puffs it up. In much of the region it is simply called roti.",
+    "Trade and migration, including Indian workers brought to build the railway, carried it to East Africa. There it became a bread of its own: usually white flour, with fat in the dough and more in the pan, and often coiled before rolling so that it cooks in soft layers."
+  ],
+  "sources": [
+    {
+      "title": "Chapati, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chapati"
+    },
+    {
+      "title": "Soft chapati, We Eat At Last",
+      "url": "https://weeatatlast.com/soft-chapati-recipe/"
+    }
+  ],
+  "origins": ["india", "pakistan", "kenya", "tanzania", "uganda"],
+  "families": ["flatbreads"],
+  "related": [
+    {
+      "slug": "naan",
+      "why": "The softer, thicker bread from the same table, puffed up by yeast or baking powder."
+    },
+    {
+      "slug": "mshikaki",
+      "why": "Grilled skewers from the East African coast that chapati is good at wrapping."
+    }
+  ],
+  "photo": {
+    "file": "chapati",
+    "alt": "A round wholewheat chapati with brown spots in a paper-lined basket, with more chapati and red onion behind",
+    "author": "Rathaphon Nanthapreecha",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/fresh-flatbread-in-baskets-12427834/",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Chapatis",
+      "author": "Asma Khan, Great British Chefs",
+      "url": "https://www.greatbritishchefs.com/recipes/chapati-recipe",
+      "variation": "roti",
+      "minutes": 45,
+      "serves": "Makes 6",
+      "difficulty": "Easy",
+      "diets": ["vegan"],
+      "summary": "Knead flour, salt and water into a soft dough and rest it for half an hour. Roll into thin rounds and cook in a hot pan, pressing the edges with a cloth so they puff up.",
+      "ingredients": [
+        ["225 g", "atta or wholemeal flour"],
+        ["1/4 tsp", "salt"],
+        ["150 ml", "cold water"]
+      ]
+    },
+    {
+      "title": "Roti",
+      "author": "Cook With Manali",
+      "url": "https://www.cookwithmanali.com/roti-recipe/",
+      "variation": "roti",
+      "timeNote": "25 minutes, plus 20 to 30 minutes to rest",
+      "serves": "Makes 12",
+      "difficulty": "Easy",
+      "diets": ["vegetarian"],
+      "summary": "Add water to the flour a little at a time and knead until smooth. Rest it under a damp cloth, roll into thin rounds, cook on a hot pan and brush with ghee.",
+      "ingredients": [
+        ["270 g", "atta flour, plus more for rolling"],
+        ["about 195 ml", "water"],
+        ["1 to 2 tsp, optional", "oil"],
+        ["To brush", "ghee"]
+      ]
+    },
+    {
+      "title": "Soft layered chapati",
+      "author": "We Eat At Last",
+      "url": "https://weeatatlast.com/soft-chapati-recipe/",
+      "video": "1VJKBMLnKQo",
+      "variation": "za-ngozi",
+      "minutes": 85,
+      "serves": "Makes 10",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Knead fat into the dough and rest it. Roll out each piece, brush it with ghee, roll it into a rope and coil it up. Rest again, roll flat and fry with a little more ghee until spotted brown.",
+      "ingredients": [
+        ["about 625 g", "plain flour"],
+        ["1 tbsp", "salt"],
+        ["1 tbsp, optional", "sugar"],
+        ["650 ml", "water"],
+        ["210 ml in all", "ghee or cooking oil"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "roti",
+      "name": "Roti",
+      "place": "South Asia",
+      "cooked": "On a dry, hot griddle until it puffs",
+      "tastes": "Nutty wholemeal wheat",
+      "difference": "Wholemeal flour and water, with little or no fat in the dough."
+    },
+    {
+      "slug": "za-ngozi",
+      "name": "Chapati za ngozi",
+      "place": "East Africa",
+      "cooked": "Coiled, rolled flat and fried in a little fat",
+      "tastes": "Rich, mild and slightly flaky",
+      "difference": "White flour, and layers made by oiling and coiling the dough."
+    }
+  ]
+}

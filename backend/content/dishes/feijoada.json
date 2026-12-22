@@ -20,14 +20,19 @@
   ],
   "origins": ["brazil"],
   "families": [],
-  "related": [],
+  "related": [
+    {
+      "slug": "gallo-pinto",
+      "why": "Black beans again, this time fried into the rice instead of served beside it."
+    }
+  ],
   "photo": {
     "file": "feijoada",
-    "alt": "Feijoada with sausage and other meats on a plate with rice, toasted cassava flour, shredded greens and orange, seen from above",
-    "author": "Beatriz Haiana",
+    "alt": "A clay pot of feijoada, black beans topped with sliced smoked sausage, seen from directly above",
+    "author": "José Roberto Oliveira",
     "licence": "Pexels Licence",
     "licenceUrl": "https://www.pexels.com/license/",
-    "source": "https://www.pexels.com/photo/traditional-brazilian-feijoada-with-sides-34234277/",
+    "source": "https://www.pexels.com/photo/traditional-brazilian-feijoada-with-rice-and-sides-34195321/",
     "changes": "Cropped"
   },
   "variations": [],

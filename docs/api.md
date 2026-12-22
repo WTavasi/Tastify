@@ -5,7 +5,7 @@ The API is read-only, returns JSON and lives under `/api/v1`. Try it at <http://
 | Request | Returns |
 | --- | --- |
 | `GET /dishes` | A page of dishes, filtered as below |
-| `GET /dishes/:slug` | One dish with its variations, recipes, photo and related dishes |
+| `GET /dishes/:slug` | One dish with its variations, recipes, photo and `related` dishes, each with the reason (`why`) it is suggested |
 | `GET /suggestions?q=` | Grouped search suggestions |
 | `GET /regions` | All regions |
 | `GET /regions/:slug` | One region with its countries and dishes |

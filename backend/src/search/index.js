@@ -21,7 +21,15 @@ export function createSearch(catalogue) {
     ...catalogue.diets,
   ]);
   const ingredientName = (slug) => catalogue.ingredients.find((item) => item.slug === slug).name;
-  const read = (q) => readQuery(q, { findIngredients, isIndexed: catalogue.isIndexed });
+  const dishNames = catalogue.dishNames().map((name) => wordsIn(name).join(' '));
+  /** True for a whole name, or for enough of a long one to know which dish is being typed. */
+  const isDishName = (text) => {
+    const words = wordsIn(text);
+    const typed = words.join(' ');
+    const partial = words.length > 2 && words.at(-1).length > 1;
+    return dishNames.some((name) => name === typed || (partial && name.startsWith(typed)));
+  };
+  const read = (q) => readQuery(q, { findIngredients, isDishName, isIndexed: catalogue.isIndexed });
 
   /** Combines what was typed with what was chosen, keeping the stricter time limit. */
   const combine = (query, { diets = [], maxMinutes, ...filters }) => ({

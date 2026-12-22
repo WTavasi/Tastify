@@ -24,7 +24,12 @@
   ],
   "origins": ["australia", "new-zealand"],
   "families": [],
-  "related": [],
+  "related": [
+    {
+      "slug": "arroz-con-leche",
+      "why": "Another cream-coloured pudding, but soft and spoonable, with lemon and cinnamon."
+    }
+  ],
   "photo": {
     "file": "pavlova",
     "alt": "Pavlova topped with blueberries, blackberries and other fruit on a white plate, seen from above",

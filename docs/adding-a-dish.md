@@ -2,6 +2,7 @@
 
 1. Copy a file in `backend/content/dishes/` and give it the dish's address as its name, such as `pilau.json`.
 2. Fill in the dish, its story and sources, its variations and at least two recipes.
+   - `related` holds dishes you would suggest yourself, each with a `why`. "You may like" fills up to four from shared families, places and ingredients.
 3. Add its photo to `frontend/public/images/dishes/` as WebP files. The homepage stall uses the wide ones, cropped close to the food.
    - Follow [Food images](../DESIGN.md#food-images): from above wherever possible, and compared with others first.
    - If the best photo is not from above, add `"fromAbove": false` to it. Homepage stalls then prefer another dish.

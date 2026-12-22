@@ -1,0 +1,110 @@
+{
+  "slug": "samosa",
+  "name": "Samosa",
+  "otherNames": ["Singara", "Shingara", "Sambusa"],
+  "summary": "Crisp fried pastry folded around spiced potato and peas, or minced meat, and dipped in chutney.",
+  "facts": {
+    "cooked": "Filled, sealed and deep-fried",
+    "tastes": "Cumin, ginger, green chilli, crisp pastry",
+    "servedWith": "Mint and tamarind chutneys, and tea"
+  },
+  "story": [
+    "The samosa’s ancestors are Persian and Central Asian. Pastries called sanbusak appear in Arabic cookbooks from the 10th century, and the name goes back to a Middle Persian word for a triangular pastry.",
+    "It reached India with cooks who worked for the Delhi sultans. Around 1300 the poet Amir Khusrau wrote of nobles eating one filled with meat and onion. The potato came much later, from the Americas, and is now the best-known filling. Relatives are still eaten from North Africa to Bangladesh."
+  ],
+  "sources": [
+    {
+      "title": "Samosa, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samosa"
+    },
+    {
+      "title": "Nasir Shah’s Book of Delights, Middle East Eye",
+      "url": "https://www.middleeasteye.net/discover/india-pakistan-book-of-delights-nasir-shah-food-cuisine"
+    }
+  ],
+  "origins": ["india", "pakistan"],
+  "families": ["stuffed-doughs"],
+  "related": [
+    {
+      "slug": "momo",
+      "why": "A stuffed parcel from the Himalayas, steamed instead of fried."
+    },
+    {
+      "slug": "pierogi",
+      "why": "Potato in dough again, boiled and served with fried onions."
+    }
+  ],
+  "photo": {
+    "file": "samosa",
+    "alt": "Six golden samosas on a round white plate with small pots of green and tamarind chutney, seen from directly above",
+    "author": "I Own My Food Art",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/crunchy-samosa-over-a-ceramic-plate-9027521/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Punjabi potato samosa",
+      "author": "Swasthi’s Recipes",
+      "url": "https://www.indianhealthyrecipes.com/samosa-recipe-make-samosa/",
+      "video": "2oqMLr6bsqs",
+      "minutes": 55,
+      "serves": "Makes 10",
+      "difficulty": "Medium",
+      "diets": ["vegan"],
+      "summary": "Rub oil into the flour until it looks like breadcrumbs, then make a stiff dough. Fry the spices, peas and potato. Fill cones of dough, seal them and fry slowly on a low heat.",
+      "ingredients": [
+        ["250 g", "plain flour"],
+        ["60 ml, plus 1 tbsp and more for frying", "oil"],
+        ["90 ml", "water"],
+        ["3/4 tsp", "ajwain seeds"],
+        ["1 1/4 tsp in all", "salt"],
+        ["500 g", "potatoes"],
+        ["A handful", "green peas"],
+        ["1 tbsp", "ginger"],
+        ["1 to 2, optional", "green chillies"],
+        ["1 pinch, optional", "asafoetida"],
+        ["4 tbsp", "chopped coriander"],
+        ["1 tsp", "lemon juice"],
+        ["3/4 tsp", "cumin seeds"],
+        ["3/4 to 1 tsp", "garam masala"],
+        ["3/4 tsp", "chilli powder"],
+        ["1/2 tsp", "ground cumin"],
+        ["1/2 tsp, optional", "ground fennel seeds"]
+      ]
+    },
+    {
+      "title": "Samosa",
+      "author": "RecipeTin Eats",
+      "url": "https://www.recipetineats.com/samosa-recipe/",
+      "timeNote": "45 minutes, plus resting and cooling",
+      "serves": "Makes 12",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Work ghee into the flour for a flaky crust. Fill with roughly mashed potato, peas and fried spices, then fry twice: once gently to cook the pastry, and again hotter for colour.",
+      "ingredients": [
+        ["about 225 g", "plain flour"],
+        ["1 tsp", "ajwain seeds"],
+        ["1 1/2 tsp in all", "salt"],
+        ["4 tbsp", "ghee"],
+        ["6 tbsp", "cold water"],
+        ["500 g", "potatoes"],
+        ["2 tbsp, plus at least 1 litre for frying", "vegetable oil"],
+        ["1 tsp", "cumin seeds"],
+        ["1/4 tsp", "black mustard seeds"],
+        ["1/2 tsp", "coriander seeds"],
+        ["1 tbsp", "ginger"],
+        ["1 tbsp", "green chilli"],
+        ["A handful", "green peas"],
+        ["1 tsp", "garam masala"],
+        ["1/4 tsp", "amchur"],
+        ["1/2 tsp", "asafoetida"],
+        ["1/4 tsp", "ground cumin"],
+        ["1/2 tsp", "turmeric"],
+        ["2 tbsp", "chopped coriander"]
+      ]
+    }
+  ],
+  "variations": []
+}

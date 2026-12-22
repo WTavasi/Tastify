@@ -9,7 +9,7 @@
 | Region | `/regions/africa` | Its countries and dishes |
 | Country | `/countries/kenya` | Its dishes |
 | Families | `/families`, `/families/rice` | What the dishes share, compared side by side |
-| Dish | `/dishes/jollof-rice` | Story, variations, recipes, videos and related dishes |
+| Dish | `/dishes/jollof-rice` | Story, variations, recipes, videos and "You may like" |
 | Favourites | `/favourites` | Dishes saved in this browser |
 | Surprise me | `/surprise` | Opens a dish chosen at random |
 | Search results | `/dishes` | Matches, close matches, filters and sorting |
@@ -21,6 +21,10 @@
 ![The homepage stalls, with South Asia open in the middle](images/home.jpg)
 
 The homepage stalls move slowly past. Each one opens as it reaches the middle and shows a line about its dish. They slow to a stop when pointed at, and can be dragged, swiped, stepped through or paused. They start paused for people who ask their device for less motion.
+
+## You may like
+
+Every dish page ends with other dishes to try, each with the reason. Dishes we picked by hand come first. The rest are found from what two dishes share: a family, a country or region, or less common ingredients, such as saffron. Nothing about the visitor is used.
 
 ## Search
 

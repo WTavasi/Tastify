@@ -1,0 +1,107 @@
+{
+  "slug": "mshikaki",
+  "name": "Mshikaki",
+  "otherNames": ["Mishkaki", "Mshakiki"],
+  "summary": "Marinated cubes of beef, goat or chicken, grilled over charcoal and sold on the street after dark.",
+  "facts": {
+    "cooked": "Marinated, then grilled over charcoal",
+    "tastes": "Garlic, chilli, lemon, smoke",
+    "servedWith": "Chips, chapati, kachumbari salad and tamarind sauce"
+  },
+  "story": [
+    "Mshikaki is street food from the coasts of Kenya and Tanzania and the islands of Zanzibar. Cubes of meat are marinated in spices and something sour, then threaded onto wooden sticks and cooked over very hot charcoal. In Tanzania it is often spelt mishkaki.",
+    "One account traces it to Oman, whose sultans ruled this coast from 1698 and where kebabs are called mishkak. Others say it began in the Comoros. South Asian traders and settlers added spices of their own."
+  ],
+  "sources": [
+    {
+      "title": "The joy of mishkaki, Hyphen",
+      "url": "https://hyphenonline.com/2024/09/24/mishkaki-kebab-street-food-london/"
+    },
+    {
+      "title": "Mshakiki steak kabobs, Tasting Table",
+      "url": "https://www.tastingtable.com/1360409/mshakiki-tender-steak-cube-comorian-africa/"
+    },
+    {
+      "title": "Homemade beef mshikaki, The Star",
+      "url": "https://www.the-star.co.ke/sasa/food/2022-03-07-lets-make-some-homemade-beef-mshikaki"
+    }
+  ],
+  "origins": ["kenya", "tanzania"],
+  "families": ["skewers"],
+  "related": [
+    {
+      "slug": "suya",
+      "why": "West Africa’s skewer, with a dry peanut rub instead of a wet marinade."
+    },
+    {
+      "slug": "chapati",
+      "why": "The bread to wrap it in."
+    },
+    {
+      "slug": "pilau",
+      "why": "Spiced rice from the same coast."
+    }
+  ],
+  "photo": {
+    "file": "mshikaki",
+    "alt": "Skewers of grilled mshikaki and chips on a white plate, beside a plate of onion and tomato kachumbari with lime, seen from above",
+    "author": "Zizounyc",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mishkaki,_Chipsi_and_Traditional_Kachumbari_(E-African_Salsa).jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Mishkaki",
+      "author": "We Eat At Last",
+      "url": "https://weeatatlast.com/mishkaki-recipe-mshakiki/",
+      "minutes": 150,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free", "gluten-free"],
+      "summary": "Marinate cubes of steak, onion and pepper in lemon, garlic and spices for at least two hours. Thread them in turn onto skewers and grill, basting with oil as they cook.",
+      "ingredients": [
+        ["4, about 250 g each", "beef rump steaks"],
+        ["1 small", "lemon, juiced"],
+        ["1 tsp", "salt"],
+        ["1 1/2 tsp", "black pepper"],
+        ["1 tsp", "cumin"],
+        ["1/2 tsp", "turmeric"],
+        ["1/2 tsp", "chilli flakes"],
+        ["6 cloves", "garlic, crushed"],
+        ["1", "onion, in chunks"],
+        ["1", "red pepper, in chunks"],
+        ["6 tbsp", "olive oil"],
+        ["2 tbsp, for the grill", "cooking oil"]
+      ]
+    },
+    {
+      "title": "Tanzanian skewers with tomato and onion sauce",
+      "author": "Schwartz",
+      "url": "https://www.schwartz.co.uk/blogs/recipes/tanzanian-bbq-skewers-with-tomato-onion-sauce",
+      "timeNote": "1 hour 5 minutes, plus 1 hour to marinate",
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Green papaya in the marinade softens the beef. While it soaks, simmer tomatoes, onion and tamarind into a sharp sauce. Grill the skewers for a few minutes a side.",
+      "ingredients": [
+        ["450 g", "beef steak, cubed"],
+        ["50 g", "green papaya"],
+        ["6", "plum tomatoes"],
+        ["2", "lemons, juiced"],
+        ["1", "onion"],
+        ["3 tbsp", "vegetable oil"],
+        ["1 tsp", "mild curry powder"],
+        ["1/2 tsp", "garlic powder"],
+        ["1/4 tsp", "cayenne pepper"],
+        ["1/4 tsp", "ground ginger"],
+        ["2 tbsp", "tamarind paste"],
+        ["1 tbsp", "honey"],
+        ["125 ml", "water"],
+        ["3/4 tsp", "sea salt"]
+      ]
+    }
+  ],
+  "variations": []
+}

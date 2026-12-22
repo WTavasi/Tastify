@@ -1,0 +1,93 @@
+{
+  "slug": "satay",
+  "name": "Satay",
+  "otherNames": ["Sate"],
+  "summary": "Small pieces of marinated meat on bamboo sticks, grilled over charcoal and dipped in peanut sauce.",
+  "facts": {
+    "cooked": "Grilled over charcoal",
+    "tastes": "Sweet soy, peanut, chilli, smoke",
+    "servedWith": "Peanut sauce, rice cakes and cucumber"
+  },
+  "story": [
+    "Satay grew up in the port cities of Java, Sumatra and the Malay Peninsula, where trade brought cooks together. Its history is usually told as a mix: kebabs carried by Muslim traders, South Asian ways with spice, and local ingredients such as peanuts, lemongrass and turmeric.",
+    "Indonesia and Malaysia both count it as a national dish, and it is just as at home in Singapore, Thailand and Brunei. In Indonesia, sate ayam Madura, chicken with peanut and sweet soy sauce, is what many people picture first."
+  ],
+  "sources": [
+    {
+      "title": "Satay, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Satay"
+    },
+    {
+      "title": "Sate ayam Madura, Daily Cooking Quest",
+      "url": "https://dailycookingquest.com/sate-ayam-madura-chicken-satay-with-peanut-sauce.html"
+    }
+  ],
+  "origins": ["indonesia", "malaysia"],
+  "families": ["skewers"],
+  "related": [
+    {
+      "slug": "suya",
+      "why": "Skewers and peanuts meet again in Nigeria, where the peanut is a dry spice rub and not a sauce."
+    }
+  ],
+  "photo": {
+    "file": "satay",
+    "alt": "Yellow chicken satay skewers around a bowl of peanut sauce, with cucumber, red onion and chilli on a white plate",
+    "author": "Markus Winkler",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/close-up-of-satay-with-sauce-and-salad-on-a-plate-19792082/",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Sate ayam Madura",
+      "author": "Anita Jacobson, Daily Cooking Quest",
+      "url": "https://dailycookingquest.com/sate-ayam-madura-chicken-satay-with-peanut-sauce.html",
+      "minutes": 60,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Grind peanuts, candlenuts and chillies, then simmer them into a thick sauce with palm sugar. Marinate the chicken in some of it with sweet soy sauce, thread onto skewers and grill until lightly charred.",
+      "ingredients": [
+        ["250 g", "roasted peanuts"],
+        ["3", "candlenuts"],
+        ["6", "red chillies"],
+        ["4 tbsp", "palm sugar"],
+        ["2½ tsp", "salt"],
+        ["600 ml", "water"],
+        ["600 g", "boneless chicken thighs, cubed"],
+        ["4 tbsp", "sweet soy sauce, plus extra to serve"],
+        ["2 tsp", "cooking oil"],
+        ["To serve", "lime wedges and fried shallots"]
+      ]
+    },
+    {
+      "title": "Satay chicken with peanut sauce",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/satay-chicken-with-peanut-sauce/",
+      "minutes": 35,
+      "serves": "Makes 12 to 14",
+      "difficulty": "Easy",
+      "diets": [],
+      "summary": "Brush the skewers with sweet soy sauce and melted butter, then grill or pan-fry them. For the sauce, soften onion, garlic and chilli, simmer with peanut butter and coconut milk, and blend until smooth.",
+      "ingredients": [
+        ["500 g", "boneless chicken thighs"],
+        ["5 tbsp", "sweet soy sauce"],
+        ["1 tbsp", "butter, melted"],
+        ["1 tbsp", "cooking oil"],
+        ["2 cloves", "garlic"],
+        ["1 small", "onion"],
+        ["3", "bird’s eye chillies"],
+        ["125 g", "peanut butter"],
+        ["240 ml", "coconut milk"],
+        ["½ tbsp", "soy sauce"],
+        ["½ tsp", "salt"],
+        ["35 g", "roasted peanuts, crushed"],
+        ["1 to 2 tbsp", "lime juice"]
+      ]
+    }
+  ],
+  "variations": []
+}

@@ -115,7 +115,7 @@
   {
     "slug": "chilli-powder",
     "name": "Chilli powder",
-    "also": ["chili powder"]
+    "also": ["chili powder", "cayenne pepper", "cayenne"]
   },
   {
     "slug": "black-pepper",
@@ -245,7 +245,8 @@
   },
   {
     "slug": "flour",
-    "name": "Flour"
+    "name": "Flour",
+    "also": ["atta", "atta flour", "wholemeal flour", "plain flour"]
   },
   {
     "slug": "stock",
@@ -259,7 +260,8 @@
       "stock cubes",
       "chicken bouillon powder",
       "seafood or vegetable stock",
-      "vegetable stock"
+      "vegetable stock",
+      "beef bouillon powder"
     ]
   },
   {
@@ -503,7 +505,7 @@
   {
     "slug": "cooking-oil",
     "name": "Cooking oil",
-    "also": ["vegetable oil", "sunflower oil", "oil"],
+    "also": ["vegetable oil", "sunflower oil", "oil", "peanut oil", "rapeseed oil"],
     "basic": true
   },
   {
@@ -522,5 +524,206 @@
     "name": "Sugar",
     "also": ["caster sugar", "rock sugar"],
     "basic": true
+  },
+  {
+    "slug": "maize-flour",
+    "name": "maize flour",
+    "also": ["maize meal", "cornmeal"]
+  },
+  {
+    "slug": "masarepa",
+    "name": "masarepa",
+    "also": ["precooked maize flour", "precooked corn flour", "arepa flour"]
+  },
+  {
+    "slug": "teff-flour",
+    "name": "teff flour",
+    "also": ["teff"]
+  },
+  {
+    "slug": "cheese",
+    "name": "cheese",
+    "also": [
+      "mozzarella",
+      "costeño cheese",
+      "twaróg",
+      "quark",
+      "curd cheese",
+      "farmer’s cheese",
+      "cream cheese"
+    ]
+  },
+  {
+    "slug": "avocado",
+    "name": "avocado"
+  },
+  {
+    "slug": "mayonnaise",
+    "name": "mayonnaise"
+  },
+  {
+    "slug": "yeast",
+    "name": "yeast",
+    "also": ["dried yeast"]
+  },
+  {
+    "slug": "sumac",
+    "name": "sumac"
+  },
+  {
+    "slug": "tahini",
+    "name": "tahini"
+  },
+  {
+    "slug": "pine-nuts",
+    "name": "pine nuts"
+  },
+  {
+    "slug": "chilli-flakes",
+    "name": "chilli flakes",
+    "also": ["chili flakes", "red pepper flakes"]
+  },
+  {
+    "slug": "peanuts",
+    "name": "peanuts",
+    "also": ["groundnuts"]
+  },
+  {
+    "slug": "peanut-butter",
+    "name": "peanut butter"
+  },
+  {
+    "slug": "sweet-soy-sauce",
+    "name": "sweet soy sauce",
+    "also": ["kecap manis"]
+  },
+  {
+    "slug": "candlenuts",
+    "name": "candlenuts"
+  },
+  {
+    "slug": "palm-sugar",
+    "name": "palm sugar"
+  },
+  {
+    "slug": "suya-spice",
+    "name": "suya spice",
+    "also": ["yaji"]
+  },
+  {
+    "slug": "onion-powder",
+    "name": "onion powder"
+  },
+  {
+    "slug": "garlic-powder",
+    "name": "garlic powder"
+  },
+  {
+    "slug": "kidney-beans",
+    "name": "kidney beans",
+    "also": ["red kidney beans", "red beans", "red or black beans"]
+  },
+  {
+    "slug": "allspice",
+    "name": "allspice",
+    "also": ["pimento"]
+  },
+  {
+    "slug": "salsa-lizano",
+    "name": "Salsa Lizano",
+    "also": ["Lizano sauce"]
+  },
+  {
+    "slug": "raisins",
+    "name": "raisins"
+  },
+  {
+    "slug": "almonds",
+    "name": "almonds"
+  },
+  {
+    "slug": "cashews",
+    "name": "cashews",
+    "also": ["cashew nuts"]
+  },
+  {
+    "slug": "pistachios",
+    "name": "pistachios"
+  },
+  {
+    "slug": "garam-masala",
+    "name": "garam masala"
+  },
+  {
+    "slug": "mustard-oil",
+    "name": "mustard oil"
+  },
+  {
+    "slug": "fenugreek",
+    "name": "fenugreek",
+    "also": ["fenugreek seeds"]
+  },
+  {
+    "slug": "jimbu",
+    "name": "jimbu"
+  },
+  {
+    "slug": "sichuan-pepper",
+    "name": "Sichuan pepper",
+    "also": ["timur"]
+  },
+  {
+    "slug": "wonton-wrappers",
+    "name": "wonton wrappers",
+    "also": ["dumpling wrappers"]
+  },
+  {
+    "slug": "cassava",
+    "name": "cassava",
+    "also": ["yuca", "manioc"]
+  },
+  {
+    "slug": "plantain",
+    "name": "plantain",
+    "also": ["green plantain"]
+  },
+  {
+    "slug": "papaya",
+    "name": "papaya",
+    "also": ["green papaya"]
+  },
+  {
+    "slug": "nigella-seeds",
+    "name": "nigella seeds",
+    "also": ["kalonji"]
+  },
+  {
+    "slug": "ajwain",
+    "name": "ajwain seeds",
+    "also": ["ajwain", "carom seeds"]
+  },
+  {
+    "slug": "amchur",
+    "name": "amchur",
+    "also": ["dried mango powder"]
+  },
+  {
+    "slug": "asafoetida",
+    "name": "asafoetida",
+    "also": ["hing"]
+  },
+  {
+    "slug": "mustard-seeds",
+    "name": "mustard seeds",
+    "also": ["black mustard seeds"]
+  },
+  {
+    "slug": "tamarind",
+    "name": "tamarind",
+    "also": ["tamarind paste"]
+  },
+  {
+    "slug": "baking-powder",
+    "name": "baking powder"
   }
 ]

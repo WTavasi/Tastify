@@ -1,0 +1,86 @@
+{
+  "slug": "ugali",
+  "name": "Ugali",
+  "otherNames": ["Nsima", "Sadza", "Posho", "Sima"],
+  "summary": "Maize flour stirred into boiling water until it is firm enough to hold, shape and scoop with.",
+  "facts": {
+    "cooked": "Stirred hard in boiling water",
+    "tastes": "Mild, warm maize",
+    "servedWith": "Greens, stew, meat or fish"
+  },
+  "story": [
+    "Ugali is the everyday staple across much of East Africa, and close relatives go by many names further south: nsima in Malawi, sadza in Zimbabwe. It is eaten by hand. You roll a piece into a ball, press a hollow with your thumb and use it to scoop up greens or stew.",
+    "Maize came to Africa from the Americas. Millet, sorghum and cassava flours are still used too, alone or mixed in. In 2017 UNESCO recognised Malawi’s nsima tradition, from pounding the maize to sharing the meal."
+  ],
+  "sources": [
+    {
+      "title": "Nsima, culinary tradition of Malawi, UNESCO",
+      "url": "https://ich.unesco.org/en/RL/nsima-culinary-tradition-of-malawi-01292"
+    },
+    {
+      "title": "Kenyan ugali, Explore Parts Unknown",
+      "url": "https://www.explorepartsunknown.com/kenya/recipe-kenyan-ugali/"
+    },
+    {
+      "title": "Ugali, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ugali"
+    }
+  ],
+  "origins": ["kenya", "tanzania", "uganda", "malawi"],
+  "families": ["maize-and-cassava"],
+  "related": [
+    {
+      "slug": "fufu",
+      "why": "West Africa’s hand-eaten staple, made with cassava and plantain."
+    },
+    {
+      "slug": "arepas",
+      "why": "Maize again, but from precooked flour, shaped into rounds and browned in a pan."
+    },
+    {
+      "slug": "injera",
+      "why": "Another East African staple that does the work of a fork."
+    }
+  ],
+  "photo": {
+    "file": "ugali",
+    "alt": "Four overlapping rounds of ugali on a square white plate beside beef stew and a tomato and onion salad",
+    "author": "Superchilum",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenyan_beef_fry.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Ugali",
+      "author": "We Eat At Last",
+      "url": "https://weeatatlast.com/ugali-recipe/",
+      "video": "KIfjXiYCkNc",
+      "minutes": 15,
+      "serves": "5",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Stir the flour into simmering water a little at a time until it is firm. Poke holes in it, pour in the water you set aside, then cover and steam before shaping it into a round.",
+      "ingredients": [
+        ["about 300 g", "coarse maize flour"],
+        ["950 ml", "water"]
+      ]
+    },
+    {
+      "title": "Kenyan ugali",
+      "author": "Nairobi Kitchen, on Explore Parts Unknown",
+      "url": "https://www.explorepartsunknown.com/kenya/recipe-kenyan-ugali/",
+      "timeNote": "The source does not give a time",
+      "serves": "4 to 6",
+      "difficulty": "Medium",
+      "diets": ["vegan"],
+      "summary": "Start with a little flour in boiling water, then add the rest while turning it with a long wooden spoon. Press it against the side of the pot and fold it back in, again and again, until it is firm.",
+      "ingredients": [
+        ["950 ml", "water"],
+        ["about 300 g", "maize flour, or millet or sorghum flour"]
+      ]
+    }
+  ],
+  "variations": []
+}

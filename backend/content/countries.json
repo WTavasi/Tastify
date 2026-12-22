@@ -1,5 +1,10 @@
 [
   {
+    "slug": "armenia",
+    "name": "Armenia",
+    "region": "west-and-central-asia"
+  },
+  {
     "slug": "australia",
     "name": "Australia",
     "region": "oceania"
@@ -8,6 +13,26 @@
     "slug": "brazil",
     "name": "Brazil",
     "region": "americas"
+  },
+  {
+    "slug": "colombia",
+    "name": "Colombia",
+    "region": "americas"
+  },
+  {
+    "slug": "costa-rica",
+    "name": "Costa Rica",
+    "region": "americas"
+  },
+  {
+    "slug": "eritrea",
+    "name": "Eritrea",
+    "region": "africa"
+  },
+  {
+    "slug": "ethiopia",
+    "name": "Ethiopia",
+    "region": "africa"
   },
   {
     "slug": "fiji",
@@ -25,6 +50,16 @@
     "region": "south-asia"
   },
   {
+    "slug": "indonesia",
+    "name": "Indonesia",
+    "region": "east-and-southeast-asia"
+  },
+  {
+    "slug": "jamaica",
+    "name": "Jamaica",
+    "region": "americas"
+  },
+  {
     "slug": "kenya",
     "name": "Kenya",
     "region": "africa"
@@ -35,9 +70,29 @@
     "region": "west-and-central-asia"
   },
   {
+    "slug": "malawi",
+    "name": "Malawi",
+    "region": "africa"
+  },
+  {
+    "slug": "malaysia",
+    "name": "Malaysia",
+    "region": "east-and-southeast-asia"
+  },
+  {
+    "slug": "nepal",
+    "name": "Nepal",
+    "region": "south-asia"
+  },
+  {
     "slug": "new-zealand",
     "name": "New Zealand",
     "region": "oceania"
+  },
+  {
+    "slug": "nicaragua",
+    "name": "Nicaragua",
+    "region": "americas"
   },
   {
     "slug": "nigeria",
@@ -53,6 +108,11 @@
     "slug": "peru",
     "name": "Peru",
     "region": "americas"
+  },
+  {
+    "slug": "poland",
+    "name": "Poland",
+    "region": "europe"
   },
   {
     "slug": "senegal",
@@ -80,9 +140,24 @@
     "region": "africa"
   },
   {
+    "slug": "turkey",
+    "name": "Turkey",
+    "region": "west-and-central-asia"
+  },
+  {
+    "slug": "uganda",
+    "name": "Uganda",
+    "region": "africa"
+  },
+  {
     "slug": "uzbekistan",
     "name": "Uzbekistan",
     "region": "west-and-central-asia"
+  },
+  {
+    "slug": "venezuela",
+    "name": "Venezuela",
+    "region": "americas"
   },
   {
     "slug": "vietnam",

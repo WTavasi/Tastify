@@ -1,0 +1,91 @@
+{
+  "slug": "pierogi",
+  "name": "Pierogi",
+  "otherNames": ["Pieróg"],
+  "summary": "Half-moon dumplings with a soft filling, boiled and topped with fried onions or soured cream.",
+  "facts": {
+    "cooked": "Boiled, and sometimes fried afterwards",
+    "tastes": "Potato, fresh cheese, sweet onion",
+    "servedWith": "Fried onions and soured cream"
+  },
+  "story": [
+    "Pierogi are one of Poland’s best-loved foods. A recipe appears in the country’s first printed cookbook, Compendium ferculorum, from 1682. The word shares a Slavic root meaning feast.",
+    "How stuffed dumplings first reached this part of Europe is not known, though there are plenty of legends. The potato and cheese kind is called ruskie. That refers to Ruthenia, a historic region now largely in Ukraine, and not to Russia. Ukraine’s own varenyky are close relatives."
+  ],
+  "sources": [
+    {
+      "title": "Pierogi, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pierogi"
+    },
+    {
+      "title": "Pierogi ruskie by Ren Behan, Great British Chefs",
+      "url": "https://www.greatbritishchefs.com/recipes/pierogi-ruskie-recipe"
+    }
+  ],
+  "origins": ["poland"],
+  "families": ["stuffed-doughs"],
+  "related": [
+    {
+      "slug": "momo",
+      "why": "Also a filled wheat dumpling, but pleated, steamed and served with a hot dipping sauce."
+    },
+    {
+      "slug": "mujaddara",
+      "why": "A very different dish that also depends on slowly fried onions."
+    }
+  ],
+  "photo": {
+    "file": "pierogi",
+    "alt": "Eight boiled pierogi scattered with crisp fried onion on a pale blue plate, seen from directly above",
+    "author": "Anh Nguyen",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/traditional-polish-pierogi-on-white-plate-37645622/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Pierogi ruskie",
+      "author": "Everyday Delicious",
+      "url": "https://www.everyday-delicious.com/potato-onion-and-white-cheese-pierogi-polish-dumplings-pierogi-ruskie/",
+      "minutes": 135,
+      "serves": "6",
+      "difficulty": "Involved",
+      "diets": ["vegetarian"],
+      "summary": "Mix the flour with hot water and butter, then knead it until smooth and let it rest. Mash potatoes with fresh white cheese and fried onion. Fill rounds of dough, seal them and boil until they float.",
+      "ingredients": [
+        ["500 g", "plain flour"],
+        ["280 ml", "hot water"],
+        ["40 g", "butter"],
+        ["1 tsp", "salt"],
+        ["1 kg", "floury potatoes"],
+        ["240 g", "onions"],
+        ["2 tbsp", "cooking oil"],
+        ["500 g", "full-fat twaróg or farmer’s cheese"],
+        ["To taste", "salt and black pepper"]
+      ]
+    },
+    {
+      "title": "Ren Behan’s pierogi ruskie",
+      "author": "Ren Behan, Great British Chefs",
+      "url": "https://www.greatbritishchefs.com/recipes/pierogi-ruskie-recipe",
+      "minutes": 120,
+      "serves": "Makes 40",
+      "difficulty": "Involved",
+      "diets": ["vegetarian"],
+      "summary": "Make the potato and cheese filling first so that it can cool. Bring the dough together with egg, oil and lukewarm water, roll it thin, then cut, fill, seal and boil.",
+      "ingredients": [
+        ["1 kg", "plain flour"],
+        ["1", "egg"],
+        ["3 tbsp", "vegetable oil"],
+        ["250 ml", "lukewarm water"],
+        ["1 kg", "large potatoes"],
+        ["300 g", "twaróg, quark, curd cheese or cream cheese"],
+        ["1 tbsp", "butter"],
+        ["1 large", "white onion, very finely chopped"],
+        ["To taste", "sea salt and black pepper"]
+      ]
+    }
+  ],
+  "variations": []
+}

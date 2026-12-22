@@ -1,0 +1,103 @@
+{
+  "slug": "lahmacun",
+  "name": "Lahmacun",
+  "otherNames": ["Lahmajun", "Lahmajo", "Lahm bi ajeen"],
+  "summary": "Thin, crisp flatbread baked with a layer of spiced minced meat, then rolled up with herbs and lemon.",
+  "facts": {
+    "cooked": "Baked fast in a very hot oven",
+    "tastes": "Lamb, tomato, chilli, parsley",
+    "servedWith": "Lemon, parsley, onion and salad"
+  },
+  "story": [
+    "The name comes from Arabic for meat with dough. The earliest known recipe is in a 13th-century cookbook from Aleppo: chop the meat small, spread it on a round of dough and bake it.",
+    "In the 17th century the Ottoman traveller Evliya Çelebi listed it among the foods of Damascus. Today it is cooked in Syria, Lebanon, Turkey and Armenia. It is often called a pizza in English, though it traditionally has neither cheese nor tomato sauce."
+  ],
+  "sources": [
+    {
+      "title": "Lahmacun, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lahmacun"
+    },
+    {
+      "title": "Lahmacun, Ozlem’s Turkish Table",
+      "url": "https://ozlemsturkishtable.com/2013/11/lahmacun-turkish-thin-pizza-with-ground-lamb-topping/"
+    }
+  ],
+  "origins": ["syria", "turkey", "lebanon", "armenia"],
+  "families": ["flatbreads"],
+  "related": [
+    {
+      "slug": "injera",
+      "why": "A flatbread that works as the plate, made from fermented teff instead of wheat."
+    },
+    {
+      "slug": "mujaddara",
+      "why": "Another dish from the Levant with a medieval recipe behind it."
+    }
+  ],
+  "photo": {
+    "file": "lahmacun",
+    "alt": "A round lahmacun cut into five, topped with chopped parsley and a wedge of lemon, seen from directly above",
+    "author": "Husien Bisky",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/traditional-turkish-lahmacun-with-lemon-garnish-37417603/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Lahmacun with ground lamb",
+      "author": "Özlem Warren, Ozlem’s Turkish Table",
+      "url": "https://ozlemsturkishtable.com/2013/11/lahmacun-turkish-thin-pizza-with-ground-lamb-topping/",
+      "minutes": 125,
+      "serves": "4 to 6",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Let a yeast dough rise for an hour. Soften onion and tomato, cool them, then knead them into the lamb with parsley, lemon and tomato paste. Roll the dough thin, spread the topping to the edges and bake.",
+      "ingredients": [
+        ["1 tsp", "dried yeast"],
+        ["½ tsp", "sugar"],
+        ["150 ml", "lukewarm water"],
+        ["350 g", "strong white bread flour"],
+        ["½ tsp, plus more to taste", "salt"],
+        ["1 tbsp, plus 1 tsp", "olive oil"],
+        ["1", "onion, finely chopped"],
+        ["2", "tomatoes, finely chopped"],
+        ["1 bunch", "flat-leaf parsley"],
+        ["225 g", "minced lamb"],
+        ["1 tbsp", "tomato paste"],
+        ["1 tsp", "paprika flakes"],
+        ["Juice of 1", "lemon"],
+        ["To taste", "black pepper"]
+      ]
+    },
+    {
+      "title": "Lahmacun with tahini and pine nuts",
+      "author": "Phoebe Wood, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/turkish-pizza-with-spicy-mince-lahmacun/8e7w6lu2g",
+      "timeNote": "1 hour 20 minutes, plus 2 hours for the dough to rise",
+      "serves": "4",
+      "difficulty": "Involved",
+      "diets": ["dairy-free"],
+      "summary": "Enrich the dough with egg and olive oil and let it rise twice. Cook tomatoes down with garlic, sumac and chilli, mix with the lamb and bake on ovals of dough. Finish with tahini, lemon and pine nuts.",
+      "ingredients": [
+        ["7 g", "dried yeast"],
+        ["1", "egg"],
+        ["140 ml", "olive oil"],
+        ["300 g", "plain flour"],
+        ["1 tsp", "caster sugar"],
+        ["6 cloves", "garlic"],
+        ["6", "tomatoes, chopped"],
+        ["2 tbsp", "tomato paste"],
+        ["3 tsp", "sumac"],
+        ["1 tsp", "paprika"],
+        ["1 tsp", "dried chilli flakes"],
+        ["400 g", "minced lamb"],
+        ["70 g", "tahini"],
+        ["Juice of ½", "lemon"],
+        ["50 g", "pine nuts, toasted"],
+        ["2 tbsp", "flat-leaf parsley, chopped"]
+      ]
+    }
+  ],
+  "variations": []
+}

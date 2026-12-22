@@ -109,10 +109,9 @@ export const dish = (item) =>
         <div class="columns recipes">${item.recipes.map((each) => recipe(each, item))}</div>
         <p class="quiet">Methods are summarised in our words and amounts are converted to metric, so they may be rounded. Dietary labels are only a guide. Always check the full recipe, especially for allergies.</p>
       </section>
-      <section class="block"><h2 class="big">Where to next</h2>
-        <ul class="next">${item.related.map((related) => html`<li>${photo(related, { sizes: '8rem' })}<div><h3><a href="/dishes/${related.slug}">${related.name}</a></h3><p>${related.why}</p></div></li>`)}
-          ${item.families.map((family) => html`<li><div><h3><a href="/families/${family.slug}">${family.name}</a></h3><p>Compare ${item.name.toLowerCase()} with others built on the same idea.</p></div></li>`)}</ul>
-        <p class="more"><a class="button" href="/surprise?after=${item.slug}">Surprise me</a></p>
+      <section class="block"><h2 class="big">You may like</h2>
+        <ul class="next">${item.related.map((related) => html`<li>${photo(related, { sizes: '8rem' })}<div><h3><a href="/dishes/${related.slug}">${related.name}</a></h3><p>${related.why}</p></div></li>`)}</ul>
+        <p class="more">${item.families.map((family) => html`<a class="button" href="/families/${family.slug}">Compare ${family.name.toLowerCase()}</a> `)}<a class="button" href="/surprise?after=${item.slug}">Surprise me</a></p>
       </section>
     </article>`,
   });
