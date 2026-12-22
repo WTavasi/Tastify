@@ -1,3 +1,4 @@
+import { ASSET_VERSION } from '../asset-version.js';
 import { html } from '../html.js';
 
 const FACTS = [['cooked', 'Cooked'], ['tastes', 'Tastes of'], ['rice', 'Rice'], ['servedWith', 'Served with']];
@@ -40,8 +41,8 @@ export const layout = ({ title, description, main, q = '' }) => String(html`<!DO
 <meta name="description" content="${description}">
 <link rel="icon" href="/images/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/main.css">
-<script type="module" src="/js/main.js"></script>
+<link rel="stylesheet" href="/css/main.css?v=${ASSET_VERSION}">
+<script type="module" src="/js/main.js?v=${ASSET_VERSION}"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

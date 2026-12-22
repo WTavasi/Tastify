@@ -160,6 +160,18 @@ test('sends security headers and hides the server', async () => {
   assert.equal(headers.get('x-powered-by'), null);
 });
 
+test('a new page never uses an old stylesheet or script', async () => {
+  const body = await (await get('/')).text();
+  const files = [...body.matchAll(/(?:href|src)="(\/(?:css|js)\/[^"]+)"/g)].map(([, link]) => link);
+  assert.equal(files.length, 2);
+  for (const file of files) {
+    assert.match(file, /\?v=[0-9a-f]{8}$/);
+    assert.equal((await get(file)).headers.get('cache-control'), 'no-cache');
+  }
+  // Scripts import each other without a version, so the browser has to check those too.
+  assert.equal((await get('/js/search-bar.js')).headers.get('cache-control'), 'no-cache');
+});
+
 test('every link inside the site works', async () => {
   const seen = new Set(['/']);
   for (const path of seen) {

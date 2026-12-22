@@ -1,11 +1,9 @@
-import { fileURLToPath } from 'node:url';
 import express from 'express';
 import { createApi } from './api.js';
+import { PUBLIC } from './asset-version.js';
 import { InvalidFilter, readFilters } from './filters.js';
 import * as pages from './pages/index.js';
 import { createSearch } from './search.js';
-
-const PUBLIC = fileURLToPath(new URL('../public', import.meta.url));
 
 const SECURITY_HEADERS = {
   'Content-Security-Policy': [
@@ -30,7 +28,16 @@ export function createApp(catalogue) {
     response.set(SECURITY_HEADERS);
     next();
   });
-  app.use(express.static(PUBLIC, { index: false, maxAge: '1h' }));
+  // Browsers check styles and scripts for changes every time. Photos and fonts rarely change.
+  app.use(['/css', '/js'], (request, response, next) => {
+    response.set('Cache-Control', 'no-cache');
+    next();
+  });
+  app.use(['/fonts', '/images'], (request, response, next) => {
+    response.set('Cache-Control', 'public, max-age=86400');
+    next();
+  });
+  app.use(express.static(PUBLIC, { index: false, cacheControl: false }));
 
   // The catalogue only changes when the site is deployed, so shared caches may keep pages.
   app.use((request, response, next) => {
