@@ -20,7 +20,8 @@ It is also a portfolio piece that shows a complete web application: server, API,
 | Use what's in the kitchen | Types ingredients, such as "rice, beef, onions" |
 | Narrow the choices | Filters by region, dietary need or cooking time |
 | Cook it | Reads the ingredients and summary, then opens the full recipe or plays the video |
-| Come back to it | Saves the dish as a favourite on that device *(planned)* |
+| Come back to it | Saves the dish as a favourite in that browser |
+| Try something unplanned | Presses "Surprise me" |
 
 ## What must stay true
 
@@ -30,7 +31,7 @@ It is also a portfolio piece that shows a complete web application: server, API,
 4. **Quality, speed and simple navigation** matter more than the number of features.
 5. **Credit is always given** to recipe authors and photographers. Full steps stay on the author's own site.
 6. **Everything on the site is true.** No invented reviews, partners, "trending" lists or visitor numbers.
-7. **Visitors are not tracked.** Recent searches stay in their own browser.
+7. **Visitors are not tracked.** Recent searches and favourites stay in their own browser.
 
 ## Version one
 

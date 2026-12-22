@@ -12,10 +12,10 @@ Tastify began as coursework for *Internet Application Programming*. It is now a 
 
 | Measure | Result |
 | --- | --- |
-| **Automated tests** | 183 passing: 116 for content, search, API and pages, and 67 in the browser |
+| **Automated tests** | 200 passing: 119 for content, search, API and pages, and 81 in the browser |
 | **Accessibility** | No problems found by automatic WCAG 2.2 AA checks, at desktop and phone sizes |
 | **Search** | Answered in about 2 ms on a laptop |
-| **JavaScript** | 23 KB on the homepage, and every page works without it |
+| **JavaScript** | 25 KB on the homepage, and every page but Favourites works without it |
 
 How these were measured, and what they do not show, is in **[docs/testing.md](docs/testing.md)**.
 
@@ -66,11 +66,13 @@ Each region has its own colour, which follows it to its countries and dishes.
 | **Dish pages** | A sourced story, variations, recipes and videos |
 | **Search** | Suggestions, several ingredients, everyday wording and spelling help |
 | **Filters** | Cooking time, dietary needs and region, with addresses that can be shared |
+| **Favourites** | Saved in the visitor's own browser, and never sent to the server |
+| **Surprise me** | A dish chosen at random, never the same one twice in a row |
 | **Keyboard control** | `/` or Cmd/Ctrl + K to search, then arrows, Enter and Escape |
 | **Privacy** | No accounts, adverts or tracking. Videos connect to YouTube only when played |
 | **API** | Read-only JSON for dishes, regions, countries, families and suggestions |
 
-See them all: **[docs/features.md](docs/features.md)**. Next are "Surprise me", favourites and more dishes ([roadmap](docs/roadmap.md)).
+See them all: **[docs/features.md](docs/features.md)**. Next are more dishes ([roadmap](docs/roadmap.md)).
 
 ## What it is built with
 
@@ -88,7 +90,7 @@ See them all: **[docs/features.md](docs/features.md)**. Next are "Surprise me", 
 | Accessible combobox, delayed and cancelled requests | [`search-bar.js`](frontend/public/js/search-bar.js) |
 | Smooth movement, dragging and swiping, and respecting reduced motion | [`moving-stalls.js`](frontend/public/js/moving-stalls.js) |
 | History, shareable addresses and swapping page content | [`live-filters.js`](frontend/public/js/live-filters.js) |
-| Local storage, building elements and `<dialog>` | [`recent-searches.js`](frontend/public/js/recent-searches.js), [`credits-panel.js`](frontend/public/js/credits-panel.js) |
+| Local storage, building elements and `<dialog>` | [`favourites.js`](frontend/public/js/favourites.js), [`recent-searches.js`](frontend/public/js/recent-searches.js), [`credits-panel.js`](frontend/public/js/credits-panel.js) |
 | Understanding a typed search, and spelling help | [`backend/src/search/`](backend/src/search) |
 | REST API design and input checking | [`api.js`](backend/src/api.js), [`filters.js`](backend/src/filters.js) |
 | Relational data and prepared queries | [`schema.sql`](backend/database/schema.sql), [`catalogue.js`](backend/src/catalogue.js) |

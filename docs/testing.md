@@ -13,12 +13,12 @@ Measured on 22 December 2026, with four dishes, on a MacBook.
 
 | Check | Result |
 | --- | --- |
-| Content, search, API and page tests | 116 passed |
-| Browser tests, at desktop and phone sizes | 67 passed |
-| Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 14 addresses at both sizes |
+| Content, search, API and page tests | 119 passed |
+| Browser tests, at desktop and phone sizes | 81 passed |
+| Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 15 addresses at both sizes |
 | Time to answer a search or suggestion request | About 2 ms, with the browser and server on the same computer |
-| Homepage download, before compression | 565 KB on desktop and 709 KB on a phone with a sharp screen, mostly photos |
-| JavaScript on the homepage, before compression | 23 KB |
+| Homepage download, before compression | 568 KB on desktop and 713 KB on a phone with a sharp screen, mostly photos |
+| JavaScript on the homepage, before compression | 25 KB |
 | Moving stalls | 60 frames a second, including with the processor slowed to a quarter of its speed |
 
 ## What is covered
@@ -28,7 +28,7 @@ Measured on 22 December 2026, with four dishes, on a MacBook.
 | [Content](../backend/tests/content.test.js) | Each content rule catches a dish that breaks it |
 | [Search](../backend/tests/search.test.js) | Ingredients, times, dietary needs, close matches, spelling and suggestions |
 | [Site](../backend/tests/site.test.js) | Every page and API request, bad input, security headers, caching and every link inside the site |
-| [Browser](../frontend/tests/site.spec.js) | Search by keyboard, filters and the back button, the moving stalls, credits, videos, and use without JavaScript |
+| [Browser](../frontend/tests/site.spec.js) | Search by keyboard, filters and the back button, the moving stalls, favourites, narrow phones, credits, videos, and use without JavaScript |
 
 Opening suggestions, filters, credits or a video is also checked to move nothing else on the page.
 

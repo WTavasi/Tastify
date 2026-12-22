@@ -119,12 +119,37 @@ p {
   border-radius: var(--corner);
   padding: 0.6rem 1.1rem;
   background: #fff;
+  color: var(--ink);
   font-weight: 600;
   text-decoration: none;
 }
 .button:hover {
   background: var(--ink);
   color: #fff;
+}
+
+.favourite {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+.favourite:not([data-ready]) {
+  visibility: hidden;
+}
+.favourite svg {
+  width: 1.3rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linejoin: round;
+}
+.favourite[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+[data-favourites]:not([data-ready]) .plates,
+.plates[hidden] {
+  display: none;
 }
 
 /* Room for a finger around links in headings, without pushing anything apart */
@@ -249,6 +274,13 @@ main:focus {
   background: #fff;
   font-weight: 600;
   text-decoration: none;
+}
+.ideas .surprise {
+  background: var(--ink);
+  color: #fff;
+}
+.ideas .surprise:hover {
+  background: #4d3b2b;
 }
 .ideas a:hover {
   background: var(--ink);
@@ -1091,6 +1123,27 @@ dialog::backdrop {
   .filters .panel-top {
     display: flex;
     margin-bottom: 1.25rem;
+  }
+}
+/* Narrow phones: a tighter menu, then a row of its own */
+@media (max-width: 400px) {
+  .top {
+    column-gap: 0.75rem;
+  }
+  .top nav {
+    gap: 0.75rem;
+  }
+  .logo {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 359px) {
+  .top,
+  .top:not(:has(.seek)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .top nav {
+    justify-content: space-between;
   }
 }
 @media (prefers-reduced-motion: reduce) {

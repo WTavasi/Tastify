@@ -175,6 +175,8 @@ const pages = [
   ['/countries/nope', 404, /couldn’t find/],
   ['/families', 200, /Rice dishes/],
   ['/families/rice', 200, /Four places, one pot of rice/],
+  ['/favourites', 200, /this browser only.*Favourites need JavaScript/s],
+  ['/surprise', 200, /Recipes to cook/],
   ['/credits', 200, /Douglas Lopez/],
   ['/dishes/nope', 404, /couldn’t find/],
   ['/families/nope', 404, /couldn’t find/],
@@ -188,6 +190,20 @@ for (const [path, status, content] of pages) {
     assert.match(await response.text(), content);
   });
 }
+
+test('a surprise is never the dish just seen, and is never remembered', async () => {
+  const seen = new Set();
+  for (let turn = 0; turn < 40; turn++) {
+    const response = await get('/surprise?after=pilau', { redirect: 'manual' });
+    assert.equal(response.status, 302);
+    assert.equal(response.headers.get('cache-control'), 'no-store');
+    seen.add(response.headers.get('location'));
+  }
+  assert.ok(!seen.has('/dishes/pilau'));
+  assert.ok(seen.size > 1, 'it varies');
+  for (const query of ['after=nope', 'after=a&after=b', 'after='])
+    assert.equal((await get(`/surprise?${query}`)).status, 200, query);
+});
 
 test('escapes what visitors type', async () => {
   const body = await (

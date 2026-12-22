@@ -34,6 +34,10 @@ export const dishFacts = (dish, keys = FACTS.map(([key]) => key)) =>
   );
 export const summary = (dish) => html`<p class="quiet">${dish.summary}</p>`;
 
+/** Shown once favourites.js is ready, with its space kept from the start. */
+export const favouriteButton = (dish) =>
+  html`<button class="button favourite" type="button" data-favourite="${dish.slug}" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.6a5 5 0 0 1 7.1-7l.7.7.7-.7a5 5 0 0 1 7.1 7z"/></svg>Favourite<span class="unseen"> ${dish.name}</span></button>`;
+
 /** Dishes as a row of plates. `detail` adds something under each one. */
 export const plates = (dishes, detail = summary, heading = 'h2') => html`
   <ul class="plates">${dishes.map(
@@ -69,7 +73,7 @@ export const layout = ({ title, description, main, q = '', ownSearch = false }) 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><a class="logo" href="/">Tastify</a>${!ownSearch && searchBar(q)}<nav aria-label="Main"><a href="/regions">Regions</a><a href="/families">Families</a></nav></header>
+<header class="top"><a class="logo" href="/">Tastify</a>${!ownSearch && searchBar(q)}<nav aria-label="Main"><a href="/regions">Regions</a><a href="/families">Families</a><a href="/favourites">Favourites</a></nav></header>
 <main id="main" tabindex="-1">${main}</main>
 <footer class="foot"><p>© 2026 Tastify</p><a href="/dishes">All dishes</a><a href="/credits" data-credits>Photo credits</a></footer>
 </body>

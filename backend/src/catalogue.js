@@ -247,9 +247,14 @@ export function openCatalogue(file) {
     getRegion,
     getCountry,
     getFamily,
+    /** Any dish but the one just seen. Gives undefined when there is no other. */
+    surprise: (after = '') =>
+      db.prepare('SELECT slug FROM dish WHERE slug <> ? ORDER BY random() LIMIT 1').get(after)
+        ?.slug,
     isIndexed: (words) => indexed(matchAll(words))[0].total > 0,
     /** Every name in the index, for spotting spelling mistakes. */
     names: () => searchable().flatMap((row) => Object.values(row)),
+    allCards: () => allDishes().map(toCard),
     photoCredits: () =>
       allDishes()
         .map(toCard)
