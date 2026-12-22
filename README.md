@@ -12,7 +12,7 @@ Tastify began as coursework for *Internet Application Programming*. It is now a 
 
 | Measure | Result |
 | --- | --- |
-| **Automated tests** | 172 passing: 116 for content, search, API and pages, and 56 in the browser |
+| **Automated tests** | 174 passing: 116 for content, search, API and pages, and 58 in the browser |
 | **Accessibility** | No problems found by automatic WCAG 2.2 AA checks, at desktop and phone sizes |
 | **Search** | Answered in about 2 ms on a laptop |
 | **JavaScript** | 13 KB on the homepage, and every page works without it |

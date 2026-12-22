@@ -30,6 +30,29 @@ The visual system: colour, type, photos, layout and what to avoid. Who Tastify i
 
 The direction is a **street market**: bold stalls of colour with food on them, surrounded by plenty of white. It should feel lively and still be easy to read at a glance.
 
+## Principles
+
+Tastify follows Apple's [design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles), adapted to a website about food. It keeps its own look and does not copy Apple's.
+
+| Principle | What it means here |
+| --- | --- |
+| Purpose | Dishes come first. A feature that does not help someone explore food is left out |
+| Agency | Visitors choose their own way in, the back button always works, and filters are easy to clear |
+| Responsibility | No tracking. Videos contact YouTube only when played, and dietary labels say they are only a guide |
+| Familiarity | Search, filters and links behave as people expect, and the same way on every page |
+| Flexibility | Mouse, touch, keyboard and screen reader all work, on phones and desktops, with or without JavaScript |
+| Simplicity | Few words, a clear order and nothing that does not earn its place |
+| Craft | Edges line up, nothing jumps, and every control is tested |
+| Delight | The food and the market colours give the site its character, and never get in the way |
+
+From Apple's detailed guidance:
+
+- Every button, and every link outside a sentence, is at least 44 by 44 pixels.
+- Everything pressed shows it at once.
+- Anything done by swiping or dragging can also be done with a button.
+- Movement has a reason, can be stopped, and is never the only way to learn something.
+- Colour is never the only signal.
+
 ## Colour
 
 Colour means place. Each region has one colour, used on its stall and its pages, and always shown with the region's name. Colours are not taken from national flags.

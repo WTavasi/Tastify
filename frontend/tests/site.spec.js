@@ -59,8 +59,10 @@ for (const path of [
 }
 
 const bar = (page) => page.getByRole('combobox', { name: /Search dishes/ });
+/** Checks an open panel. The stalls behind it are half covered, and are checked with it closed above. */
 const accessible = async (page) => {
   const { violations } = await new AxeBuilder({ page })
+    .exclude('.stalls')
     .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
     .analyze();
   expect(violations.map(({ id, nodes }) => [id, nodes.map((node) => node.html)])).toEqual([]);
@@ -120,6 +122,29 @@ test('the search bar is one joined piece with one highlight', async ({ page }) =
       };
     });
     expect(look).toEqual({ gap: 4, inside: true, highlight: '3px', inner: 'none' });
+  }
+});
+
+test('every control is big enough to press', async ({ page, isMobile }) => {
+  for (const path of [
+    '/',
+    '/dishes',
+    '/dishes/pilau',
+    '/regions',
+    '/regions/africa',
+    '/families',
+  ]) {
+    await page.goto(path);
+    if (isMobile && path === '/dishes') await page.getByRole('button', { name: 'Filters' }).click();
+    // Links inside a sentence are left out, as they follow the size of the text.
+    const small = await page.evaluate(() =>
+      [...document.querySelectorAll('a:not(.skip), button, select, .tick, [type=search]')]
+        .filter((node) => node.checkVisibility() && (node.matches('.button') || !node.closest('p')))
+        .map((node) => [node.textContent.trim() || node.name, node.getBoundingClientRect()])
+        .filter(([, { width, height }]) => width < 44 || height < 44)
+        .map(([name, { width, height }]) => `${name} ${width} x ${height}`),
+    );
+    expect.soft(small, path).toEqual([]);
   }
 });
 

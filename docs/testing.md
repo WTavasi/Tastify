@@ -14,7 +14,7 @@ Measured on 22 December 2026, with four dishes, on a MacBook.
 | Check | Result |
 | --- | --- |
 | Content, search, API and page tests | 116 passed |
-| Browser tests, at desktop and phone sizes | 56 passed |
+| Browser tests, at desktop and phone sizes | 58 passed |
 | Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 14 addresses at both sizes |
 | Time to answer a search or suggestion request | About 2 ms, with the browser and server on the same computer |
 | Homepage download, before compression | 256 KB on desktop and 401 KB on a phone with a sharp screen |
