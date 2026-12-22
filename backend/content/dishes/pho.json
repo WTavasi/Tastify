@@ -23,8 +23,17 @@
     }
   ],
   "origins": ["vietnam"],
-  "families": [],
-  "related": [],
+  "families": ["noodle-soups"],
+  "related": [
+    {
+      "slug": "ramen",
+      "why": "Japan’s noodle soup, with springy wheat noodles and a richer, saltier broth."
+    },
+    {
+      "slug": "laksa",
+      "why": "A thicker, spicier bowl from further south."
+    }
+  ],
   "photo": {
     "file": "pho",
     "alt": "Beef pho in a white bowl with rice noodles, bean sprouts and spring onion, seen from directly above",

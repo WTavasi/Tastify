@@ -1,0 +1,115 @@
+{
+  "slug": "jiaozi",
+  "name": "Jiaozi",
+  "otherNames": ["Chinese dumplings", "Potstickers", "Gyoza"],
+  "summary": "Thin-skinned crescents of pork and cabbage, boiled, steamed or fried, and dipped in vinegar.",
+  "facts": {
+    "cooked": "Boiled, steamed or pan-fried",
+    "tastes": "Juicy pork, ginger, sweet cabbage",
+    "servedWith": "Black vinegar, soy sauce and chilli oil"
+  },
+  "story": [
+    "In northern China, jiaozi are everyday food and also one of the main dishes of the Lunar New Year. Their curved shape looks like the gold and silver ingots once used as money, so they stand for wealth and good fortune.",
+    "The way they are cooked changes the name. Boiled ones are shuijiao, or water dumplings. Pan-fried ones are often called potstickers in English. People returning to Japan from China after the Second World War brought them home, where they became gyoza."
+  ],
+  "sources": [
+    {
+      "title": "Jiaozi, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jiaozi"
+    },
+    {
+      "title": "Shui jiao, Adam Liaw, SBS Food",
+      "url": "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/shui-jiao-basic-boiled-dumplings/gqk1bqczf"
+    }
+  ],
+  "origins": ["china"],
+  "families": ["stuffed-doughs"],
+  "related": [
+    {
+      "slug": "momo",
+      "why": "The Himalayan dumpling, usually steamed and served with a hot tomato dip."
+    },
+    {
+      "slug": "pierogi",
+      "why": "Boiled half-moons again, but with potato and cheese inside."
+    }
+  ],
+  "photo": {
+    "file": "jiaozi",
+    "alt": "A plate of pleated jiaozi scattered with spring onion and sesame seeds, with a small bowl of dark dipping sauce, seen from above",
+    "author": "Francesc Fort",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jiaozi_-_Don_Pepe.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Pork and cabbage dumplings",
+      "author": "Poh Ling Yeow, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/chinese-pork-and-cabbage-dumplings/4ohw4vocv",
+      "minutes": 65,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Make a hot-water dough and let it rest. Salt the cabbage and squeeze it dry before it goes in with the pork. Serve with a spicy sauce of soy, black vinegar, chilli oil and ginger.",
+      "ingredients": [
+        ["150 g", "plain flour"],
+        ["280 g", "pork mince"],
+        ["200 g", "Chinese cabbage"],
+        ["A good handful", "spring onions or Chinese chives"],
+        ["2 tbsp in all", "ginger"],
+        ["2 tsp", "garlic"],
+        ["90 ml in all", "light soy sauce"],
+        ["2 tbsp", "Chinkiang vinegar"],
+        ["2 to 3 tsp", "chilli oil"],
+        ["1 tbsp", "Shaoxing rice wine"],
+        ["60 ml", "chicken stock or water"],
+        ["1 tbsp", "sesame oil"],
+        ["1 tbsp", "vegetable oil"]
+      ]
+    },
+    {
+      "title": "Shui jiao, basic boiled dumplings",
+      "author": "Adam Liaw, SBS Food",
+      "url": "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/shui-jiao-basic-boiled-dumplings/gqk1bqczf",
+      "variation": "shuijiao",
+      "minutes": 125,
+      "serves": "Makes 70",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "A big batch from scratch. Rest the dough for an hour while you beat the pork until springy and fold in cooked cabbage and garlic chives. Serve with black vinegar and chilli oil.",
+      "ingredients": [
+        ["450 g", "plain flour"],
+        ["1 kg", "pork mince"],
+        ["1/2", "Chinese cabbage"],
+        ["A good handful", "garlic chives"],
+        ["2 cm piece", "ginger"],
+        ["2 cloves, optional", "garlic"],
+        ["1 tbsp", "Shaoxing wine"],
+        ["2 tsp in all", "salt"],
+        ["1/2 tsp", "sugar"],
+        ["1/4 tsp", "white pepper"],
+        ["To serve", "black vinegar and chilli oil"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "shuijiao",
+      "name": "Shuijiao",
+      "place": "Northern China",
+      "cooked": "Boiled in water",
+      "tastes": "Soft, slippery and juicy",
+      "difference": "The plain boiled kind."
+    },
+    {
+      "slug": "jianjiao",
+      "name": "Jianjiao, or potstickers",
+      "place": "China",
+      "cooked": "Pan-fried",
+      "tastes": "Crisp underneath, soft on top",
+      "difference": "The base browns in the pan."
+    }
+  ]
+}

@@ -26,6 +26,10 @@
   "families": ["skewers"],
   "related": [
     {
+      "slug": "nasi-goreng",
+      "why": "Fried rice that uses the same sweet soy sauce."
+    },
+    {
       "slug": "suya",
       "why": "Skewers and peanuts meet again in Nigeria, where the peanut is a dry spice rub and not a sauce."
     }

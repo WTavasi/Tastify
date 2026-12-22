@@ -1,0 +1,94 @@
+{
+  "slug": "anzac-biscuits",
+  "name": "Anzac biscuits",
+  "otherNames": ["Anzacs"],
+  "summary": "Oat and coconut biscuits bound with golden syrup. Chewy or crisp, depending on who is baking.",
+  "facts": {
+    "cooked": "Melted, mixed and baked for about 15 minutes",
+    "tastes": "Toasted oats, coconut and golden syrup",
+    "servedWith": "Tea, especially on Anzac Day, 25 April"
+  },
+  "story": [
+    "The name comes from the Australian and New Zealand Army Corps of the First World War. It is thought that families sent biscuits like these to soldiers abroad, because they kept well. There is no egg: golden syrup holds them together.",
+    "Both countries have a claim. Early recipes under the name were for other biscuits, and the oat version appears in both places by about 1920. Coconut came a little later. They should not be confused with the hard army biscuit nicknamed the Anzac tile, which soldiers ate in place of bread."
+  ],
+  "sources": [
+    {
+      "title": "Anzac biscuit, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Anzac_biscuit"
+    },
+    {
+      "title": "Anzac biscuit recipes, Australian War Memorial",
+      "url": "https://www.awm.gov.au/articles/encyclopedia/anzac/biscuit/recipe"
+    },
+    {
+      "title": "What you can and can’t call Anzac biscuits, SBS News",
+      "url": "https://www.sbs.com.au/news/article/what-you-can-and-cant-call-anzac-biscuits/htzkgflfi"
+    }
+  ],
+  "origins": ["australia", "new-zealand"],
+  "families": ["cakes-and-bakes"],
+  "related": [
+    {
+      "slug": "lamington",
+      "why": "Coconut on the outside this time, over chocolate and sponge."
+    },
+    {
+      "slug": "pavlova",
+      "why": "Another sweet that both Australia and New Zealand claim."
+    }
+  ],
+  "photo": {
+    "file": "anzac-biscuits",
+    "alt": "A stack of Anzac biscuits tied with string on a dark tray, a salted rosemary version with sprigs of rosemary beside it",
+    "author": "May Lawrence",
+    "licence": "Unsplash Licence",
+    "licenceUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/brown-cookies-on-white-ceramic-plate-cJv5jZn3n2g",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Anzac biscuits",
+      "author": "Edmonds",
+      "url": "https://edmondscooking.co.nz/recipes/biscuits/anzac-biscuits",
+      "minutes": 25,
+      "serves": "1 tray",
+      "difficulty": "Easy",
+      "diets": ["vegetarian"],
+      "summary": "From a New Zealand baking brand. Melt butter with golden syrup, add bicarbonate of soda in boiling water, and stir into the dry ingredients. Flatten with a fork and bake.",
+      "ingredients": [
+        ["1/2 cup", "plain flour"],
+        ["1/3 cup", "sugar"],
+        ["2/3 cup", "desiccated coconut"],
+        ["3/4 cup", "rolled oats"],
+        ["50 g", "butter"],
+        ["1 tbsp", "golden syrup"],
+        ["1/2 tsp", "bicarbonate of soda"],
+        ["2 tbsp", "boiling water"]
+      ]
+    },
+    {
+      "title": "Golden Anzac biscuits",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/anzac-biscuits-golden-oatmeal-cookies/",
+      "video": "eQvPN7Zlck0",
+      "minutes": 30,
+      "serves": "Makes 16 to 18",
+      "difficulty": "Easy",
+      "diets": ["vegetarian"],
+      "summary": "The bicarbonate of soda goes straight into the hot butter and syrup, where it fizzes up. Bake for 12 minutes if you like them chewy, or 15 for crisp.",
+      "ingredients": [
+        ["1 cup", "plain flour"],
+        ["1 cup", "rolled oats"],
+        ["1 cup", "desiccated coconut"],
+        ["3/4 cup", "caster sugar"],
+        ["150 g", "unsalted butter"],
+        ["4 tbsp", "golden syrup"],
+        ["1 tsp", "bicarbonate of soda"]
+      ]
+    }
+  ],
+  "variations": []
+}

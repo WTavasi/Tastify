@@ -1,0 +1,128 @@
+{
+  "slug": "laksa",
+  "name": "Laksa",
+  "otherNames": ["Curry laksa", "Laksa lemak", "Asam laksa"],
+  "summary": "Spicy noodle soup with two personalities: one creamy with coconut, one sour with tamarind and fish.",
+  "facts": {
+    "cooked": "A pounded spice paste fried in oil, then made into soup",
+    "tastes": "Hot, fragrant, and either creamy or sour",
+    "servedWith": "Prawns, tofu puffs, bean sprouts, mint and lime"
+  },
+  "story": [
+    "Laksa comes from Peranakan cooking, the food of families descended from Chinese settlers in the Malay world. It is eaten across Malaysia, Singapore and Indonesia, and there are many local versions.",
+    "They fall into two broad groups. Curry laksa is enriched with coconut milk. Asam laksa, the kind Penang is known for, has no coconut milk: its broth is made with fish and sharpened with tamarind. Both start with a paste of chillies, shallots or onions, lemongrass and shrimp paste."
+  ],
+  "sources": [
+    {
+      "title": "Laksa, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Laksa"
+    },
+    {
+      "title": "Penang asam laksa, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/penang-asam-laksa/v9opmhc2w"
+    }
+  ],
+  "origins": ["malaysia", "singapore", "indonesia"],
+  "families": ["noodle-soups"],
+  "related": [
+    {
+      "slug": "pho",
+      "why": "A clear, gently spiced noodle soup, where laksa is thick and fiery."
+    },
+    {
+      "slug": "satay",
+      "why": "Another dish from the same countries that begins with a pounded spice paste."
+    }
+  ],
+  "photo": {
+    "file": "laksa",
+    "alt": "A white bowl of laksa with yellow noodles, prawns, bean sprouts and two egg halves in orange broth, seen from directly above",
+    "author": "Nunun Dy",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/delicious-laksa-noodle-soup-with-shrimp-and-egg-36359897/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Malay curry laksa",
+      "author": "Leanne Kitchen, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/malay-curry-laksa-laksa-lemak/31sasnk6t",
+      "variation": "curry",
+      "minutes": 70,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Blend soaked chillies and dried shrimp with the aromatics and fry the paste until fragrant. Simmer chicken and prawns in stock, stir in coconut milk, and pour it over rice noodles.",
+      "ingredients": [
+        ["450 g", "chicken thighs"],
+        ["12 large", "raw king prawns"],
+        ["500 ml", "coconut milk"],
+        ["1.5 litres", "chicken stock"],
+        ["500 g", "fresh thin rice noodles"],
+        ["12", "fish balls"],
+        ["150 g", "tofu puffs"],
+        ["200 g", "bean sprouts"],
+        ["8 small", "dried red chillies"],
+        ["2 tbsp", "dried shrimp"],
+        ["5", "shallots"],
+        ["1 tbsp", "galangal"],
+        ["3 cloves", "garlic"],
+        ["2 stalks", "lemongrass"],
+        ["6", "candlenuts"],
+        ["1 tbsp", "shrimp paste (belacan)"],
+        ["2 tsp", "ground coriander"],
+        ["1 tsp each", "cumin, turmeric and paprika"],
+        ["2 1/2 tsp", "palm sugar"],
+        ["60 ml", "vegetable oil"],
+        ["To serve", "Vietnamese mint and lime"]
+      ]
+    },
+    {
+      "title": "Penang asam laksa",
+      "author": "Aim Aris, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/penang-asam-laksa/v9opmhc2w",
+      "variation": "asam",
+      "minutes": 40,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Boil the mackerel with dried tamarind, then flake it back into its own stock. Fry the chilli paste, add the stock and tamarind, and serve over noodles with pineapple, cucumber and mint.",
+      "ingredients": [
+        ["1 kg", "mackerel"],
+        ["250 g", "dried laksa noodles"],
+        ["80 g, plus 6 dried slices", "tamarind paste"],
+        ["20", "dried chillies"],
+        ["4", "bird’s eye chillies"],
+        ["3", "red onions"],
+        ["1 tbsp", "shrimp paste (belacan)"],
+        ["1 stalk", "lemongrass"],
+        ["2 tbsp", "fish sauce"],
+        ["2 tbsp", "sugar"],
+        ["80 ml", "vegetable oil"],
+        ["1 small", "pineapple"],
+        ["1 long", "cucumber"],
+        ["1", "iceberg lettuce"],
+        ["1 bunch each", "mint and Vietnamese mint"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "curry",
+      "name": "Curry laksa",
+      "place": "Malaysia and Singapore",
+      "cooked": "Coconut milk stirred into a spiced stock",
+      "tastes": "Creamy, hot and slightly sweet",
+      "difference": "Coconut milk makes it rich. It is also called laksa lemak."
+    },
+    {
+      "slug": "asam",
+      "name": "Asam laksa",
+      "place": "Penang, Malaysia",
+      "cooked": "Fish broth soured with tamarind",
+      "tastes": "Sour, hot and strongly of fish",
+      "difference": "No coconut milk. The sourness is the point."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "dolma",
+  "name": "Dolma",
+  "otherNames": ["Sarma", "Tolma", "Dolmades", "Stuffed vine leaves"],
+  "summary": "Vine leaves rolled around rice, herbs and often meat, packed tightly in a pot and simmered.",
+  "facts": {
+    "rice": "Long or short-grain",
+    "cooked": "Rolled by hand, then simmered under a weight",
+    "tastes": "Tangy leaf, soft rice, dill and mint",
+    "servedWith": "Yoghurt, lemon and bread"
+  },
+  "story": [
+    "The name comes from a Turkic word for “stuffed”, and the family is wide: leaves, peppers, courgettes and more can all be filled. In Turkey, the rolled kind is often called sarma, meaning “wrapped”. In Armenia it is tolma, and in Greece the vine leaf version is dolmades.",
+    "Many countries around the eastern Mediterranean and the Caucasus call it their own. In 2017 UNESCO listed dolma making in Azerbaijan as living heritage. It is often made by several people at once, because there is a lot of rolling to do."
+  ],
+  "sources": [
+    {
+      "title": "Dolma, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dolma"
+    },
+    {
+      "title": "Dolma making and sharing tradition, UNESCO",
+      "url": "https://ich.unesco.org/en/RL/dolma-making-and-sharing-tradition-a-marker-of-cultural-identity-01188"
+    },
+    {
+      "title": "Stuffed vine leaves, Ozlem’s Turkish Table",
+      "url": "https://ozlemsturkishtable.com/2010/08/grapevine-leaves-stuffed-with-aromatic-rice-vegetarian-and-with-rice-and-ground-meat-zeytinyagli-ve-etli-sarma/"
+    }
+  ],
+  "origins": ["turkey", "armenia", "azerbaijan"],
+  "families": ["rice"],
+  "related": [
+    {
+      "slug": "lahmacun",
+      "why": "Minced meat and herbs again, spread on thin bread instead of rolled in a leaf."
+    },
+    {
+      "slug": "mujaddara",
+      "why": "Rice from the same part of the world, with lentils and fried onions."
+    }
+  ],
+  "photo": {
+    "file": "dolma",
+    "alt": "Stuffed vine leaves on a white plate with fresh mint, a wedge of lemon and a slice of tomato, seen from above",
+    "author": "Anthony Rahayel",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/delicious-stuffed-grape-leaves-with-lemon-garnish-38706538/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Etli sarma, stuffed vine leaves with meat",
+      "author": "Özlem Warren, Ozlem’s Turkish Table",
+      "url": "https://ozlemsturkishtable.com/2010/08/grapevine-leaves-stuffed-with-aromatic-rice-vegetarian-and-with-rice-and-ground-meat-zeytinyagli-ve-etli-sarma/",
+      "variation": "sarma",
+      "minutes": 55,
+      "serves": "4 to 6",
+      "difficulty": "Medium",
+      "diets": ["gluten-free"],
+      "summary": "A family recipe from Istanbul. Mix the meat with rice, onion, dill, parsley and dried mint, roll it in vine leaves and cook gently. Serve with plain yoghurt.",
+      "ingredients": [
+        ["30", "vine leaves"],
+        ["350 g", "minced lamb or beef"],
+        ["115 g", "long grain rice"],
+        ["2 small", "onions"],
+        ["1 bunch each", "dill and parsley"],
+        ["1 tsp", "dried mint"],
+        ["3 tbsp", "olive oil"],
+        ["240 ml", "water"],
+        ["6 tbsp or more", "plain yoghurt"]
+      ]
+    },
+    {
+      "title": "Stuffed vine leaves",
+      "author": "Joanna Chery, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/stuffed-vine-leaves/j2rvkm581",
+      "minutes": 75,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["gluten-free"],
+      "summary": "Rinse the leaves well, because they come in brine. Fry onion with cumin, mix it with rice, beef and herbs, and roll. Serve with lemon and yoghurt.",
+      "ingredients": [
+        ["35", "vine leaves in brine"],
+        ["240 ml by volume", "long-grain white rice"],
+        ["225 g", "minced beef"],
+        ["1", "onion"],
+        ["1/2 tsp", "ground cumin"],
+        ["60 ml by volume", "dill"],
+        ["1 tsp", "mint"],
+        ["1 1/2 tbsp", "olive oil"],
+        ["To serve", "lemon and plain yoghurt"]
+      ]
+    },
+    {
+      "title": "Meat-stuffed dolmades",
+      "author": "Lyndey Milan, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/meat-stuffed-dolmades/v6t1hfle2",
+      "variation": "dolmades",
+      "minutes": 60,
+      "serves": "Makes 60",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "A big Greek batch cooked in tomato sauce. Weigh the rolls down with plates so that they hold together, and finish with lemon juice.",
+      "ingredients": [
+        ["60", "vine leaves"],
+        ["1 kg", "minced beef"],
+        ["200 g", "short grain rice"],
+        ["1 large", "red onion"],
+        ["1/2 bunch", "dill"],
+        ["1 handful", "dried mint"],
+        ["500 ml", "tomato sauce"],
+        ["40 g", "butter"],
+        ["150 ml", "olive oil"],
+        ["1", "lemon"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "sarma",
+      "name": "Sarma",
+      "place": "Turkey",
+      "cooked": "Rolled in vine or cabbage leaves",
+      "tastes": "Tangy, with dill and mint",
+      "difference": "Sarma means wrapped. The filling is rolled in a leaf, not packed into a vegetable."
+    },
+    {
+      "slug": "dolmades",
+      "name": "Dolmades",
+      "place": "Greece",
+      "cooked": "Simmered in stock or sauce",
+      "tastes": "Lemony and herby",
+      "difference": "Often served with tomato sauce or an egg and lemon sauce."
+    }
+  ]
+}

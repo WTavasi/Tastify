@@ -1,0 +1,90 @@
+{
+  "slug": "pizza-margherita",
+  "name": "Pizza Margherita",
+  "otherNames": ["Margherita pizza"],
+  "summary": "Tomato, mozzarella and basil on a blistered crust, baked fast in a very hot oven.",
+  "facts": {
+    "cooked": "Baked for a minute or two in a wood-fired oven, longer at home",
+    "tastes": "Sweet tomato, milky cheese, charred crust",
+    "servedWith": "Nothing else is needed"
+  },
+  "story": [
+    "A well-known story says that in 1889 a Naples pizza maker made this for Queen Margherita, in the red, white and green of the Italian flag. Pizzas with the same toppings were described decades earlier, though, so the name may be newer than the dish.",
+    "What is certain is the skill behind it. The art of the Neapolitan pizza maker is on UNESCO’s list of living heritage. About 3,000 of them work in Naples, shaping dough by hand and turning it in a wood-fired oven."
+  ],
+  "sources": [
+    {
+      "title": "Pizza Margherita, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pizza_Margherita"
+    },
+    {
+      "title": "Art of Neapolitan pizzaiuolo, UNESCO",
+      "url": "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722"
+    }
+  ],
+  "origins": ["italy"],
+  "families": ["flatbreads"],
+  "related": [
+    {
+      "slug": "lahmacun",
+      "why": "A thinner, crisper round, topped with spiced meat and no cheese."
+    },
+    {
+      "slug": "khachapuri",
+      "why": "More bread and melted cheese, shaped like a boat."
+    }
+  ],
+  "photo": {
+    "file": "pizza-margherita",
+    "alt": "A whole pizza Margherita with torn mozzarella and a sprig of basil on tomato sauce, seen from directly above",
+    "author": "Giona Mason",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/top-view-of-pizza-19260786/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Pizza Margherita",
+      "author": "GialloZafferano",
+      "url": "https://www.giallozafferano.com/recipes/Pizza-Margherita.html",
+      "timeNote": "45 minutes, plus time for the dough to rise",
+      "serves": "Makes 3",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Knead two flours with water, yeast and salt until smooth, then let the dough rest and rise. Stretch it, top it with tomato, mozzarella and basil, and bake.",
+      "ingredients": [
+        ["2 2/3 cups", "type 00 flour"],
+        ["1 1/2 cups", "Manitoba or strong flour"],
+        ["1 1/3 cups", "water"],
+        ["1 1/4 tsp", "fresh yeast"],
+        ["1 1/2 tsp", "fine salt"],
+        ["1 1/4 cups", "tomato purée"],
+        ["225 g", "mozzarella"],
+        ["To taste", "basil"],
+        ["To taste", "olive oil"]
+      ]
+    },
+    {
+      "title": "Neapolitan pizza Margherita",
+      "author": "Johnny Di Francesco, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/pizza-margherita/azulakafs",
+      "timeNote": "35 minutes, plus up to 26 hours for the dough",
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Very little yeast and a long rise give the dough its flavour. Press it out from the middle, leaving a thick rim. Top it lightly with tomatoes, buffalo mozzarella, basil and oil.",
+      "ingredients": [
+        ["1 kg", "00 pizza flour"],
+        ["600 ml", "water"],
+        ["1.5 g", "fresh yeast"],
+        ["30 g, plus 1 tsp", "fine sea salt"],
+        ["400 g", "tinned tomatoes"],
+        ["80 g", "buffalo mozzarella"],
+        ["A handful", "basil"],
+        ["To drizzle", "olive oil"]
+      ]
+    }
+  ],
+  "variations": []
+}

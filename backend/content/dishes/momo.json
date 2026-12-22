@@ -26,6 +26,10 @@
   "families": ["stuffed-doughs"],
   "related": [
     {
+      "slug": "jiaozi",
+      "why": "The Chinese dumpling, boiled or fried and dipped in black vinegar."
+    },
+    {
       "slug": "pierogi",
       "why": "Europe’s answer to the filled dumpling: boiled, mild and topped with fried onions."
     }

@@ -19,8 +19,12 @@
     }
   ],
   "origins": ["brazil"],
-  "families": [],
+  "families": ["stews"],
   "related": [
+    {
+      "slug": "beef-bourguignon",
+      "why": "France’s slow pot of meat and smoky bacon, with wine instead of beans."
+    },
     {
       "slug": "gallo-pinto",
       "why": "Black beans again, this time fried into the rice instead of served beside it."

@@ -46,5 +46,23 @@
     "name": "Rice puddings",
     "headline": "Rice, milk and patience",
     "intro": "Rice and milk, cooked slowly until one thickens the other. The perfume is what tells them apart."
+  },
+  {
+    "slug": "noodle-soups",
+    "name": "Noodle soups",
+    "headline": "It all starts with the broth",
+    "intro": "A bowl of noodles stands or falls on the liquid around it. Some of these broths simmer for hours. Others get their strength from a fried spice paste."
+  },
+  {
+    "slug": "stews",
+    "name": "Stews",
+    "headline": "Low heat and plenty of time",
+    "intro": "Tough cuts, beans and nuts all reward patience. Each of these cooks gently until the meat is soft and the liquid is full of flavour."
+  },
+  {
+    "slug": "cakes-and-bakes",
+    "name": "Cakes and bakes",
+    "headline": "Something sweet from the oven",
+    "intro": "Sponge, meringue and oat biscuits have little in common except an oven and a sweet tooth. These are the ones people bake to share."
   }
 ]

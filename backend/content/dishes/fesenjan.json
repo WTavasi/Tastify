@@ -1,0 +1,99 @@
+{
+  "slug": "fesenjan",
+  "name": "Fesenjan",
+  "otherNames": ["Fesenjoon", "Khoresh-e fesenjan"],
+  "summary": "Chicken or duck in a dark, glossy sauce of ground walnuts and pomegranate, both sweet and sour.",
+  "facts": {
+    "cooked": "Simmered until the walnuts thicken the sauce",
+    "tastes": "Sweet, sour and nutty",
+    "servedWith": "Steamed rice"
+  },
+  "story": [
+    "Fesenjan is one of Iran’s best-loved khoresh, the stews that are spooned over rice. Ground walnuts give it body, and pomegranate gives it an edge. How sweet or sour it should be is a matter of family opinion.",
+    "A recipe appears in an Iranian cookbook from 1881. It is often made for special occasions, including Yalda Night, when families stay up together through the longest night of the year. Duck and other birds are traditional, and chicken is now common."
+  ],
+  "sources": [
+    {
+      "title": "Fesenjān, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fesenj%C4%81n"
+    },
+    {
+      "title": "Fesenjan, My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/the-nosher/fesenjan-persian-chicken-stew-recipe/"
+    }
+  ],
+  "origins": ["iran"],
+  "families": ["stews"],
+  "related": [
+    {
+      "slug": "plov",
+      "why": "Rice from Central Asia that also mixes savoury with fruit."
+    },
+    {
+      "slug": "biryani",
+      "why": "Another dish for celebrations, with Persian roots in its name."
+    }
+  ],
+  "photo": {
+    "file": "fesenjan",
+    "alt": "A black pot of dark fesenjan scattered with walnuts, pomegranate seeds and herbs, with cut pomegranates beside it, seen from directly above",
+    "author": "Lekhashree G",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:TRADITIONAL_PERSIAN_CUISINE-_Bangalore_-_Karnataka_-_IMG_7678.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Fesenjan, Persian chicken stew",
+      "author": "Jennifer Abadi, My Jewish Learning",
+      "url": "https://www.myjewishlearning.com/the-nosher/fesenjan-persian-chicken-stew-recipe/",
+      "video": "jmNCu7QzFIs",
+      "minutes": 95,
+      "serves": "4 to 6",
+      "difficulty": "Medium",
+      "diets": ["dairy-free", "gluten-free"],
+      "summary": "Toast ground walnuts until brown. Brown the chicken, soften the onion, then simmer everything with pomegranate and lime juice until the sauce is thick.",
+      "ingredients": [
+        ["about 1.4 kg", "chicken legs or thighs"],
+        ["1 1/4 cups, ground", "walnuts"],
+        ["300 ml", "pomegranate juice"],
+        ["60 ml", "lime juice"],
+        ["2 1/2 tbsp", "tomato paste"],
+        ["1 medium", "onion"],
+        ["1 1/2 to 2 tbsp", "brown sugar"],
+        ["1/4 tsp", "ground cinnamon"],
+        ["3/4 tsp in all", "sweet and smoked paprika"],
+        ["1 to 1 1/4 tsp", "salt"],
+        ["1/8 tsp", "black pepper"],
+        ["4 to 5 tbsp", "vegetable oil"],
+        ["2 to 3 tbsp, optional", "fresh coriander"]
+      ]
+    },
+    {
+      "title": "Fesenjun, walnut and pomegranate chicken",
+      "author": "Dani Valent, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/fesenjun-walnut-and-pomegranate-chicken-stew/8qvjhvpcu",
+      "minutes": 60,
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Blend the walnuts with water into a paste. Simmer the chicken with turmeric and nutmeg, then stir in the paste, pomegranate molasses and saffron. The page also has a barberry rice to go with it.",
+      "ingredients": [
+        ["1.5 kg", "boneless chicken thighs"],
+        ["400 g", "walnuts"],
+        ["250 ml", "pomegranate molasses"],
+        ["2", "onions"],
+        ["1 g", "saffron"],
+        ["2 tsp", "turmeric"],
+        ["2 tsp", "black pepper"],
+        ["1/3, or 1 tsp ground", "nutmeg"],
+        ["2 tsp", "salt"],
+        ["2 tbsp in all", "sugar"],
+        ["125 ml", "olive oil"],
+        ["To serve", "pomegranate seeds and parsley"]
+      ]
+    }
+  ],
+  "variations": []
+}

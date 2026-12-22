@@ -1,0 +1,120 @@
+{
+  "slug": "khachapuri",
+  "name": "Khachapuri",
+  "otherNames": ["Adjaruli khachapuri", "Georgian cheese bread"],
+  "summary": "Bread filled with melted cheese. The best-known one is a boat, with an egg yolk stirred in at the table.",
+  "facts": {
+    "cooked": "Baked in a hot oven",
+    "tastes": "Salty, stretchy cheese and fresh bread",
+    "servedWith": "Butter and egg stirred into the cheese"
+  },
+  "story": [
+    "Khachapuri is Georgia’s national dish, and its making is on the country’s list of living heritage. Economists in Tbilisi even use the cost of making one to follow inflation, in what they call the khachapuri index.",
+    "Every region has its own shape. Imeruli, from the west, is round and closed. Adjaruli, from the Black Sea coast, is open like a boat, and the yolk is said to be the sun. Tear off the crust and dip it in the middle. Outside Georgia, mozzarella and feta often stand in for the local cheeses."
+  ],
+  "sources": [
+    {
+      "title": "Khachapuri, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Khachapuri"
+    }
+  ],
+  "origins": ["georgia"],
+  "families": ["flatbreads"],
+  "related": [
+    {
+      "slug": "pizza-margherita",
+      "why": "Naples’s way with dough, cheese and a very hot oven."
+    },
+    {
+      "slug": "lahmacun",
+      "why": "A flatbread from nearby, covered in spiced meat instead of cheese."
+    }
+  ],
+  "photo": {
+    "file": "khachapuri",
+    "alt": "A boat-shaped khachapuri with melted cheese, an egg yolk and cubes of butter, on a blue and white oval plate seen from above",
+    "author": "Valeria Boltneva",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/khachapuri-with-egg-and-butter-on-plate-37924786/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Adjaruli khachapuri",
+      "author": "Dominic Smith, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/adjaruli-khachapuri/fc5xtbi5n",
+      "variation": "adjaruli",
+      "timeNote": "45 minutes, plus 45 minutes to rise",
+      "serves": "2",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Roll a soft yeasted dough into two ovals, fill them with cheese and herbs, and shape the sides into boats. Bake very hot, with an egg in the middle.",
+      "ingredients": [
+        ["450 g", "bread flour"],
+        ["2 tsp", "dried yeast"],
+        ["250 ml", "milk"],
+        ["4, plus 1 yolk", "eggs"],
+        ["200 g", "mozzarella"],
+        ["180 g", "firm ricotta"],
+        ["1 tbsp", "parsley"],
+        ["1 tbsp", "chives"],
+        ["1 tsp", "caster sugar"],
+        ["1 tbsp", "grapeseed oil"],
+        ["To serve, optional", "butter"]
+      ]
+    },
+    {
+      "title": "Khachapuri",
+      "author": "Susan Reid, King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/recipes/khachapuri-georgian-cheese-bread-recipe",
+      "variation": "adjaruli",
+      "minutes": 240,
+      "serves": "Makes 4",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "An enriched dough with a little ground coriander, filled with three cheeses. Each boat gets a cold egg near the end of baking and a knob of butter.",
+      "ingredients": [
+        ["330 g, plus 14 g", "bread flour"],
+        ["227 g", "milk"],
+        ["43 g, plus 19 g", "butter"],
+        ["2 tsp", "dried yeast"],
+        ["227 g", "mozzarella"],
+        ["113 g", "ricotta"],
+        ["57 g", "feta"],
+        ["6 large", "eggs"],
+        ["1 1/2 tsp", "sugar"],
+        ["1/2 tsp", "ground coriander"],
+        ["2 tsp in all", "salt"],
+        ["1/2 to 1 tsp", "black pepper"],
+        ["2 tbsp each", "parsley and chives"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "adjaruli",
+      "name": "Adjaruli",
+      "place": "Adjara, on the Black Sea",
+      "cooked": "Baked open, with egg added",
+      "tastes": "Rich, runny and salty",
+      "difference": "Shaped like a boat, and finished with egg yolk and butter."
+    },
+    {
+      "slug": "imeruli",
+      "name": "Imeruli",
+      "place": "Imereti, western Georgia",
+      "cooked": "Baked or pan-cooked as a closed round",
+      "tastes": "Mild and salty",
+      "difference": "A closed round with the cheese sealed inside."
+    },
+    {
+      "slug": "megruli",
+      "name": "Megruli",
+      "place": "Samegrelo, western Georgia",
+      "cooked": "Baked with extra cheese on top",
+      "tastes": "Saltier and cheesier",
+      "difference": "Like Imeruli, with more cheese over the top."
+    }
+  ]
+}

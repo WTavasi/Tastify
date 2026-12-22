@@ -1,0 +1,91 @@
+{
+  "slug": "lamington",
+  "name": "Lamington",
+  "otherNames": [],
+  "summary": "Squares of sponge dipped in thin chocolate icing and rolled in coconut.",
+  "facts": {
+    "cooked": "Baked, cut, dipped and rolled",
+    "tastes": "Light sponge, chocolate and coconut",
+    "servedWith": "Tea, and sometimes jam and cream in the middle"
+  },
+  "story": [
+    "Lamingtons are thought to be named after Lord Lamington, governor of Queensland from 1896 to 1901, or perhaps his wife. One story says his French chef, faced with unexpected guests, dipped leftover sponge in chocolate and coconut.",
+    "Nobody has proved who made the first one. What is known is that a recipe for Lamington cakes was printed in a Queensland newspaper in 1900, and had reached Sydney and New Zealand by 1902. The icing is thin on purpose, so that it soaks into the edge of the cake."
+  ],
+  "sources": [
+    {
+      "title": "Lamington, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lamington"
+    }
+  ],
+  "origins": ["australia"],
+  "families": ["cakes-and-bakes"],
+  "related": [
+    {
+      "slug": "anzac-biscuits",
+      "why": "Coconut again, baked into an oat biscuit."
+    },
+    {
+      "slug": "pavlova",
+      "why": "The other famous dessert from this part of the world."
+    }
+  ],
+  "photo": {
+    "file": "lamington",
+    "alt": "Lamingtons on a wooden board, one with a bite taken out to show the pale sponge under the chocolate and coconut, seen from above",
+    "author": "jules",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamingtons-2.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Lamingtons",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/classic-lamingtons/",
+      "video": "vma9rf4-atk",
+      "timeNote": "65 minutes, plus chilling and setting",
+      "serves": "Makes 15",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Bake a butter cake, cut it into squares and freeze for an hour so that it holds together. Dip in icing, roll in coconut and leave to set. Jam and cream are optional.",
+      "ingredients": [
+        ["260 g", "plain flour"],
+        ["220 g", "caster sugar"],
+        ["125 g, plus 15 g", "unsalted butter"],
+        ["3", "eggs"],
+        ["125 ml", "milk"],
+        ["3 1/2 tsp", "baking powder"],
+        ["1/2 tsp", "vanilla extract"],
+        ["480 g", "icing sugar"],
+        ["22 g", "cocoa powder"],
+        ["3 to 4 cups", "desiccated coconut"],
+        ["150 ml", "boiling water"],
+        ["To fill, optional", "strawberry jam and cream"]
+      ]
+    },
+    {
+      "title": "Classic lamington",
+      "author": "Lyndey Milan, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/classic-lamington/z49b7cotq",
+      "minutes": 55,
+      "serves": "Makes 20",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "A lighter cake, raised by well-beaten eggs. The icing has dark chocolate as well as cocoa. Bake the sponge a day ahead if you can, because it cuts more cleanly.",
+      "ingredients": [
+        ["4", "eggs"],
+        ["300 g in all", "caster sugar"],
+        ["150 g", "self-raising flour"],
+        ["35 g", "cornflour"],
+        ["25 g", "butter"],
+        ["260 g", "dark chocolate"],
+        ["20 g", "cocoa powder"],
+        ["216 g", "shredded coconut"],
+        ["280 ml in all", "boiling water"]
+      ]
+    }
+  ],
+  "variations": []
+}
