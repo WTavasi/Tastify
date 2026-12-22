@@ -1,0 +1,88 @@
+{
+  "slug": "suya",
+  "name": "Suya",
+  "otherNames": ["Tsire"],
+  "summary": "Thin slices of beef in a fiery peanut and ginger rub, grilled on sticks at evening street stalls.",
+  "facts": {
+    "cooked": "Grilled over an open fire",
+    "tastes": "Ground peanut, ginger, chilli, smoke",
+    "servedWith": "Raw onion, tomato and more spice"
+  },
+  "story": [
+    "Suya comes from the Hausa people of northern Nigeria, who still mostly call it tsire. Hausa men known as mai suya traditionally prepare and sell it, slicing the meat thin before it is spiced and grilled.",
+    "The seasoning, yaji, is built on ground peanut cake, ginger and dried chilli. There is no single recipe, and sellers have their own mixes. Suya is now eaten all over Nigeria, and similar grilled meats are common across West Africa."
+  ],
+  "sources": [
+    {
+      "title": "Suya, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Suya"
+    }
+  ],
+  "origins": ["nigeria"],
+  "families": ["skewers"],
+  "related": [
+    {
+      "slug": "satay",
+      "why": "Also grilled on sticks and also about peanuts, but here they become a sauce for dipping."
+    },
+    {
+      "slug": "jollof-rice",
+      "why": "Another dish Nigeria is known for: rice cooked in a tomato and chilli sauce."
+    }
+  ],
+  "photo": {
+    "file": "suya",
+    "alt": "Five suya skewers with chopped onion and tomato on an oval plate",
+    "author": "WhisperToMe",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:SuyavarietiesTX.JPG",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Suya",
+      "author": "Chef Lola’s Kitchen",
+      "url": "https://cheflolaskitchen.com/suya/",
+      "minutes": 105,
+      "serves": "Makes 22",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "Slice the beef thinly, season it and chill for at least an hour. Thread it onto soaked skewers, coat well with suya spice and cook in a hot oven or air fryer, turning once.",
+      "ingredients": [
+        ["1.1 kg", "flank, skirt or sirloin beef"],
+        ["½ to 1 tsp", "salt"],
+        ["½ tsp", "beef bouillon powder"],
+        ["To taste", "cayenne pepper (optional)"],
+        ["about 90 g", "suya spice, plus more to finish"],
+        ["1 tbsp", "peanut oil"]
+      ]
+    },
+    {
+      "title": "Suya with a peanut rub",
+      "author": "Lauren Paige Richeson, Taste of Home",
+      "url": "https://www.tasteofhome.com/recipes/beef-suya/",
+      "minutes": 160,
+      "serves": "8",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "Chop peanuts finely in a food processor with paprika, ginger and chilli. Coat the oiled beef and chill for two hours, then thread it onto skewers and grill over a medium-high heat.",
+      "ingredients": [
+        ["145 g", "salted peanuts"],
+        ["1 tbsp", "paprika"],
+        ["2 tsp", "onion powder"],
+        ["2 tsp", "ground ginger"],
+        ["1 tsp", "chilli flakes"],
+        ["1 tsp", "garlic powder"],
+        ["900 g", "sirloin beef, thinly sliced"],
+        ["2 tbsp", "rapeseed oil"],
+        ["1 tsp", "salt"],
+        ["1", "onion, in wedges"],
+        ["1 large", "tomato, in wedges"],
+        ["To serve", "fresh coriander"]
+      ]
+    }
+  ],
+  "variations": []
+}

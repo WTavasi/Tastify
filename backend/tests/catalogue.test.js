@@ -43,6 +43,12 @@ test('every dish can be found by its name and its other names', () => {
   }
 });
 
+test('a dish name wins over the ingredients inside it, even half typed', () => {
+  assert.equal(names('rice and peas')[0], 'Rice and peas');
+  assert.equal(names('rice and pe')[0], 'Rice and peas');
+  assert.ok(names('rice, peas').includes('Paella'), 'a list still means ingredients');
+});
+
 test('a vegan recipe also suits vegetarians, pescatarians and people avoiding dairy', () => {
   assert.ok(names('vegan').includes('Mujaddara'));
   for (const diet of ['vegetarian', 'pescatarian', 'dairy free'])

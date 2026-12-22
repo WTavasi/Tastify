@@ -694,6 +694,9 @@ main:focus {
   margin-bottom: 1.75rem;
 }
 .more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   margin-top: 2.5rem;
 }
 .facts {

@@ -14,7 +14,10 @@
     "On the coast, fishermen used seafood instead. The word paella is also the name of the pan, whose wide base helps to form socarrat, the toasted layer of rice at the bottom."
   ],
   "sources": [
-    { "title": "Paella, Wikipedia", "url": "https://en.wikipedia.org/wiki/Paella" },
+    {
+      "title": "Paella, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paella"
+    },
     {
       "title": "The Valencian paella, Visit València",
       "url": "https://www.visitvalencia.com/en/what-to-do-valencia/gastronomy/what-to-eat/paella-valenciana-recipe"
@@ -26,6 +29,14 @@
     {
       "slug": "jollof-rice",
       "why": "Another rice dish that builds its flavour on fried tomato before the rice goes in."
+    },
+    {
+      "slug": "pilau",
+      "why": "Rice that also drinks up a seasoned stock, with warm whole spices in place of saffron."
+    },
+    {
+      "slug": "biryani",
+      "why": "Saffron again, over rice that is layered with spiced meat and steamed."
     }
   ],
   "photo": {

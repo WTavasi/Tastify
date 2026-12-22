@@ -10,5 +10,41 @@
     "name": "Citrus-cured fish",
     "headline": "Fish, citrus and no heat",
     "intro": "Two coasts of the Pacific, and one idea: let sharp juice turn raw fish firm and white. What goes in afterwards sets them apart."
+  },
+  {
+    "slug": "maize",
+    "name": "Maize staples",
+    "headline": "Maize, and what to do with it",
+    "intro": "Maize was first grown in the Americas and is now a daily staple on several continents. These dishes start with maize flour and little else. The differences are in how it is worked and cooked."
+  },
+  {
+    "slug": "dumplings",
+    "name": "Stuffed dumplings",
+    "headline": "Good things in small parcels",
+    "intro": "A thin wrapper of dough, a filling and a tight seal. The folds, the fillings and the choice between boiling and steaming tell you where you are."
+  },
+  {
+    "slug": "flatbreads",
+    "name": "Flatbreads",
+    "headline": "Bread you can eat a meal from",
+    "intro": "These breads do more than sit on the side. They carry the food, and sometimes replace the plate and the cutlery too."
+  },
+  {
+    "slug": "skewers",
+    "name": "Skewers and grills",
+    "headline": "Meat, sticks and fire",
+    "intro": "Small pieces cook quickly and catch the smoke. What changes from place to place is the seasoning, and whether it goes on before the fire or waits in a bowl beside it."
+  },
+  {
+    "slug": "rice-and-beans",
+    "name": "Rice and beans",
+    "headline": "Two staples, one plate",
+    "intro": "Rice and beans keep company across the Americas and well beyond. Some cooks simmer them together from the start. Others wait until the next day and fry what is left."
+  },
+  {
+    "slug": "rice-puddings",
+    "name": "Rice puddings",
+    "headline": "Rice, milk and patience",
+    "intro": "Rice and milk, cooked slowly until one thickens the other. The perfume is what tells them apart."
   }
 ]

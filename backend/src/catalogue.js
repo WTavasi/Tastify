@@ -1,5 +1,6 @@
 import { DatabaseSync } from 'node:sqlite';
 import { suits } from './diets.js';
+import { suggest, SUGGESTIONS } from './suggestions.js';
 
 /** How much a match counts, in the order of dish_index's columns. A name matters most and a story least. */
 const WEIGHTS = '0, 12, 8, 6, 5, 4, 3, 1';
@@ -66,6 +67,9 @@ export function openCatalogue(file) {
     'SELECT amount, item FROM ingredient WHERE recipe = ? ORDER BY position',
   );
   const relatedOf = all('SELECT related, why FROM related_dish WHERE dish = ? ORDER BY rowid');
+  const flavoursOf = all(`
+    SELECT DISTINCT k.slug, k.name FROM recipe r JOIN recipe_ingredient ri ON ri.recipe = r.id
+    JOIN known_ingredient k ON k.slug = ri.ingredient WHERE r.dish = ? AND k.basic = 0 ORDER BY k.slug`);
   const indexed = all('SELECT count(*) AS total FROM dish_index WHERE dish_index MATCH ?');
   const searchable = all(
     'SELECT name, other_names AS otherNames, places, families, recipes, ingredients FROM dish_index',
@@ -194,6 +198,27 @@ export function openCatalogue(file) {
     return [...best.values()];
   }
 
+  /** What each dish shares with others is fixed once built, so it is only read once. */
+  const traits = allDishes().map((row) => ({
+    slug: row.slug,
+    families: familiesOf(row.slug),
+    origins: toCard(row).origins,
+    ingredients: flavoursOf(row.slug),
+  }));
+
+  /** Dishes picked by hand come first. Shared families, places and ingredients fill the rest. */
+  function relatedTo(slug) {
+    const picked = relatedOf(slug).map(({ related, why }) => ({ slug: related, why }));
+    const taken = new Set([slug, ...picked.map((item) => item.slug)]);
+    const found = suggest(
+      traits.find((item) => item.slug === slug),
+      traits.filter((item) => item.slug !== slug),
+    ).filter((item) => !taken.has(item.slug));
+    return [...picked, ...found]
+      .slice(0, Math.max(SUGGESTIONS, picked.length))
+      .map((item) => ({ ...toCard(dishRow(item.slug)[0]), why: item.why }));
+  }
+
   function getDish(slug) {
     const [row] = dishRow(slug);
     if (!row) return null;
@@ -209,7 +234,7 @@ export function openCatalogue(file) {
         diets: dietsOf(id).map(({ diet }) => diet),
         ingredients: ingredientsOf(id),
       })),
-      related: relatedOf(slug).map(({ related, why }) => ({ ...toCard(dishRow(related)[0]), why })),
+      related: relatedTo(slug),
     };
   }
 
@@ -255,6 +280,7 @@ export function openCatalogue(file) {
     isIndexed: (words) => indexed(matchAll(words))[0].total > 0,
     /** Every name in the index, for spotting spelling mistakes. */
     names: () => searchable().flatMap((row) => Object.values(row)),
+    dishNames: () => allDishes().flatMap((row) => [row.name, ...JSON.parse(row.other_names)]),
     allCards: () => allDishes().map(toCard),
     photoCredits: () =>
       allDishes()

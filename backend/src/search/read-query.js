@@ -12,9 +12,10 @@ export const QUICK_MINUTES = 45;
 
 /**
  * Reads what someone typed: "rice, beef, 45-minute meals" asks for two ingredients and a time limit.
+ * A dish's own name is looked up as it is, so "rice and peas" finds the dish and not two ingredients.
  * Anything it does not recognise is left as words to look up.
  */
-export function readQuery(q, { findIngredients, isIndexed }) {
+export function readQuery(q, { findIngredients, isIndexed, isDishName }) {
   const times = [];
   const diets = new Set();
   let text = searchText(q)
@@ -39,6 +40,10 @@ export function readQuery(q, { findIngredients, isIndexed }) {
   const words = [];
   const isList = text.includes(',');
   for (const part of text.split(',')) {
+    if (!isList && isDishName(part)) {
+      words.push(...wordsIn(part));
+      continue;
+    }
     const { found, rest } = findIngredients(part);
     found.forEach((slug) => ingredients.add(slug));
     const left = rest.filter((word) => !FILLER.has(word));

@@ -1,0 +1,80 @@
+{
+  "slug": "injera",
+  "name": "Injera",
+  "otherNames": ["Enjera", "Taita"],
+  "summary": "A soft, tangy flatbread full of tiny holes, which serves as plate, spoon and bread at once.",
+  "facts": {
+    "cooked": "Fermented for days, then cooked on a hot plate",
+    "tastes": "Sour, earthy, nutty",
+    "servedWith": "Lentils, greens and spiced stews"
+  },
+  "story": [
+    "Injera is at the centre of meals in Ethiopia and Eritrea. Stews are spooned on top, and pieces torn from the edge pick them up.",
+    "It is traditionally made from teff, a tiny grain that originated in Ethiopia. The flour and water ferment for one to three days or more, often helped along by liquid saved from the last batch, and that is where the sourness comes from. Teff is expensive, so many cooks mix in barley, sorghum, maize or rice flour."
+  ],
+  "sources": [
+    {
+      "title": "Injera, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Injera"
+    },
+    {
+      "title": "Authentic injera, The Daring Gourmet",
+      "url": "https://www.daringgourmet.com/authentic-injera-ethiopian-flatbread/"
+    }
+  ],
+  "origins": ["ethiopia", "eritrea"],
+  "families": ["flatbreads"],
+  "related": [
+    {
+      "slug": "lahmacun",
+      "why": "A flatbread that carries its topping into the oven, instead of having it spooned on after."
+    },
+    {
+      "slug": "ugali",
+      "why": "Another East African staple that you eat with by hand."
+    }
+  ],
+  "photo": {
+    "file": "injera",
+    "alt": "Two rolls of injera on a white plate with orange lentils, green lentils and cooked greens, seen from above",
+    "author": "Deane Bayas",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/meal-on-plate-17486836/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Injera flatbread",
+      "author": "Holly Davis, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/injera-flatbread/d28xv34ik",
+      "timeNote": "1 hour 25 minutes, plus 2 to 4 days to ferment",
+      "serves": "Makes 10",
+      "difficulty": "Medium",
+      "diets": ["vegetarian", "gluten-free"],
+      "summary": "Whisk teff flour into water, cover it with a cloth and leave it somewhere warm, stirring once or twice a day. When it is bubbly and smells a little sour, add salt and cook thin rounds in a greased pan.",
+      "ingredients": [
+        ["560 ml", "water"],
+        ["240 g", "teff flour"],
+        ["1 tsp", "sea salt"],
+        ["For frying", "ghee"]
+      ]
+    },
+    {
+      "title": "Ethiopian bread",
+      "author": "SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/ethiopian-bread-injera/f8oacjw4o",
+      "timeNote": "10 minutes, plus about 2 days to ferment",
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Leave teff flour and water to stand, covered, until it bubbles and tastes slightly sour. Stir in salt, then cook ladlefuls slowly until bubbles rise. Keep them thin and do not let them brown.",
+      "ingredients": [
+        ["about 320 g", "teff flour"],
+        ["830 ml", "water"],
+        ["1 pinch", "salt"]
+      ]
+    }
+  ],
+  "variations": []
+}

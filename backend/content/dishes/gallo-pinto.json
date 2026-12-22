@@ -1,0 +1,94 @@
+{
+  "slug": "gallo-pinto",
+  "name": "Gallo pinto",
+  "otherNames": ["Pinto", "Gallopinto"],
+  "summary": "Yesterday’s rice and beans, fried together until every grain is speckled, and served from breakfast onwards.",
+  "facts": {
+    "cooked": "Cooked rice and beans fried together",
+    "tastes": "Beans, sweet pepper, coriander",
+    "rice": "White rice, ideally left over",
+    "servedWith": "Eggs, fried plantain, tortillas and soured cream"
+  },
+  "story": [
+    "The name means spotted rooster, after the way the beans speckle the rice. Costa Rica and Nicaragua each call it a national dish, and where it began is still disputed. Its roots are generally agreed to be Afro-Caribbean.",
+    "In Costa Rica’s Central Valley it usually has black beans, peppers and coriander, often with a splash of Salsa Lizano, a tangy brown sauce. In Nicaragua and in Guanacaste, red beans are more usual."
+  ],
+  "sources": [
+    {
+      "title": "In Costa Rica, gallo pinto is breakfast, lunch, dinner, or a midnight snack, America’s Test Kitchen",
+      "url": "https://www.americastestkitchen.com/articles/7760-costa-ricas-gallo-pinto"
+    },
+    {
+      "title": "Gallo pinto, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gallo_pinto"
+    }
+  ],
+  "origins": ["costa-rica", "nicaragua"],
+  "families": ["rice-and-beans", "rice"],
+  "related": [
+    {
+      "slug": "rice-and-peas",
+      "why": "Rice and beans from Jamaica, cooked together from the start in coconut milk."
+    },
+    {
+      "slug": "feijoada",
+      "why": "Black beans again, stewed slowly with smoked meat and served beside the rice."
+    }
+  ],
+  "photo": {
+    "file": "gallo-pinto",
+    "alt": "A dome of gallo pinto with scrambled eggs, buttered bread and fried plantain on a white plate, seen from above",
+    "author": "Pequeño mar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinto_con_huevo.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Gallo pinto",
+      "author": "Skinnytaste",
+      "url": "https://www.skinnytaste.com/gallo-pinto/",
+      "minutes": 20,
+      "serves": "5",
+      "difficulty": "Easy",
+      "diets": ["vegan"],
+      "summary": "Soften onion, pepper and coriander in oil. Add the beans with some of their liquid, Salsa Lizano and cumin, simmer for a minute, then stir in the cooked rice until it is hot.",
+      "ingredients": [
+        ["1 tsp", "olive oil"],
+        ["40 g", "onion, finely chopped"],
+        ["40 g", "red pepper, finely chopped"],
+        ["2 tbsp", "fresh coriander, chopped"],
+        ["¼ tsp", "salt"],
+        ["340 g", "cooked black beans"],
+        ["60 ml", "water from the beans"],
+        ["1 tbsp", "Salsa Lizano"],
+        ["¼ tsp", "ground cumin"],
+        ["about 475 g", "cooked white rice"]
+      ]
+    },
+    {
+      "title": "Costa Rican gallo pinto",
+      "author": "Laylita’s Recipes",
+      "url": "https://www.laylita.com/recipes/costa-rican-gallo-pinto-rice-and-beans/",
+      "minutes": 35,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Fry the onion, garlic and pepper with cumin and set them aside. Toast raw rice in the same pan until lightly golden, then cook it in water. Stir everything together with the beans.",
+      "ingredients": [
+        ["450 g", "cooked red or black beans"],
+        ["130 g", "white rice"],
+        ["3 tbsp", "cooking oil"],
+        ["1", "white onion"],
+        ["1", "red pepper"],
+        ["2 cloves", "garlic"],
+        ["500 ml", "water"],
+        ["1 tsp", "cumin"],
+        ["To finish", "fresh coriander"],
+        ["To taste", "salt"]
+      ]
+    }
+  ],
+  "variations": []
+}

@@ -99,6 +99,7 @@ test('returns one full dish', async () => {
     item: 'long-grain rice, rinsed',
   });
   assert.equal(data.related[0].slug, 'paella');
+  assert.ok(data.related.every(({ why }) => why));
 });
 
 test('returns a family with its dishes', async () => {
@@ -114,7 +115,7 @@ test('returns regions and countries', async () => {
   const africa = (await json('/api/v1/regions/africa')).body.data;
   assert.deepEqual(
     africa.countries.map((c) => c.name),
-    ['Ghana', 'Kenya', 'Nigeria', 'Senegal', 'Tanzania'],
+    ['Eritrea', 'Ethiopia', 'Ghana', 'Kenya', 'Malawi', 'Nigeria', 'Senegal', 'Tanzania', 'Uganda'],
   );
   const kenya = (await json('/api/v1/countries/kenya')).body.data;
   assert.equal(kenya.region.name, 'Africa');

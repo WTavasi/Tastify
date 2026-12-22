@@ -1,0 +1,87 @@
+{
+  "slug": "kheer",
+  "name": "Kheer",
+  "otherNames": ["Payasam", "Payesh", "Chawal ki kheer"],
+  "summary": "Rice simmered slowly in milk until it turns thick and creamy, scented with cardamom.",
+  "facts": {
+    "cooked": "Simmered slowly in milk",
+    "tastes": "Cardamom, milk, nuts, saffron",
+    "servedWith": "Pistachios, almonds or raisins, warm or cold"
+  },
+  "story": [
+    "The word comes from the Sanskrit kshira, for milk. Food historian K. T. Achaya found rice, milk and sugar cooked together in ancient Indian writing. In the south, where it is called payasam, it is offered in temples and shared with worshippers.",
+    "It is made across the subcontinent. Nepal has a day for it: Khir Khane Din, in the monsoon, when families eat kheer to mark the end of rice planting."
+  ],
+  "sources": [
+    {
+      "title": "Kheer, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kheer"
+    }
+  ],
+  "origins": ["india", "pakistan", "nepal"],
+  "families": ["rice-puddings"],
+  "related": [
+    {
+      "slug": "arroz-con-leche",
+      "why": "Spain’s slow-cooked rice pudding, with lemon and cinnamon where kheer has cardamom."
+    },
+    {
+      "slug": "biryani",
+      "why": "The savoury side of the same kitchen, with cardamom again."
+    }
+  ],
+  "photo": {
+    "file": "kheer",
+    "alt": "A bowl of creamy kheer topped with nuts, with green cardamom pods scattered around it",
+    "author": "Deep Dasgupta",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/traditional-indian-kheer-in-ceramic-bowl-31109623/",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Rice kheer",
+      "author": "Swasthi’s Recipes",
+      "url": "https://www.indianhealthyrecipes.com/rice-kheer-recipe-chawal-ki-kheer/",
+      "video": "d6qPWQV3wbo",
+      "minutes": 55,
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["vegetarian", "gluten-free"],
+      "summary": "Bring milk to the boil, add rinsed rice and cook gently, stirring often, until it is soft enough to mash. Add sugar and simmer until thick, then stir in cardamom, saffron and nuts.",
+      "ingredients": [
+        ["1 litre", "whole milk"],
+        ["60 ml", "water"],
+        ["50 g", "basmati rice"],
+        ["50 to 65 g", "sugar"],
+        ["½ tsp", "ground cardamom"],
+        ["A small handful", "cashews, pistachios or almonds"],
+        ["2 tbsp", "raisins (optional)"],
+        ["1 tbsp", "ghee (optional)"],
+        ["1 pinch", "saffron"]
+      ]
+    },
+    {
+      "title": "Homestyle kheer",
+      "author": "Cook with Manali",
+      "url": "https://www.cookwithmanali.com/rice-kheer/",
+      "minutes": 70,
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["vegetarian", "gluten-free"],
+      "summary": "Soak the rice for half an hour, then toss it in ghee with crushed cardamom. Pour in the milk, bring it to the boil and simmer, stirring every couple of minutes, until thick.",
+      "ingredients": [
+        ["65 g", "basmati rice"],
+        ["1 tsp", "ghee"],
+        ["3 to 4", "green cardamom pods"],
+        ["1 litre", "whole milk"],
+        ["50 to 60 g", "sugar"],
+        ["3 tbsp", "cashews and almonds, chopped"],
+        ["1½ tsp", "rose water (optional)"]
+      ]
+    }
+  ],
+  "variations": []
+}

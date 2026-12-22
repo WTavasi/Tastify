@@ -1,0 +1,94 @@
+{
+  "slug": "rice-and-peas",
+  "name": "Rice and peas",
+  "otherNames": ["Peas and rice"],
+  "summary": "Jamaica’s Sunday side: rice and kidney beans simmered in coconut milk with thyme and allspice.",
+  "facts": {
+    "cooked": "Simmered in coconut milk with the beans",
+    "tastes": "Coconut, thyme, allspice",
+    "rice": "Long-grain",
+    "servedWith": "Jerk chicken, stews or fish"
+  },
+  "story": [
+    "The peas are beans. In Jamaica they are usually red kidney beans, and sometimes gungo peas, known elsewhere as pigeon peas. The dish is a fixture of Sunday dinner, and has been nicknamed Jamaica’s coat of arms.",
+    "It took shape in the Caribbean under colonial rule and slavery. Kidney beans, thyme, allspice, Scotch bonnet chilli and rice reached the pot by different routes: from Indigenous growers, from Africa, and through European trade. Migration later carried it around the region and beyond."
+  ],
+  "sources": [
+    {
+      "title": "Rice and peas, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rice_and_peas"
+    }
+  ],
+  "origins": ["jamaica"],
+  "families": ["rice-and-beans", "rice"],
+  "related": [
+    {
+      "slug": "gallo-pinto",
+      "why": "Central America’s rice and beans, fried together after each has been cooked."
+    },
+    {
+      "slug": "jollof-rice",
+      "why": "West African rice that is also cooked in one pot with thyme and Scotch bonnet."
+    }
+  ],
+  "photo": {
+    "file": "rice-and-peas",
+    "alt": "A pot of rice and peas cooked in Jamaica, with red kidney beans through the rice, seen from directly above",
+    "author": "Xaymacan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jamaican_rice_and_peas_1.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Jamaican rice and peas",
+      "author": "RecipeTin Eats",
+      "url": "https://www.recipetineats.com/jamaican-rice-and-peas/",
+      "minutes": 70,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegetarian", "gluten-free"],
+      "summary": "Soften the garlic, onion, thyme and allspice in butter. Add coconut milk, water and beans, bring to a simmer, stir in the rice, then cover and bake. Leave it to stand before you fluff it.",
+      "ingredients": [
+        ["50 g", "butter"],
+        ["2 cloves", "garlic"],
+        ["1 small", "onion"],
+        ["1 tsp", "dried thyme"],
+        ["1 tsp", "ground allspice"],
+        ["2", "bay leaves"],
+        ["1", "Scotch bonnet chilli, whole (optional)"],
+        ["2 × 400 g tins", "red kidney beans, drained"],
+        ["400 ml", "coconut milk"],
+        ["240 ml", "water"],
+        ["1 tsp", "salt"],
+        ["about 370 g", "long-grain rice"]
+      ]
+    },
+    {
+      "title": "Jamaican rice and peas on the hob",
+      "author": "Healthier Steps",
+      "url": "https://healthiersteps.com/jamaican-rice-and-peas-recipe/",
+      "minutes": 75,
+      "serves": "12",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Bring the beans, coconut milk, water, onion, ginger, thyme, allspice and a whole chilli to the boil. Stir in the rice, cover tightly and cook on a low heat until the liquid has gone.",
+      "ingredients": [
+        ["1 × 425 g tin", "kidney beans, rinsed"],
+        ["480 ml", "water"],
+        ["1", "onion, chopped"],
+        ["1", "spring onion, chopped"],
+        ["3 cloves", "garlic"],
+        ["1 tsp", "ginger, grated"],
+        ["3 sprigs", "thyme"],
+        ["400 ml", "coconut milk"],
+        ["½ tsp", "ground allspice"],
+        ["1½ to 2 tsp", "salt"],
+        ["about 555 g", "long-grain rice"],
+        ["1", "Scotch bonnet chilli, whole"]
+      ]
+    }
+  ],
+  "variations": []
+}
