@@ -26,6 +26,10 @@
   "families": ["flatbreads"],
   "related": [
     {
+      "slug": "khachapuri",
+      "why": "A Georgian bread with a pool of cheese in place of the meat."
+    },
+    {
       "slug": "injera",
       "why": "A flatbread that works as the plate, made from fermented teff instead of wheat."
     },

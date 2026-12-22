@@ -1,0 +1,100 @@
+{
+  "slug": "nasi-goreng",
+  "name": "Nasi goreng",
+  "otherNames": ["Indonesian fried rice"],
+  "summary": "Smoky fried rice, dark with sweet soy sauce, usually with a fried egg on top.",
+  "facts": {
+    "rice": "Cooked white rice, a day old",
+    "cooked": "Cold cooked rice stir-fried over high heat",
+    "tastes": "Sweet, smoky and salty, with chilli",
+    "servedWith": "A fried egg, prawn crackers, cucumber and pickles"
+  },
+  "story": [
+    "The name means “fried rice” in both Indonesian and Malay. It is a dish for yesterday’s rice, because cold grains stay separate in the pan. It turns up at home, on street stalls and at celebrations.",
+    "Sweet soy sauce, called kecap manis, sets it apart from other fried rice. It darkens and caramelises as it cooks. Shrimp paste often adds depth. Indonesia counts it as a national dish, and Malaysia lists it as part of its own food heritage."
+  ],
+  "sources": [
+    {
+      "title": "Nasi goreng, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nasi_goreng"
+    }
+  ],
+  "origins": ["indonesia", "malaysia"],
+  "families": ["rice"],
+  "related": [
+    {
+      "slug": "satay",
+      "why": "Grilled skewers from the same tables, also glazed with sweet soy sauce."
+    },
+    {
+      "slug": "bibimbap",
+      "why": "Another bowl of rice that is better for the egg on top."
+    },
+    {
+      "slug": "gallo-pinto",
+      "why": "Leftover rice again, fried with black beans for breakfast."
+    }
+  ],
+  "photo": {
+    "file": "nasi-goreng",
+    "alt": "A patterned plate of dark fried rice topped with a fried egg, with crackers and pickled vegetables, on a wooden table seen from directly above",
+    "author": "Dicky Agustian",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/delicious-nasi-goreng-with-fried-egg-and-crackers-32938735/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Nasi goreng",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/nasi-goreng-indonesian-fried-rice/",
+      "video": "SG6itbjUCuA",
+      "minutes": 20,
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "Fry chilli, garlic, onion and chicken over a high heat. Add cold rice and sweet soy sauce, and keep stirring until the grains start to caramelise. Top with a fried egg.",
+      "ingredients": [
+        ["3 cups, cold", "cooked white rice"],
+        ["150 g", "chicken breast"],
+        ["3 tbsp in all", "sweet soy sauce"],
+        ["1 small", "onion"],
+        ["2 cloves", "garlic"],
+        ["1 tsp", "red chilli"],
+        ["2 tsp, optional", "shrimp paste"],
+        ["4", "eggs"],
+        ["1", "spring onion"],
+        ["2 1/2 tbsp in all", "cooking oil"],
+        ["To serve", "tomatoes, cucumber and lime"]
+      ]
+    },
+    {
+      "title": "Nasi goreng with quick pickles",
+      "author": "Lauren Camilleri, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/nasi-goreng/25mew8ipc",
+      "minutes": 30,
+      "serves": "2",
+      "difficulty": "Easy",
+      "diets": ["vegan"],
+      "summary": "A version without meat or egg. Make quick pickles with warm vinegar and sugar. Fry the rice with shallots, chilli and carrot, then add pak choi and bean sprouts at the end.",
+      "ingredients": [
+        ["370 g, cold", "cooked rice"],
+        ["1 tbsp", "sweet soy sauce"],
+        ["1 tbsp", "soy sauce"],
+        ["2 tbsp", "tomato ketchup"],
+        ["4", "shallots"],
+        ["2 cloves", "garlic"],
+        ["3", "chillies"],
+        ["2", "carrots"],
+        ["1 small", "cucumber"],
+        ["1 head", "pak choi"],
+        ["60 g", "bean sprouts"],
+        ["2 tbsp", "coconut oil"],
+        ["80 ml", "rice vinegar"],
+        ["1 1/2 tbsp", "caster sugar"]
+      ]
+    }
+  ],
+  "variations": []
+}

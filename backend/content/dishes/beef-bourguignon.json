@@ -1,0 +1,102 @@
+{
+  "slug": "beef-bourguignon",
+  "name": "Beef bourguignon",
+  "otherNames": ["Bœuf bourguignon", "Beef Burgundy"],
+  "summary": "Beef braised in red wine with bacon, mushrooms and small onions, until a fork will cut it.",
+  "facts": {
+    "cooked": "Browned, then braised slowly in red wine",
+    "tastes": "Deep, savoury and winey",
+    "servedWith": "Boiled or mashed potatoes, or pasta"
+  },
+  "story": [
+    "The name points to Burgundy, a French region known for its red wine. Since the mid-1800s, French cooks have used “bourguignon” for dishes made with wine, or finished with mushrooms and onions. The beef version was first written down in 1867.",
+    "It may not have started in Burgundy at all, and was only thought of as a speciality of the region in the 20th century. At first it was often a way to use up cooked meat. It is now a classic of Paris bistros and home kitchens."
+  ],
+  "sources": [
+    {
+      "title": "Beef bourguignon, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beef_bourguignon"
+    }
+  ],
+  "origins": ["france"],
+  "families": ["stews"],
+  "related": [
+    {
+      "slug": "goulash",
+      "why": "Hungary’s slow-cooked beef, red from paprika and served as a soup."
+    },
+    {
+      "slug": "feijoada",
+      "why": "Another long-simmered pot with smoky pork in it."
+    }
+  ],
+  "photo": {
+    "file": "beef-bourguignon",
+    "alt": "A blue-grey bowl of beef bourguignon with mushrooms, bacon, carrot and small onions in dark sauce, with a bottle of red wine behind",
+    "author": "ZhengZhou",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Boeuf_Bourguignon_2022.jpg",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Beef bourguignon",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/beef-bourguignon-beef-burgundy/",
+      "video": "hliD8Z6xa-g",
+      "timeNote": "3 hours 10 minutes, plus a night to marinate",
+      "serves": "5",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Marinate the beef in wine overnight, then boil the wine down by half. Brown the beef, bacon and mushrooms separately before they go into the oven together.",
+      "ingredients": [
+        ["800 g", "beef chuck"],
+        ["750 ml", "red wine, such as pinot noir"],
+        ["150 g", "bacon"],
+        ["200 g", "mushrooms"],
+        ["16", "pearl onions"],
+        ["2 large", "carrots"],
+        ["3 cloves", "garlic"],
+        ["2 tbsp", "tomato paste"],
+        ["6 tbsp", "plain flour"],
+        ["750 ml", "beef stock"],
+        ["50 g", "unsalted butter"],
+        ["3 tbsp", "oil"],
+        ["1", "bay leaf"],
+        ["3 sprigs", "thyme"],
+        ["2 tbsp", "parsley"]
+      ]
+    },
+    {
+      "title": "Beef bourguignon with mash and carrot purée",
+      "author": "Guillaume Brahimi, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/food-safaris-beef-bourguignon/gev7hazus",
+      "minutes": 95,
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": ["gluten-free"],
+      "summary": "A quicker version with no marinating and no flour. Brown the beef, soften the vegetables, then cook gently in red wine. It comes with smooth potato mash and a carrot purée.",
+      "ingredients": [
+        ["1 kg", "braising beef"],
+        ["500 ml", "red wine"],
+        ["300 g", "speck or bacon"],
+        ["300 g", "button mushrooms"],
+        ["1", "onion"],
+        ["5", "shallots"],
+        ["1", "leek"],
+        ["2 stalks", "celery"],
+        ["7 in all", "carrots"],
+        ["6 large", "potatoes"],
+        ["200 ml", "milk"],
+        ["100 g", "butter"],
+        ["125 ml", "olive oil"],
+        ["10 sprigs", "thyme"],
+        ["7", "bay leaves"],
+        ["1 bunch", "parsley"]
+      ]
+    }
+  ],
+  "variations": []
+}

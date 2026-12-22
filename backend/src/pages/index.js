@@ -59,7 +59,7 @@ const recipe = (item, dish) => {
   return html`
     <article class="recipe">
       <h3>${item.title}</h3>
-      <p>From <a href="${item.url}" rel="noopener">${item.author}</a>${variation && html`, a ${variation.name} recipe`}</p>
+      <p>From <a href="${item.url}" rel="noopener">${item.author}</a>${variation && html`, for ${variation.name}`}</p>
       ${facts([
         ['Total time', item.minutes ? duration(item.minutes) : item.timeNote],
         ['Serves', item.serves],

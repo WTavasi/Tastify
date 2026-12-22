@@ -10,9 +10,19 @@
     "region": "oceania"
   },
   {
+    "slug": "azerbaijan",
+    "name": "Azerbaijan",
+    "region": "west-and-central-asia"
+  },
+  {
     "slug": "brazil",
     "name": "Brazil",
     "region": "americas"
+  },
+  {
+    "slug": "china",
+    "name": "China",
+    "region": "east-and-southeast-asia"
   },
   {
     "slug": "colombia",
@@ -40,9 +50,24 @@
     "region": "oceania"
   },
   {
+    "slug": "france",
+    "name": "France",
+    "region": "europe"
+  },
+  {
+    "slug": "georgia",
+    "name": "Georgia",
+    "region": "west-and-central-asia"
+  },
+  {
     "slug": "ghana",
     "name": "Ghana",
     "region": "africa"
+  },
+  {
+    "slug": "hungary",
+    "name": "Hungary",
+    "region": "europe"
   },
   {
     "slug": "india",
@@ -55,9 +80,24 @@
     "region": "east-and-southeast-asia"
   },
   {
+    "slug": "iran",
+    "name": "Iran",
+    "region": "west-and-central-asia"
+  },
+  {
+    "slug": "italy",
+    "name": "Italy",
+    "region": "europe"
+  },
+  {
     "slug": "jamaica",
     "name": "Jamaica",
     "region": "americas"
+  },
+  {
+    "slug": "japan",
+    "name": "Japan",
+    "region": "east-and-southeast-asia"
   },
   {
     "slug": "kenya",
@@ -118,6 +158,11 @@
     "slug": "senegal",
     "name": "Senegal",
     "region": "africa"
+  },
+  {
+    "slug": "singapore",
+    "name": "Singapore",
+    "region": "east-and-southeast-asia"
   },
   {
     "slug": "south-korea",

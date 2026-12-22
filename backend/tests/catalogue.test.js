@@ -28,7 +28,11 @@ test('every region has a dish and a stall', async () => {
 
 test('a stall prefers a dish photographed from above', async () => {
   const home = await (await get('/')).text();
-  assert.match(home, /data-region="oceania".*?\/dishes\/pavlova/s);
+  const chosen = [...home.matchAll(/class="serve" href="\/dishes\/([^"]+)"/g)].map(
+    ([, slug]) => slug,
+  );
+  assert.equal(chosen.length, catalogue.regions.length);
+  for (const slug of chosen) assert.notEqual(catalogue.getDish(slug).photo.fromAbove, false, slug);
   assert.doesNotMatch(home, /Photo to come/);
 });
 
@@ -58,7 +62,8 @@ test('a vegan recipe also suits vegetarians, pescatarians and people avoiding da
 });
 
 test('ingredients with similar names are kept apart', () => {
-  assert.deepEqual(names('fish sauce').sort(), ['Bibimbap', 'Pho']);
+  assert.ok(names('fish sauce').includes('Pho'));
+  assert.ok(!names('fish sauce').includes('Ceviche'), 'fish is not fish sauce');
   assert.ok(!names('fish').includes('Pho'), 'fish sauce is not fish');
   assert.ok(!names('beef, rice').includes('Pho'), 'rice noodles are not rice');
 });

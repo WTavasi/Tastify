@@ -1,0 +1,104 @@
+{
+  "slug": "goulash",
+  "name": "Goulash",
+  "otherNames": ["Gulyás"],
+  "summary": "Beef and onions simmered with a generous amount of paprika, until the broth turns brick red.",
+  "facts": {
+    "cooked": "Simmered slowly in one pot",
+    "tastes": "Sweet paprika, beef and soft onion",
+    "servedWith": "Bread"
+  },
+  "story": [
+    "Gulyás is the Hungarian word for a herdsman, and the dish began as food cooked by people minding cattle on the plains. Its red colour came later. Paprika is made from peppers, which are American plants, and they did not reach Europe until the 1500s.",
+    "In Hungary, goulash is closer to a soup than the thick stew known by that name elsewhere. It is one of the country’s national dishes. Cooks take the pan off the heat before adding the paprika, because it turns bitter if it burns."
+  ],
+  "sources": [
+    {
+      "title": "Goulash, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Goulash"
+    },
+    {
+      "title": "Authentic Hungarian goulash, The Daring Gourmet",
+      "url": "https://www.daringgourmet.com/traditional-hungarian-goulash-gulyas/"
+    }
+  ],
+  "origins": ["hungary"],
+  "families": ["stews"],
+  "related": [
+    {
+      "slug": "beef-bourguignon",
+      "why": "Beef cooked just as slowly, in red wine instead of paprika broth."
+    },
+    {
+      "slug": "pierogi",
+      "why": "Another filling dish from Central Europe."
+    }
+  ],
+  "photo": {
+    "file": "goulash",
+    "alt": "A small red pot of goulash with beef and potato in red broth, on a red and white checked tablecloth in Budapest",
+    "author": "kirpiklipencere",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/traditional-hungarian-goulash-in-pot-38441087/",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Hungarian goulash",
+      "author": "The Daring Gourmet",
+      "url": "https://www.daringgourmet.com/traditional-hungarian-goulash-gulyas/",
+      "minutes": 110,
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "Brown plenty of onions in lard, then the beef and peppers. Take the pot off the heat to stir in the paprika. Add broth and simmer, with carrots and potatoes going in later.",
+      "ingredients": [
+        ["680 g", "stewing beef"],
+        ["680 g", "onions"],
+        ["4 tbsp", "Hungarian sweet paprika"],
+        ["3 tbsp", "lard"],
+        ["3", "red and yellow peppers"],
+        ["2", "tomatoes"],
+        ["2", "carrots"],
+        ["2 medium", "potatoes"],
+        ["5 cloves", "garlic"],
+        ["1.2 litres", "beef broth"],
+        ["1", "bay leaf"],
+        ["1/2 tsp, optional", "caraway seeds"],
+        ["1 tsp", "salt"],
+        ["1/2 tsp", "black pepper"]
+      ]
+    },
+    {
+      "title": "Goulash in the oven",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/hungarian-goulash-recipe/",
+      "video": "-C_J958HyGU",
+      "minutes": 155,
+      "serves": "5",
+      "difficulty": "Easy",
+      "diets": [],
+      "summary": "Soften onions, add beef, peppers and tomatoes, then plenty of paprika. The oven does most of the work. Carrots and potatoes go in once the beef is nearly tender.",
+      "ingredients": [
+        ["1 kg", "beef chuck"],
+        ["2", "onions"],
+        ["4 tbsp", "Hungarian-style paprika"],
+        ["2", "red and yellow peppers"],
+        ["2", "tomatoes"],
+        ["2", "carrots"],
+        ["2", "potatoes"],
+        ["5 cloves", "garlic"],
+        ["1 litre", "beef stock"],
+        ["30 g", "unsalted butter"],
+        ["1 tbsp", "olive oil"],
+        ["1", "bay leaf"],
+        ["1 tsp, optional", "caraway seeds"],
+        ["1 3/4 tsp", "salt"],
+        ["1 tsp", "black pepper"]
+      ]
+    }
+  ],
+  "variations": []
+}

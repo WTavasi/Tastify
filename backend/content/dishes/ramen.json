@@ -1,0 +1,120 @@
+{
+  "slug": "ramen",
+  "name": "Ramen",
+  "otherNames": ["Rāmen", "Chūka soba"],
+  "summary": "Springy wheat noodles in a deep, savoury broth, with sliced pork, spring onion and often a soft egg.",
+  "facts": {
+    "cooked": "Broth simmered for hours, noodles boiled at the last minute",
+    "tastes": "Rich and savoury, from soy sauce, miso, salt or pork bones",
+    "servedWith": "Sliced pork, nori, bamboo shoots and a marinated egg"
+  },
+  "story": [
+    "Ramen grew out of the Chinese noodle soups sold in Yokohama’s Chinatown in the late 1800s. The noodles are made from wheat flour and alkaline water, which gives them their spring. It only became popular across Japan after the Second World War, when rice was short and people ate more wheat.",
+    "In 1958 Momofuku Ando invented instant noodles, and the dish travelled further still. Within Japan, nearly every region has its own bowl. Sapporo is known for miso, Kyushu for cloudy pork bone broth, and Hakodate for a clear soup seasoned with salt."
+  ],
+  "sources": [
+    {
+      "title": "Ramen, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ramen"
+    }
+  ],
+  "origins": ["japan"],
+  "families": ["noodle-soups"],
+  "related": [
+    {
+      "slug": "pho",
+      "why": "Vietnam’s long-simmered noodle soup, with rice noodles, warm spices and fresh herbs."
+    },
+    {
+      "slug": "jiaozi",
+      "why": "Dumplings that Japan also made its own, as gyoza."
+    }
+  ],
+  "photo": {
+    "file": "ramen",
+    "alt": "A black bowl of ramen in orange-brown broth, topped with spicy mince, spring onion, bamboo shoots and a slice of pork, seen from above",
+    "author": "Miyuki Meinaka",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:An-y%C5%8Dji_Ramen.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Home-made ramen broth",
+      "author": "RecipeTin Japan",
+      "url": "https://japan.recipetineats.com/home-made-ramen-soup-recipe/",
+      "video": "Fb8WLYMTxeA",
+      "variation": "shoyu",
+      "minutes": 175,
+      "serves": "4 to 6",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Boil the bones briefly and rinse them clean. Simmer gently for two hours, skimming often, then steep bonito flakes in the pot. Season each bowl before the broth and noodles go in.",
+      "ingredients": [
+        ["1 to 1.2 kg", "chicken carcasses"],
+        ["1 kg", "pork soup bones"],
+        ["1", "onion"],
+        ["3, green parts only", "spring onions"],
+        ["3 cm piece", "ginger"],
+        ["2 cloves", "garlic"],
+        ["10 g", "bonito flakes"],
+        ["2 tbsp a bowl", "soy sauce with konbu"],
+        ["1 1/2 tsp a bowl", "mirin"],
+        ["80 to 100 g a bowl", "fresh thin egg noodles"],
+        ["2 to 3 slices a bowl", "braised pork"],
+        ["1 a bowl", "marinated egg"],
+        ["1 sheet a bowl", "nori"]
+      ]
+    },
+    {
+      "title": "Miso ramen",
+      "author": "Andy Hearnden, Andy Cooks",
+      "url": "https://www.andy-cooks.com/blogs/recipes/miso-ramen",
+      "video": "HGfo4dJTLgo",
+      "variation": "miso",
+      "timeNote": "2 hours 30 minutes, plus at least 2 hours to marinate the eggs",
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Roll and braise the pork belly, then marinate soft-boiled eggs in what is left in the pot. Fry mince with garlic, ginger, chilli bean sauce and two kinds of miso, and add stock to make the soup.",
+      "ingredients": [
+        ["1 piece, about 30 x 20 cm", "pork belly"],
+        ["500 g", "pork mince"],
+        ["1.5 litres", "chicken stock"],
+        ["1 kg", "fresh ramen noodles"],
+        ["2 tbsp", "dark miso"],
+        ["2 tbsp", "white miso"],
+        ["2 tbsp", "chilli bean sauce"],
+        ["270 ml in all", "sake"],
+        ["120 ml", "soy sauce"],
+        ["120 ml", "mirin"],
+        ["6", "eggs"],
+        ["2 cobs", "corn"],
+        ["7", "spring onions"],
+        ["2 thumb-sized pieces", "ginger"],
+        ["7 cloves", "garlic"],
+        ["2 sheets", "nori"],
+        ["2 tbsp", "cooking oil"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "shoyu",
+      "name": "Shoyu ramen",
+      "place": "Tokyo",
+      "cooked": "Clear broth seasoned with soy sauce",
+      "tastes": "Savoury and light",
+      "difference": "The Tokyo style, usually on a chicken broth."
+    },
+    {
+      "slug": "miso",
+      "name": "Miso ramen",
+      "place": "Sapporo",
+      "cooked": "Broth with fermented soybean paste stirred in",
+      "tastes": "Rich, salty and slightly sweet",
+      "difference": "Miso makes the soup thicker and cloudier."
+    }
+  ]
+}

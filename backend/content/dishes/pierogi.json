@@ -26,6 +26,10 @@
   "families": ["stuffed-doughs"],
   "related": [
     {
+      "slug": "jiaozi",
+      "why": "The same half-moon shape, filled with pork and cabbage."
+    },
+    {
       "slug": "momo",
       "why": "Also a filled wheat dumpling, but pleated, steamed and served with a hot dipping sauce."
     },

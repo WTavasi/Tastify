@@ -66,7 +66,8 @@
   },
   {
     "slug": "tomatoes",
-    "name": "Tomatoes"
+    "name": "Tomatoes",
+    "also": ["tomato sauce", "tomato ketchup"]
   },
   {
     "slug": "tomato-paste",
@@ -419,7 +420,7 @@
   {
     "slug": "rice-wine",
     "name": "Rice wine",
-    "also": ["mirin"]
+    "also": ["mirin", "sake", "Shaoxing wine", "Shaoxing rice wine"]
   },
   {
     "slug": "sesame-oil",
@@ -550,7 +551,9 @@
       "quark",
       "curd cheese",
       "farmer’s cheese",
-      "cream cheese"
+      "cream cheese",
+      "ricotta",
+      "feta"
     ]
   },
   {
@@ -725,5 +728,121 @@
   {
     "slug": "baking-powder",
     "name": "baking powder"
+  },
+  {
+    "slug": "wheat-noodles",
+    "name": "wheat noodles",
+    "also": ["ramen noodles", "egg noodles", "laksa noodles"]
+  },
+  {
+    "slug": "nori",
+    "name": "nori"
+  },
+  {
+    "slug": "miso",
+    "name": "miso"
+  },
+  {
+    "slug": "bonito-flakes",
+    "name": "bonito flakes"
+  },
+  {
+    "slug": "chilli-bean-sauce",
+    "name": "chilli bean sauce",
+    "also": ["doubanjiang"]
+  },
+  {
+    "slug": "galangal",
+    "name": "galangal"
+  },
+  {
+    "slug": "lemongrass",
+    "name": "lemongrass"
+  },
+  {
+    "slug": "shrimp-paste",
+    "name": "shrimp paste",
+    "also": ["belacan"]
+  },
+  {
+    "slug": "tofu",
+    "name": "tofu",
+    "also": ["tofu puffs"]
+  },
+  {
+    "slug": "mackerel",
+    "name": "mackerel"
+  },
+  {
+    "slug": "pineapple",
+    "name": "pineapple"
+  },
+  {
+    "slug": "pak-choi",
+    "name": "pak choi",
+    "also": ["bok choy"]
+  },
+  {
+    "slug": "chilli-oil",
+    "name": "chilli oil"
+  },
+  {
+    "slug": "lard",
+    "name": "lard"
+  },
+  {
+    "slug": "caraway-seeds",
+    "name": "caraway seeds",
+    "also": ["caraway"]
+  },
+  {
+    "slug": "red-wine",
+    "name": "red wine"
+  },
+  {
+    "slug": "leek",
+    "name": "leek"
+  },
+  {
+    "slug": "vine-leaves",
+    "name": "vine leaves",
+    "also": ["grape leaves"]
+  },
+  {
+    "slug": "dill",
+    "name": "dill"
+  },
+  {
+    "slug": "walnuts",
+    "name": "walnuts"
+  },
+  {
+    "slug": "pomegranate",
+    "name": "pomegranate",
+    "also": ["pomegranate juice", "pomegranate molasses", "pomegranate seeds"]
+  },
+  {
+    "slug": "chocolate",
+    "name": "chocolate",
+    "also": ["dark chocolate"]
+  },
+  {
+    "slug": "cocoa",
+    "name": "cocoa",
+    "also": ["cocoa powder"]
+  },
+  {
+    "slug": "jam",
+    "name": "jam",
+    "also": ["strawberry jam"]
+  },
+  {
+    "slug": "oats",
+    "name": "oats",
+    "also": ["rolled oats"]
+  },
+  {
+    "slug": "golden-syrup",
+    "name": "golden syrup"
   }
 ]
