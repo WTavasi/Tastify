@@ -1,147 +1,90 @@
 # Tastify
 
-**A global food discovery platform: explore dishes from every corner of the world, then jump straight to the recipes, videos and preparation methods behind them.**
+**Explore the world's food, one dish at a time.** Find a dish, learn where it comes from, compare the different ways people make it, then follow links to full recipes and videos.
 
-Tastify started as a coursework project for *Internet Application Programming* and is being grown into a fuller showcase of client-side web development. It is built deliberately with **vanilla HTML, CSS and JavaScript** (no frameworks), so the code itself demonstrates the underlying web platform concepts: DOM manipulation, events, asynchronous data fetching, modules and state.
+Tastify began as coursework for *Internet Application Programming*. It is now a small, complete web application built with Node.js, SQLite and plain JavaScript, with no front-end framework.
 
-> **Status:** 🚧 In active development. The static landing, recipes and authentication pages are in place; the discovery features below are on the roadmap.
+> **Status:** in development. The first family, rice, works from start to finish with four dishes: biryani, jollof rice, paella and pilau.
 
----
+## What works now
 
-## Table of Contents
+- A homepage with a stall for each region that has dishes
+- Search by dish, country, region or family, with matches as you type
+- Dish pages with a sourced story, variations and recipes side by side
+- Videos that connect to YouTube only when you press play
+- A read-only JSON API
+- Every page works without JavaScript
 
-- [Features](#features)
-- [Concepts Demonstrated](#concepts-demonstrated)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [Author](#author)
+Next are region and country pages, filters, "Surprise me" and favourites. The full plan is in the [design document](docs/DESIGN.md).
 
----
+## Run it
 
-## Features
+You need [Node.js](https://nodejs.org) 22.13 or newer.
 
-### Current
-- Responsive landing page with hero section, recipe categories, testimonials, partner organisations and newsletter sign-up
-- Recipes page shell with shared navigation and footer
-- Sign-up and log-in pages
+```bash
+git clone https://github.com/WTavasi/Tastify.git
+```
 
-### Planned
-- 🌍 **Discover by cuisine and region:** browse dishes from around the world by country, region or cuisine
-- 🔎 **Search and filters:** by ingredient, dish name, dietary preference and preparation time
-- 📖 **Recipe detail views:** ingredients, step-by-step methods and links to the original source
-- ▶️ **Video tutorials:** embedded preparation videos where available
-- ❤️ **Favourites:** save dishes locally and pick up where you left off
+```bash
+cd Tastify
+```
 
-## Concepts Demonstrated
+```bash
+npm install
+```
 
-| Area | Where it shows up |
+```bash
+npm start
+```
+
+Then open <http://localhost:3000>.
+
+| Command | What it does |
 | --- | --- |
-| Semantic HTML & accessibility | Page structure, landmark elements, `alt` text, form labelling |
-| Modular CSS | Stylesheets split into base, layout and page-specific partials (`css/`) |
-| ES Modules | `<script type="module">` entry point with feature modules under `js/` |
-| DOM manipulation | Querying, creating and updating elements; rendering lists from data |
-| Events | Delegation, form handling and validation, keyboard interaction |
-| Asynchronous JavaScript | `fetch`, `async`/`await` and error handling against public recipe APIs |
-| Client-side state & storage | `localStorage` for favourites and preferences |
-| Progressive enhancement | Pages remain usable before and without JavaScript-driven features |
+| `npm run dev` | Runs the site and restarts when server files change |
+| `npm run build` | Checks the content and builds the database |
+| `npm test` | Tests the content rules, API and pages |
+| `npm run test:browser` | Tests the site in Chrome at desktop and phone sizes, including accessibility |
 
-*(Rows beyond the module entry point and modular CSS describe work in progress; see the [Roadmap](#roadmap).)*
+## How it fits together
 
-## Tech Stack
-
-- **HTML5**
-- **CSS3**: Flexbox, Grid, transitions
-- **JavaScript (ES2020+)**: native ES modules, no build step
-- **Planned data sources**: public recipe APIs (e.g. [TheMealDB](https://www.themealdb.com/api.php)) and embedded video
-
-## Project Structure
+Dishes are text files in `content/`. A build step checks them and creates a SQLite database. The server reads it to send finished pages, and JavaScript then adds the quicker touches.
 
 ```
-Tastify/
-├── index.html                  # Landing page (site entry point)
-├── pages/                      # Secondary pages
-│   ├── recipes.html
-│   ├── register.html
-│   └── login.html
-├── css/
-│   ├── main.css                # Stylesheet entry point (@imports the partials below)
-│   ├── base.css                # Reset, typography, links, buttons, form controls
-│   ├── layout.css              # Container, navigation bar, footer
-│   └── pages/                  # Page-specific styles
-│       ├── home.css
-│       └── auth.css
-├── js/
-│   ├── main.js                 # JavaScript entry point (ES module)
-│   ├── api/                    # Data fetching (external APIs, local JSON)
-│   ├── components/             # Reusable UI pieces that render to the DOM
-│   └── utils/                  # Small, pure helper functions
-├── data/                       # Static/local JSON data (e.g. cuisines, regions)
-├── assets/
-│   ├── icons/                  # Logo, avatar, social media icons
-│   └── images/
-│       ├── hero/               # Large background images
-│       ├── categories/         # Recipe category thumbnails
-│       ├── partners/           # Partner organisation logos
-│       └── illustrations/
-├── .editorconfig               # Shared editor formatting rules
-├── .gitattributes              # Line-ending normalisation
-├── .gitignore
-└── README.md
+content/     dishes, regions, countries and families
+scripts/     content checks and database build
+server/      Express app, API, page templates and database queries
+public/      styles, browser JavaScript, font and photos
+tests/       content, API, page and browser tests
+docs/        design document and decision records
 ```
 
-**Conventions**
-- File and folder names are `lowercase-kebab-case`.
-- Paths always use forward slashes (`/`) so they work on every OS and web server.
-- Each page links only `css/main.css` and `js/main.js`; new styles and scripts are added as partials/modules and imported from those entry points.
+To add a dish, copy a file in `content/dishes/`, add its photo to `public/images/dishes/` at 480 and 800 pixels wide, and run `npm run build`. It lists anything that is missing. The [glossary](GLOSSARY.md) explains words such as variation and family.
 
-## Getting Started
+## API
 
-No build tools or dependencies are needed, just a browser and a local web server. A server is required, not just opening the file, because ES modules and `fetch` don't work over `file://`.
+| Request | Returns |
+| --- | --- |
+| `GET /api/v1/dishes` | Dishes, filtered by `q`, `region`, `country`, `family`, `diet` or `maxMinutes`, with `page` and `pageSize` |
+| `GET /api/v1/dishes/:slug` | One dish with its variations and recipes |
+| `GET /api/v1/families` | All families |
+| `GET /api/v1/families/:slug` | One family with its dishes |
 
-1. **Clone the repository**
+## What it demonstrates
 
-   ```bash
-   git clone https://github.com/WTavasi/Tastify.git
-   ```
+| Topic | Where |
+| --- | --- |
+| DOM building, events and `<dialog>` | `public/js/` |
+| `fetch`, debouncing and cancelling old requests | `public/js/live-search.js` |
+| Progressive enhancement | Server-made pages in `server/pages.js`, improved by `public/js/` |
+| REST API design and input checking | `server/api.js`, `server/filters.js` |
+| Relational data and prepared queries | `scripts/schema.sql`, `server/catalogue.js` |
+| Escaping by default and a content security policy | `server/html.js`, `server/app.js` |
+| Automated testing | `tests/` |
 
-   ```bash
-   cd Tastify
-   ```
+## Credits
 
-2. **Start a local server** (pick one)
-
-   ```bash
-   python3 -m http.server 8000
-   ```
-
-   ```bash
-   npx serve .
-   ```
-
-   Or use the **Live Server** extension in VS Code.
-
-3. **Open** <http://localhost:8000> in your browser.
-
-## Roadmap
-
-- [x] Static landing page, recipes shell and authentication pages
-- [x] Repository restructure: modular CSS, ES module entry point, organised assets
-- [ ] Shared header/footer rendered from a single JS component
-- [ ] Integrate a public recipe API and render results dynamically
-- [ ] Browse by cuisine / region with a world-food discovery view
-- [ ] Search with debounced input and filters
-- [ ] Recipe detail view with ingredients, method, source link and embedded video
-- [ ] Favourites persisted in `localStorage`
-- [ ] Client-side form validation for sign-up, log-in and newsletter
-- [ ] Responsive/mobile navigation and accessibility audit
-- [ ] Deploy to GitHub Pages
-
-## Contributing
-
-This is primarily a personal portfolio project, but suggestions and issues are welcome. Feel free to open an issue or a pull request.
+Recipes belong to the authors linked on each dish page. Photographers are listed on the site's photo credits page. The typeface is [Bricolage Grotesque](https://github.com/ateliertriay/bricolage), under the SIL Open Font License.
 
 ## Author
 

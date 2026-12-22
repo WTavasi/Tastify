@@ -23,3 +23,10 @@ npm-debug.log*
 .env.*
 !.env.example
 js/config.local.js
+
+# Built from content/ by npm run build
+build/
+
+# Browser test output
+test-results/
+playwright-report/

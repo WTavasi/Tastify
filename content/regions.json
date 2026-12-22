@@ -1,0 +1,9 @@
+[
+  { "slug": "africa", "name": "Africa" },
+  { "slug": "americas", "name": "The Americas" },
+  { "slug": "south-asia", "name": "South Asia" },
+  { "slug": "east-and-southeast-asia", "name": "East and Southeast Asia" },
+  { "slug": "europe", "name": "Europe" },
+  { "slug": "west-and-central-asia", "name": "West and Central Asia" },
+  { "slug": "oceania", "name": "Oceania" }
+]

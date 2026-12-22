@@ -1,6 +1,6 @@
 # Tastify design
 
-Status: draft for review, 22 December 2026
+Status: approved 22 December 2026
 
 Tastify is a place to explore the world's food. Visitors find a dish, learn where it comes from, compare the different ways people make it, and follow links to full recipes and videos.
 
