@@ -1,0 +1,10 @@
+[
+  { "slug": "ghana", "name": "Ghana", "region": "africa" },
+  { "slug": "india", "name": "India", "region": "south-asia" },
+  { "slug": "kenya", "name": "Kenya", "region": "africa" },
+  { "slug": "nigeria", "name": "Nigeria", "region": "africa" },
+  { "slug": "pakistan", "name": "Pakistan", "region": "south-asia" },
+  { "slug": "senegal", "name": "Senegal", "region": "africa" },
+  { "slug": "spain", "name": "Spain", "region": "europe" },
+  { "slug": "tanzania", "name": "Tanzania", "region": "africa" }
+]

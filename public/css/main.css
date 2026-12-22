@@ -1,0 +1,140 @@
+@font-face{font-family:"Bricolage Grotesque";src:url(/fonts/bricolage-grotesque.woff2) format("woff2");font-weight:200 800;font-display:swap}
+
+/* Base */
+:root{--ink:#22180f;--pad:clamp(1.25rem,4vw,4rem);--corner:6px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scrollbar-gutter:stable;-webkit-text-size-adjust:100%}
+body{color:var(--ink);background:#fff url(/images/paper.svg);font:400 1.0625rem/1.55 "Bricolage Grotesque",system-ui,sans-serif}
+img{display:block;width:100%;height:auto}
+ul{list-style:none;padding:0}
+a{color:inherit;text-underline-offset:.2em}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3{line-height:1.08;text-wrap:balance}
+h1,h2,.logo{font-weight:800;letter-spacing:-.025em}
+h1{font-size:clamp(2.75rem,6vw,5.5rem)}
+h2{font-size:1.75rem}
+h3{font-size:1.5rem}
+h4{font-size:1.0625rem;margin-top:1.25rem}
+p{max-width:44rem;text-wrap:pretty}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.big{font-size:clamp(2rem,4.4vw,3.75rem);margin-bottom:2rem}
+.lead{font-size:1.25rem;margin-top:1rem}
+.quiet{font-size:1rem;margin-top:1rem}
+.unseen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:absolute;left:var(--pad);top:-5rem;z-index:5;background:var(--ink);color:#fff;padding:.6rem 1rem}
+.skip:focus{top:.5rem}
+.button{display:inline-block;border:2px solid var(--ink);border-radius:var(--corner);padding:.6rem 1.1rem;background:#fff;font-weight:600;text-decoration:none}
+.button:hover{background:var(--ink);color:#fff}
+
+/* Colour means place */
+[data-region]{background:var(--ink);color:#fff}
+[data-region=africa]{background:#1e7a4c}
+[data-region=americas]{background:#c32f1e}
+[data-region=south-asia]{background:#f5b51b;color:var(--ink)}
+[data-region=east-and-southeast-asia]{background:#2a3f93}
+[data-region=europe]{background:#a8245a}
+[data-region=west-and-central-asia]{background:#0b6673}
+[data-region=oceania]{background:#5b3a8e}
+
+/* Header and footer */
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.25rem 2rem;padding:1.1rem var(--pad)}
+.top nav{display:flex;gap:clamp(1rem,3vw,2.25rem)}
+.top a{padding:.6rem 0;text-decoration:none}
+.top nav a:hover,.foot a:hover{text-decoration:underline}
+.logo{font-size:1.75rem}
+.foot{display:flex;flex-wrap:wrap;gap:.75rem 2rem;padding:2rem var(--pad);margin-top:4rem;font-size:1rem}
+.foot a{text-decoration:none}
+
+/* Search. Results sit over the page so nothing underneath moves. */
+.hello{display:grid;grid-template-columns:minmax(0,1fr) minmax(16rem,25rem);align-items:end;gap:1.5rem 3rem;padding:clamp(1.25rem,3vw,2.75rem) var(--pad) 2.25rem}
+.hello h1{max-width:9.5em}
+.seek{position:relative;display:block}
+.seek label{display:block;font-weight:600;margin-bottom:.4rem}
+.seek-row{display:flex}
+.seek input{flex:1;min-width:0;padding:.8rem 1rem;border:2px solid var(--ink);border-right:0;border-radius:var(--corner) 0 0 var(--corner);background:#fff}
+.seek input::placeholder{color:#6b6157;opacity:1}
+.seek button{padding:.8rem 1.1rem;border:2px solid var(--ink);border-radius:0 var(--corner) var(--corner) 0;background:var(--ink);color:#fff;font-weight:600}
+.hits{position:absolute;z-index:3;left:0;right:0;top:calc(100% + .35rem);background:#fff;border:2px solid var(--ink);border-radius:var(--corner);overflow:clip}
+.hits :is(a,p){display:flex;justify-content:space-between;gap:1rem;padding:.7rem 1rem;text-decoration:none}
+.hits a:is(:hover,:focus-visible){background:#f5b51b;outline-offset:-4px}
+
+/* Stalls. Plates sit low and rise a little when pointed at. */
+.stalls{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.stall{position:relative;overflow:clip;height:min(66vh,36rem);min-height:29rem;display:flex;flex-direction:column}
+.stall h2{font-size:clamp(1.4rem,2.4vw,2.25rem);padding:1.5rem 1.75rem 0}
+.serve{flex:1;padding:.75rem 1.75rem;text-decoration:none}
+.serve span{position:relative;z-index:1}
+.serve b{display:block;font-weight:600;font-size:1.25rem}
+.serve:hover b{text-decoration:underline}
+.serve:focus-visible{outline-offset:-5px}
+.plate{border-radius:50%;aspect-ratio:1;object-fit:cover}
+.plate-empty{display:grid;place-items:center;text-align:center;padding:12%;background:var(--ink);color:#fff;font-weight:600}
+.stall .plate{--low:33%;position:absolute;width:min(92%,27rem);left:50%;bottom:0;transform:translate(-50%,var(--low));transition:transform .35s ease-out}
+.serve:is(:hover,:focus-visible) .plate{transform:translate(-50%,calc(var(--low) - 6%))}
+
+/* Dishes side by side */
+.block{padding:clamp(3.5rem,7vw,6rem) var(--pad) 0}
+.block-close{padding-top:1.5rem}
+.plates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 2rem}
+/* Each fact lines up with the same fact on the next dish, however the text wraps */
+.plates li{display:grid;grid-row:span 6;grid-template-rows:subgrid;align-content:start;padding-bottom:1.5rem}
+.plates .facts{display:grid;grid-row:3/-1;grid-template-rows:subgrid;margin-top:0}
+.plates .facts div:first-child{margin-top:1rem}
+.plate-link{display:block;text-decoration:none}
+.plate-link:hover :is(h2,h3){text-decoration:underline}
+.plate-link :is(h2,h3){font-size:1.5rem;letter-spacing:0;margin:1.1rem 0 .15rem}
+.count{font-size:1.25rem;font-weight:600;margin-bottom:1.75rem}
+.more{margin-top:2.5rem}
+.facts{margin-top:1rem;line-height:1.4}
+.facts dt{font-weight:600}
+.facts dd{margin:0 0 .65rem}
+.intro{padding:clamp(1.25rem,3vw,2.75rem) var(--pad) 1rem}
+.credits{margin-top:1.5rem}
+.credits li{padding:.4rem 0}
+
+/* Dish page */
+.dish-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,29rem);align-items:center;gap:2rem 4rem;padding:clamp(2rem,4vw,3.5rem) var(--pad)}
+.dish-top p:not(.lead,.origins){margin-top:1rem}
+.origins{font-size:1.25rem;font-weight:600;margin-top:.75rem}
+.story{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:2.5rem 5rem}
+.story p{margin-top:1rem}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem clamp(2rem,6vw,6rem)}
+.recipe{display:grid;grid-row:span 7;grid-template-rows:subgrid;row-gap:0;align-items:start}
+.recipe p{margin-top:.4rem}
+.recipes{row-gap:3rem}
+.ingredients{margin-top:.5rem}
+.ingredients li{padding:.4rem 0;border-top:1px solid #22180f33}
+.ingredients b{font-weight:600}
+.recipe-end{margin-top:1.5rem}
+.video{aspect-ratio:16/9;margin-top:1rem;background:var(--ink);color:#fff}
+.video a{display:grid;place-content:center;justify-items:center;gap:.3rem;height:100%;padding:1rem;text-align:center;text-decoration:none}
+.video a:hover b{text-decoration:underline}
+.video a:focus-visible{outline-offset:-6px}
+.video iframe{display:block;width:100%;height:100%;border:0}
+.play{width:3.5rem;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;margin-bottom:.5rem}
+.play::after{content:"";border:solid transparent;border-width:.7rem 0 .7rem 1.1rem;border-left-color:var(--ink);margin-left:.25rem}
+.next{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem clamp(2rem,6vw,6rem)}
+.next li{display:flex;align-items:center;gap:1.5rem}
+.next .plate{width:8rem;flex:none}
+
+/* Opens over the page, so nothing underneath moves */
+dialog{margin:auto;width:min(36rem,calc(100vw - 2.5rem));max-height:min(40rem,calc(100dvh - 2.5rem));overflow:auto;padding:1.5rem;border:2px solid var(--ink);border-radius:var(--corner);background:#fff;color:var(--ink)}
+dialog::backdrop{background:#22180f99}
+.panel-top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+
+@media (max-width:760px){
+  .top{padding-block:.75rem}
+  .hello,.dish-top,.story,.columns,.next{grid-template-columns:minmax(0,1fr)}
+  .stalls{grid-auto-flow:row}
+  .stall{height:11rem;min-height:0}
+  .stall h2{max-width:56%;padding:1.25rem 0 0 var(--pad)}
+  .serve{padding:.4rem 0 0 var(--pad)}
+  .serve span{display:block;max-width:44%}
+  .stall .plate{--low:24%;width:48%;left:auto;right:4%;transform:translateY(var(--low))}
+  .serve:is(:hover,:focus-visible) .plate{transform:translateY(calc(var(--low) - 6%))}
+  .plates{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.25rem}
+  .dish-top .plate{width:min(100%,20rem);margin:auto}
+  .recipe{display:block}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stall .plate{transition:none}}

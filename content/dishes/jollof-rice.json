@@ -1,0 +1,86 @@
+{
+  "slug": "jollof-rice",
+  "name": "Jollof rice",
+  "otherNames": ["Jollof", "Benachin", "Riz au gras"],
+  "summary": "Rice cooked in a spiced tomato and pepper sauce, loved and argued over across West Africa.",
+  "facts": {
+    "cooked": "Simmered in tomato and pepper sauce",
+    "tastes": "Tomato, chilli, thyme",
+    "rice": "Parboiled long-grain or jasmine",
+    "servedWith": "Fried plantain, meat or fish"
+  },
+  "story": [
+    "Jollof takes its name from the Wolof people. Food historian Fran Osseo-Asare traces it to the lands of the old Jolof Empire, around today's Senegal, where rice was grown and cooked with fish and vegetables. Senegal's ceebu jën, the older relative, is recognised by UNESCO.",
+    "The dish is now cooked across West Africa under several names. Which country makes it best is a long-running and mostly friendly argument, especially between Nigeria and Ghana."
+  ],
+  "sources": [
+    { "title": "Jollof rice, Wikipedia", "url": "https://en.wikipedia.org/wiki/Jollof_rice" },
+    { "title": "Ceebu jën, a culinary art of Senegal, UNESCO", "url": "https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748" },
+    { "title": "Jollof rice two ways, Eat Well Abi", "url": "https://eatwellabi.com/jollof-rice-2-ways-nigerian-ghanaian/" }
+  ],
+  "origins": ["nigeria", "ghana", "senegal"],
+  "families": ["rice"],
+  "related": [
+    { "slug": "paella", "why": "Another rice dish that builds its flavour on fried tomato before the rice goes in." }
+  ],
+  "photo": {
+    "file": "jollof-rice",
+    "alt": "Orange-red jollof rice topped with sliced red and yellow peppers in a white dish",
+    "author": "Keesha's Kitchen",
+    "licence": "Unsplash Licence",
+    "licenceUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/PqG32DYCTM8",
+    "changes": "Cropped"
+  },
+  "variations": [
+    {
+      "slug": "nigerian",
+      "name": "Nigerian jollof",
+      "place": "Nigeria",
+      "cooked": "Parboiled long-grain rice steamed in a reduced pepper sauce",
+      "tastes": "Curry powder, thyme, bay leaf, white pepper",
+      "difference": "The firm, parboiled grains hold their shape through a long, slow steam."
+    },
+    {
+      "slug": "ghanaian",
+      "name": "Ghanaian jollof",
+      "place": "Ghana",
+      "cooked": "Fragrant jasmine rice cooked in the sauce",
+      "tastes": "Ginger, garlic, nutmeg, chilli",
+      "difference": "Aromatic rice and warmer spices. It is often served with shito, a hot pepper sauce."
+    }
+  ],
+  "recipes": [
+    {
+      "title": "Nigerian jollof rice",
+      "author": "Chef Lola's Kitchen",
+      "url": "https://cheflolaskitchen.com/jollof-rice/",
+      "video": "MrwBvPT7EGA",
+      "minutes": 60,
+      "serves": "8",
+      "difficulty": "Medium",
+      "variation": "nigerian",
+      "diets": [],
+      "summary": "Blend peppers, tomatoes, onion and chilli. Fry tomato paste with onion, add the blend and cook it down until thick, then stir in the rice and stock and steam on a low heat under a tight lid.",
+      "ingredients": [
+        ["800 g", "long-grain rice, rinsed"], ["3", "red peppers"], ["3", "plum tomatoes"], ["2", "scotch bonnet chillies, or fewer"], ["3", "onions"], ["4 tbsp", "tomato paste"], ["4 cloves", "garlic, minced"], ["1 tbsp", "ginger, grated"], ["120 ml", "cooking oil"], ["700 to 950 ml", "chicken stock"], ["1 tbsp", "thyme"], ["1 tbsp", "curry powder"], ["2", "bay leaves"], ["1 tbsp", "chicken bouillon powder"], ["1 tsp", "salt"], ["To taste", "white or black pepper"], ["1", "large tomato, sliced, to finish"], ["2 tbsp", "butter (optional)"]
+      ]
+    },
+    {
+      "title": "Ghanaian jollof rice",
+      "author": "Eat Well Abi",
+      "url": "https://eatwellabi.com/jollof-rice-2-ways-nigerian-ghanaian/",
+      "video": null,
+      "minutes": null,
+      "timeNote": "The source gives 90 minutes for its Nigerian and Ghanaian versions together",
+      "serves": "4",
+      "difficulty": "Medium",
+      "variation": "ghanaian",
+      "diets": [],
+      "summary": "Blend the tomatoes and pepper, fry the tomato paste and aromatics, then add curry powder and nutmeg. Cook jasmine rice in the sauce and stock until it has all been absorbed.",
+      "ingredients": [
+        ["400 g", "Thai jasmine rice"], ["1", "red pepper"], ["4", "tomatoes"], ["2", "onions"], ["1", "scotch bonnet chilli"], ["2 cloves", "garlic"], ["1 thumb", "fresh ginger"], ["3 tbsp", "tomato paste"], ["120 ml", "sunflower oil"], ["240 ml", "chicken stock"], ["2", "chicken stock cubes"], ["1 tsp", "mild curry powder"], ["½ tsp", "nutmeg"], ["2", "bay leaves"], ["To taste", "salt"]
+      ]
+    }
+  ]
+}
