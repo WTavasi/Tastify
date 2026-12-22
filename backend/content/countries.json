@@ -1,5 +1,15 @@
 [
   {
+    "slug": "algeria",
+    "name": "Algeria",
+    "region": "africa"
+  },
+  {
+    "slug": "argentina",
+    "name": "Argentina",
+    "region": "americas"
+  },
+  {
     "slug": "armenia",
     "name": "Armenia",
     "region": "west-and-central-asia"
@@ -35,6 +45,16 @@
     "region": "americas"
   },
   {
+    "slug": "egypt",
+    "name": "Egypt",
+    "region": "africa"
+  },
+  {
+    "slug": "el-salvador",
+    "name": "El Salvador",
+    "region": "americas"
+  },
+  {
     "slug": "eritrea",
     "name": "Eritrea",
     "region": "africa"
@@ -63,6 +83,16 @@
     "slug": "ghana",
     "name": "Ghana",
     "region": "africa"
+  },
+  {
+    "slug": "greece",
+    "name": "Greece",
+    "region": "europe"
+  },
+  {
+    "slug": "honduras",
+    "name": "Honduras",
+    "region": "americas"
   },
   {
     "slug": "hungary",
@@ -120,6 +150,16 @@
     "region": "east-and-southeast-asia"
   },
   {
+    "slug": "mexico",
+    "name": "Mexico",
+    "region": "americas"
+  },
+  {
+    "slug": "morocco",
+    "name": "Morocco",
+    "region": "africa"
+  },
+  {
     "slug": "nepal",
     "name": "Nepal",
     "region": "south-asia"
@@ -148,6 +188,11 @@
     "slug": "peru",
     "name": "Peru",
     "region": "americas"
+  },
+  {
+    "slug": "philippines",
+    "name": "The Philippines",
+    "region": "east-and-southeast-asia"
   },
   {
     "slug": "poland",
@@ -182,6 +227,16 @@
   {
     "slug": "tanzania",
     "name": "Tanzania",
+    "region": "africa"
+  },
+  {
+    "slug": "thailand",
+    "name": "Thailand",
+    "region": "east-and-southeast-asia"
+  },
+  {
+    "slug": "tunisia",
+    "name": "Tunisia",
     "region": "africa"
   },
   {

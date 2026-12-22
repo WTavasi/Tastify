@@ -64,5 +64,23 @@
     "name": "Cakes and bakes",
     "headline": "Something sweet from the oven",
     "intro": "Sponge, meringue and oat biscuits have little in common except an oven and a sweet tooth. These are the ones people bake to share."
+  },
+  {
+    "slug": "wok-dishes",
+    "name": "Wok dishes",
+    "headline": "High heat, quick hands",
+    "intro": "Everything is chopped and measured before the wok gets hot, because the cooking takes minutes. The sauce goes in near the end and coats whatever is there."
+  },
+  {
+    "slug": "savoury-bakes",
+    "name": "Savoury pies and bakes",
+    "headline": "Meat, a crust and a hot oven",
+    "intro": "Each of these has a rich filling and something golden on the outside. It may be pastry you can hold in one hand, or a thick layer of white sauce."
+  },
+  {
+    "slug": "breakfasts",
+    "name": "Breakfasts",
+    "headline": "Worth getting up for",
+    "intro": "These often start the day where they come from, though nobody will stop you having them for supper."
   }
 ]

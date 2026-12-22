@@ -1,0 +1,119 @@
+{
+  "slug": "tagine",
+  "name": "Tagine",
+  "otherNames": ["Tajine"],
+  "summary": "Meat and vegetables or fruit, cooked gently with spices under a tall clay lid.",
+  "facts": {
+    "cooked": "Slowly, in a clay pot or a heavy lidded one",
+    "tastes": "Warmly spiced, and often sweet and salty at once",
+    "servedWith": "Bread or couscous"
+  },
+  "story": [
+    "The dish takes its name from the pot: a shallow clay base with a lid shaped like a cone. Steam rises, turns back to water on the lid and runs down again, so the food needs very little liquid. The word goes back through Arabic to the ancient Greek for a frying pan.",
+    "Tagines are cooked across the Maghreb, and Morocco’s are the best known abroad. Lamb may meet prunes and almonds, and chicken may meet preserved lemon and olives. In Tunisia, a tajine can be something else entirely, cooked without the lid."
+  ],
+  "sources": [
+    {
+      "title": "Tajine, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tajine"
+    }
+  ],
+  "origins": ["morocco"],
+  "families": ["stews"],
+  "related": [
+    {
+      "slug": "fesenjan",
+      "why": "Iran’s slow-cooked stew, where fruit also does the seasoning."
+    },
+    {
+      "slug": "adobo",
+      "why": "The Philippines’ best-known stew, sharp with vinegar instead of sweet with fruit."
+    }
+  ],
+  "photo": {
+    "file": "tagine",
+    "alt": "A clay tagine of lamb with prunes, almonds and halved quail eggs, its cone-shaped lid resting on the rim, seen from above",
+    "author": "Moussa Idrissi",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/traditional-moroccan-lamb-tagine-with-almonds-and-prunes-30068444/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Chicken tagine with preserved lemon and olives",
+      "author": "Hassan M’Souli, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/chicken-tagine-with-preserved-lemon-and-olives/cxqx4he8a",
+      "variation": "lemon-olive",
+      "timeNote": "1 hour 15 minutes, plus at least 2 hours to marinate",
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": ["dairy-free", "gluten-free"],
+      "summary": "Blend herbs, spices, onion and preserved lemon into a marinade and rub it into the chicken. Build layers of tomato, chicken and potato in the tagine, with olives in the gaps.",
+      "ingredients": [
+        ["1 to 1.2 kg", "chicken"],
+        ["2 large", "potatoes"],
+        ["4 in all", "onions"],
+        ["2", "tomatoes"],
+        ["150 g", "green olives"],
+        ["1 1/2, rind only", "preserved lemons"],
+        ["1 bunch", "coriander"],
+        ["2 tbsp", "flat-leaf parsley"],
+        ["2 cloves", "garlic"],
+        ["1 tbsp", "ginger"],
+        ["1/2 small", "red chilli"],
+        ["1 tbsp each", "sweet paprika and cumin"],
+        ["1/2 tsp", "saffron"],
+        ["2", "bay leaves"],
+        ["125 ml", "olive oil"]
+      ]
+    },
+    {
+      "title": "Lamb tagine",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/lamb-tagine/",
+      "video": "UYCECYMp8_4",
+      "variation": "fruit",
+      "minutes": 135,
+      "serves": "5",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "Brown the lamb, then cook it in the oven with a long list of ground spices. Dried apricots go in after 45 minutes. No clay pot needed: a heavy pan with a lid will do.",
+      "ingredients": [
+        ["1 kg, trimmed", "lamb shoulder"],
+        ["1 cup", "dried apricots"],
+        ["1/2 cup", "slivered almonds"],
+        ["2", "brown onions"],
+        ["3 cloves", "garlic"],
+        ["2 tsp", "ginger"],
+        ["1 1/2 tbsp", "tomato paste"],
+        ["2 1/2 cups", "chicken stock"],
+        ["2 to 3 tsp, zest", "lemon"],
+        ["1 tbsp each", "ground coriander and cumin"],
+        ["2 tsp each", "cardamom and turmeric"],
+        ["2", "cinnamon sticks"],
+        ["1 tsp", "cayenne pepper"],
+        ["3 tbsp", "cooking oil"],
+        ["To serve", "couscous and fresh coriander"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "lemon-olive",
+      "name": "Chicken with lemon and olives",
+      "place": "Morocco",
+      "cooked": "Marinated, then cooked with preserved lemon",
+      "tastes": "Salty, sharp and herby",
+      "difference": "Preserved lemon and olives make it savoury all the way through."
+    },
+    {
+      "slug": "fruit",
+      "name": "Lamb with dried fruit",
+      "place": "Morocco",
+      "cooked": "Long and slow, with fruit added part of the way",
+      "tastes": "Sweet, warm and rich",
+      "difference": "Prunes or apricots melt into the sauce, with almonds for crunch."
+    }
+  ]
+}

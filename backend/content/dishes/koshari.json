@@ -1,0 +1,102 @@
+{
+  "slug": "koshari",
+  "name": "Koshari",
+  "otherNames": ["Koshary", "Kushari"],
+  "summary": "Rice, lentils and pasta in one bowl, under spiced tomato sauce, chickpeas and crisp fried onions.",
+  "facts": {
+    "rice": "Medium or long grain",
+    "cooked": "Each part cooked on its own, then layered",
+    "tastes": "Filling and savoury, with sharp vinegar and sweet onions",
+    "servedWith": "Garlic vinegar and hot sauce"
+  },
+  "story": [
+    "Koshari is Egypt’s national dish: cheap, filling and sold from carts and restaurants all over the country. In December 2025 UNESCO added it to its list of living heritage. Vendors are known for the clang of the ladle against the pots as they fill each bowl.",
+    "Its beginnings are disputed. Some researchers link it to khichdi, the rice and lentil dish of India, and others see it as Egyptian through and through. The earliest known written mention is from the 1850s, when an English traveller saw people in Suez eating rice, lentils and onions. Pasta came later, probably in the 1950s, when rice was expensive."
+  ],
+  "sources": [
+    {
+      "title": "Koshary, daily life dish and practices associated with it, UNESCO",
+      "url": "https://ich.unesco.org/en/RL/koshary-daily-life-dish-and-practices-associated-with-it-02278"
+    },
+    {
+      "title": "The layered history of koshary, Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/the-layered-history-of-koshary-egypts-most-beloved-street-food-180988262/"
+    }
+  ],
+  "origins": ["egypt"],
+  "families": ["rice"],
+  "related": [
+    {
+      "slug": "mujaddara",
+      "why": "Rice, lentils and fried onions again, without the pasta and tomato."
+    },
+    {
+      "slug": "shakshuka",
+      "why": "Another North African dish that depends on a good tomato sauce."
+    }
+  ],
+  "photo": {
+    "file": "koshari",
+    "alt": "A white plate of koshari with lentils, chickpeas and pasta around a pool of tomato sauce, topped with fried onions",
+    "author": "MADEINEGYPT.CA",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-koshary-on-a-plate-10445962/",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Koshary",
+      "author": "Honest Cooking",
+      "url": "https://honestcooking.com/koshary-egyptian-lentils-and-rice/",
+      "minutes": 60,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegan"],
+      "summary": "Cook the lentils, rice and macaroni separately. Fry sliced onions until deep gold, and simmer a quick tomato sauce with garlic, vinegar and cumin. Layer everything in bowls.",
+      "ingredients": [
+        ["1 cup", "long-grain white rice"],
+        ["1 cup", "brown or green lentils"],
+        ["1 cup", "elbow macaroni"],
+        ["1 can, about 425 g", "chickpeas"],
+        ["3 large", "yellow onions"],
+        ["1 can, about 410 g", "crushed tomatoes"],
+        ["4 cloves", "garlic"],
+        ["2 tbsp", "white vinegar"],
+        ["1 tsp", "ground cumin"],
+        ["1/2 tsp", "ground coriander"],
+        ["1/4 tsp", "cayenne pepper"],
+        ["1/2 cup, for frying", "vegetable oil"],
+        ["1 tbsp", "olive oil"]
+      ]
+    },
+    {
+      "title": "Koshari with garlic vinegar",
+      "author": "Billy Parisi",
+      "url": "https://www.billyparisi.com/koshari/",
+      "video": "fTpjeVkTEjE",
+      "minutes": 225,
+      "serves": "6 to 8",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "The full version, with chickpeas and lentils cooked from scratch. The rice is made with browned vermicelli. Links on the page lead to the garlic vinegar and the hot sauce.",
+      "ingredients": [
+        ["2 cups", "medium-grain rice"],
+        ["1 cup", "vermicelli pasta"],
+        ["450 g", "macaroni"],
+        ["1 batch", "cooked lentils"],
+        ["1 batch", "cooked chickpeas"],
+        ["1 batch", "garlic vinegar sauce"],
+        ["1 can, about 800 g", "San Marzano tomatoes"],
+        ["1 to 2 tsp", "tomato paste"],
+        ["2, plus 1/2", "yellow onions"],
+        ["2 cloves", "garlic"],
+        ["1/2 tsp", "ground cumin"],
+        ["1/2 cup", "plain flour"],
+        ["5 tbsp in all", "olive oil"]
+      ]
+    }
+  ],
+  "variations": []
+}

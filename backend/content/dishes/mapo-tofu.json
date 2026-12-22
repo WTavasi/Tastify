@@ -1,0 +1,96 @@
+{
+  "slug": "mapo-tofu",
+  "name": "Mapo tofu",
+  "otherNames": ["Mapo doufu", "Ma po tofu"],
+  "summary": "Soft tofu and minced meat in a fiery red sauce that makes your lips tingle.",
+  "facts": {
+    "cooked": "Simmered briefly in a wok",
+    "tastes": "Hot, numbing, salty and deeply savoury",
+    "servedWith": "Plain rice"
+  },
+  "story": [
+    "The story begins at a small restaurant by a bridge in Chengdu, in the 1860s or 1870s, run by a couple named Chen. Mrs Chen had smallpox scars, and the dish took her nickname. Ma is for pockmarks, and po is an older woman.",
+    "The numbing feeling comes from Sichuan pepper, and the red oil from a paste of chillies and fermented broad beans. The recipe has moved with the times. The first published version, in the 1950s, used fermented black beans and no chilli bean paste. Minced beef is traditional, and pork is common."
+  ],
+  "sources": [
+    {
+      "title": "Mapo tofu, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mapo_tofu"
+    }
+  ],
+  "origins": ["china"],
+  "families": ["wok-dishes"],
+  "related": [
+    {
+      "slug": "jiaozi",
+      "why": "A milder side of Chinese cooking, with vinegar for dipping."
+    },
+    {
+      "slug": "bibimbap",
+      "why": "Korea’s bowl of rice with a red chilli paste of its own."
+    }
+  ],
+  "photo": {
+    "file": "mapo-tofu",
+    "alt": "A white bowl of mapo tofu, with cubes of tofu in dark red sauce and sliced spring onion in the middle, seen from directly above",
+    "author": "anagoria",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20260426_Mapo_doufu_Restaurant_Kyoto_Seikaen_anagoria.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Mapo tofu",
+      "author": "Fuchsia Dunlop, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/fuchsia-dunlops-mapo-tofu/fwvcw6ya9",
+      "minutes": 35,
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "Warm the tofu in salted water so that it holds its shape. Fry the chilli bean sauce until the oil turns red, add everything else, and thicken at the end.",
+      "ingredients": [
+        ["600 g", "firm tofu"],
+        ["250 g", "beef mince"],
+        ["1/4 cup", "Sichuan chilli bean sauce (doubanjiang)"],
+        ["2 tbsp", "salted black beans"],
+        ["4 cloves", "garlic"],
+        ["1 tbsp", "ginger"],
+        ["6", "spring onions"],
+        ["A pinch", "chilli powder"],
+        ["1 tsp", "cornflour"],
+        ["1 tsp", "ground Sichuan pepper"],
+        ["4 tbsp", "cooking oil"]
+      ]
+    },
+    {
+      "title": "Mapo tofu with pork",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/mapo-tofu/",
+      "video": "_BfTqhtfGTM",
+      "minutes": 45,
+      "serves": "4 to 5",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Silken tofu and crisp browned pork. Toast and grind the Sichuan pepper yourself: it goes in twice, once in the sauce and once on top.",
+      "ingredients": [
+        ["600 g", "silken tofu"],
+        ["100 g", "pork mince"],
+        ["1 tbsp", "Sichuan peppercorns"],
+        ["1 tbsp", "broad bean chilli paste (doubanjiang)"],
+        ["1 tbsp", "salted black beans"],
+        ["2 tsp", "chilli powder"],
+        ["1 tsp", "smoked paprika"],
+        ["2 tbsp", "garlic"],
+        ["2 1/2 tbsp", "ginger"],
+        ["2 1/2 tsp in all", "light and dark soy sauce"],
+        ["3/4 cup", "beef stock"],
+        ["1 tsp", "sesame oil"],
+        ["2 tsp", "cornflour"],
+        ["1", "spring onion"],
+        ["5 tbsp in all", "cooking oil"]
+      ]
+    }
+  ],
+  "variations": []
+}

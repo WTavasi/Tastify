@@ -1,0 +1,99 @@
+{
+  "slug": "masala-dosa",
+  "name": "Masala dosa",
+  "otherNames": ["Dosai", "Thosai"],
+  "summary": "A thin, crisp pancake of fermented rice and lentils, folded around spiced potato.",
+  "facts": {
+    "cooked": "Batter fermented overnight, then spread thin on a hot griddle",
+    "tastes": "Slightly sour and crisp, with soft turmeric potato",
+    "servedWith": "Coconut chutney and sambar"
+  },
+  "story": [
+    "The dosa is South Indian, and very old. The food historian K. T. Achaya found it in Tamil literature from around the first century. Another historian places its birth in Udupi, in Karnataka, and Udupi restaurants later carried it to Mumbai and beyond.",
+    "The batter needs only rice, black gram and time. Left overnight, it ferments and rises without yeast. Tamil Nadu’s dosas were traditionally softer and thicker, and the thin, crisp style came from Karnataka. In Malaysia and Singapore it is called thosai."
+  ],
+  "sources": [
+    {
+      "title": "Dosa (food), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dosa_(food)"
+    }
+  ],
+  "origins": ["india"],
+  "families": ["flatbreads", "breakfasts"],
+  "related": [
+    {
+      "slug": "injera",
+      "why": "Ethiopia and Eritrea’s fermented flatbread, soft and spongy instead of crisp."
+    },
+    {
+      "slug": "samosa",
+      "why": "Spiced potato again, in fried pastry."
+    }
+  ],
+  "photo": {
+    "file": "masala-dosa",
+    "alt": "A folded masala dosa filled with yellow spiced potato on a banana leaf, with small bowls of chutney, seen from above",
+    "author": "Saveurs Secretes",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/close-up-of-food-12392915/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Restaurant-style masala dosa",
+      "author": "Swasthi Shreekanth, Swasthi’s Recipes",
+      "url": "https://www.indianhealthyrecipes.com/masala-dosa-recipe/",
+      "video": "nQsjyyoBDOQ",
+      "timeNote": "11 hours, mostly soaking and fermenting",
+      "serves": "Makes 20",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Soak the lentils and rice apart, blend them, and leave the batter overnight. The page also covers the potato filling and how to spread a dosa thinly.",
+      "ingredients": [
+        ["2 cups", "raw rice"],
+        ["1/2 cup", "urad dal"],
+        ["3 tbsp", "chana dal"],
+        ["3 tbsp", "flattened rice (poha)"],
+        ["1/2 tsp", "fenugreek seeds"],
+        ["500 g", "potatoes"],
+        ["3/4 to 1 cup", "onions"],
+        ["2", "green chillies"],
+        ["1 sprig", "curry leaves"],
+        ["1 tsp", "ginger"],
+        ["1/2 tsp", "mustard seeds"],
+        ["1/2 tsp", "cumin seeds"],
+        ["1/4 tsp", "turmeric"],
+        ["As needed", "unsalted butter"]
+      ]
+    },
+    {
+      "title": "Crispy masala dosa",
+      "author": "Cook With Manali",
+      "url": "https://www.cookwithmanali.com/crispy-masala-dosa/",
+      "timeNote": "30 minutes, plus 6 hours to soak and a night to ferment",
+      "serves": "Makes 15",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Rice and lentils are soaked and ground together. The batter can ferment in an electric pressure cooker, which helps in a cold kitchen. Cashews go into the potato.",
+      "ingredients": [
+        ["160 g", "idli rice"],
+        ["150 g", "sona masoori rice"],
+        ["100 g", "urad dal"],
+        ["1 tbsp each", "chana dal and toor dal"],
+        ["3 tbsp", "flattened rice (poha)"],
+        ["1/2 tsp", "fenugreek seeds"],
+        ["425 g", "potatoes"],
+        ["1", "onion"],
+        ["1 to 2", "green chillies"],
+        ["10 to 15", "curry leaves"],
+        ["5 to 6", "cashews"],
+        ["1 tsp", "ginger"],
+        ["1/2 tsp", "mustard seeds"],
+        ["1/2 tsp", "turmeric"],
+        ["To cook", "ghee or oil"]
+      ]
+    }
+  ],
+  "variations": []
+}

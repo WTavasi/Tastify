@@ -1,0 +1,102 @@
+{
+  "slug": "tacos-al-pastor",
+  "name": "Tacos al pastor",
+  "otherNames": ["Tacos de trompo", "Tacos de adobada"],
+  "summary": "Pork in a brick-red chilli marinade, sliced from a turning spit into small tortillas with pineapple.",
+  "facts": {
+    "cooked": "Stacked on an upright spit, or grilled at home",
+    "tastes": "Mild chilli, sharp citrus, sweet pineapple",
+    "servedWith": "Onion, coriander, salsa and lime"
+  },
+  "story": [
+    "The upright spit came to Mexico with families from what is now Lebanon, who began arriving in the 1800s. In Puebla they sold spit-roasted meat in a flatbread like pita. Those tacos árabes are still made there.",
+    "Over time the lamb became pork, and the seasoning became chilli and achiote. Corn tortillas took the place of the bread. The taco as it is now was settled by the 1960s, most likely in Mexico City, and several families there say they invented it. The name means “shepherd style”. Nobody is sure who first added the pineapple."
+  ],
+  "sources": [
+    {
+      "title": "Mexico’s favorite taco has immigrant roots, Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/mexico-living/mexicos-favorite-taco-has-immigrant-roots/"
+    },
+    {
+      "title": "Al pastor, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Al_pastor"
+    }
+  ],
+  "origins": ["mexico"],
+  "families": ["flatbreads", "skewers"],
+  "related": [
+    {
+      "slug": "lahmacun",
+      "why": "Spiced meat on thin bread, from the part of the world where this taco’s spit began."
+    },
+    {
+      "slug": "suya",
+      "why": "Another street grill where the seasoning is everything."
+    }
+  ],
+  "photo": {
+    "file": "tacos-al-pastor",
+    "alt": "Three tacos al pastor topped with coriander, onion and slices of pineapple on a bright blue plate, on a sunflower tablecloth seen from above",
+    "author": "Susan Flores",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/authentic-mexican-tacos-on-colorful-table-37331926/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Pati’s tacos al pastor",
+      "author": "Pati Jinich, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/patis-tacos-al-pastor/jdtnyzq9a",
+      "timeNote": "65 minutes, plus at least 3 hours to marinate",
+      "serves": "12",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Soak toasted guajillo chillies and blend them with achiote, sour orange and spices. Marinate thin slices of pork, then cook them in a hot pan or on a grill, with the pineapple alongside.",
+      "ingredients": [
+        ["1.4 kg", "pork shoulder"],
+        ["1/2", "pineapple"],
+        ["12 to 14", "corn tortillas"],
+        ["2", "guajillo chillies"],
+        ["2 tbsp", "achiote paste"],
+        ["1 cup", "bitter orange juice, or orange, lime and vinegar"],
+        ["3 cloves", "garlic"],
+        ["1 1/2 cups in all", "white onion"],
+        ["1/2 tsp each", "cumin, cinnamon and allspice"],
+        ["1 tsp", "dried oregano"],
+        ["1 tsp", "brown sugar"],
+        ["1 cup", "coriander"],
+        ["2", "limes"],
+        ["2 tbsp", "vegetable oil"]
+      ]
+    },
+    {
+      "title": "Tacos al pastor",
+      "author": "Nud Dudhia, Great British Chefs",
+      "url": "https://www.greatbritishchefs.com/recipes/tacos-al-pastor-recipe",
+      "timeNote": "40 minutes, plus time to marinate",
+      "serves": "Makes 20",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "From a London taco restaurant. Three kinds of dried chilli and charred garlic go into the marinade. Serve with a green salsa of tomatillos and avocado.",
+      "ingredients": [
+        ["1.5 kg", "pork neck"],
+        ["20", "corn tortillas"],
+        ["1/2", "pineapple"],
+        ["4 each", "ancho and guajillo chillies"],
+        ["1", "morita or chipotle chilli"],
+        ["37 g", "achiote paste"],
+        ["60 g", "garlic"],
+        ["120 g", "cider vinegar"],
+        ["50 ml", "orange juice"],
+        ["230 g", "tomatillos"],
+        ["1", "avocado"],
+        ["2", "serrano chillies"],
+        ["1 small", "onion"],
+        ["1 large bunch", "coriander"],
+        ["1", "lime"]
+      ]
+    }
+  ],
+  "variations": []
+}

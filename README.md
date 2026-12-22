@@ -6,15 +6,15 @@
 
 Tastify began as coursework for *Internet Application Programming*. It is now a small, complete web application built with Node.js, SQLite and plain JavaScript, with no front-end framework.
 
-> **In development.** 41 dishes so far, from every region, in 11 families: rice dishes, rice and beans, rice puddings, maize and cassava staples, flatbreads, stuffed doughs and dumplings, noodle soups, stews, skewers and grills, citrus-cured fish, and cakes and bakes.
+> **In development.** 53 dishes so far, from every region, in 14 families: rice dishes, rice and beans, rice puddings, maize and cassava staples, flatbreads, stuffed doughs and dumplings, noodle soups, stews, skewers and grills, citrus-cured fish, wok dishes, breakfasts, savoury pies and bakes, and cakes and bakes.
 
 ## Results
 
 | Measure | Result |
 | --- | --- |
-| **Automated tests** | 239 passing: 130 for content, search, API and pages, and 109 in the browser |
+| **Automated tests** | 245 passing: 130 for content, search, API and pages, and 115 in the browser |
 | **Accessibility** | No problems found by automatic WCAG 2.2 AA checks, at desktop and phone sizes |
-| **Search** | Answered in about 2 ms on a laptop |
+| **Search** | Answered in about 4 to 7 ms on a laptop |
 | **JavaScript** | 25 KB on the homepage, and every page but Favourites works without it |
 
 How these were measured, and what they do not show, is in **[docs/testing.md](docs/testing.md)**.
