@@ -2,7 +2,8 @@ import { fileURLToPath } from 'node:url';
 import express from 'express';
 import { createApi } from './api.js';
 import { InvalidFilter, readFilters } from './filters.js';
-import * as pages from './pages.js';
+import * as pages from './pages/index.js';
+import { createSearch } from './search.js';
 
 const PUBLIC = fileURLToPath(new URL('../public', import.meta.url));
 
@@ -22,6 +23,7 @@ const SECURITY_HEADERS = {
 };
 
 export function createApp(catalogue) {
+  const search = createSearch(catalogue);
   const app = express();
   app.disable('x-powered-by');
   app.use((request, response, next) => {
@@ -35,13 +37,23 @@ export function createApp(catalogue) {
     response.set('Cache-Control', 'public, max-age=0, s-maxage=86400, must-revalidate');
     next();
   });
-  app.use('/api/v1', createApi(catalogue));
+  app.use('/api/v1', createApi(catalogue, search));
 
   app.get('/', (request, response) => response.send(pages.home(catalogue)));
   app.get('/dishes', (request, response) => {
-    const { q, page } = readFilters(request.query, catalogue);
-    response.send(pages.dishes({ q, ...catalogue.listDishes({ q, page }) }));
+    const filters = readFilters(request.query, catalogue);
+    response.send(pages.dishes({ filters, results: search.find(filters), catalogue }));
   });
+  app.get('/regions', (request, response) => response.send(pages.regions(catalogue)));
+  app.get('/regions/:slug', (request, response, next) => {
+    const region = catalogue.getRegion(request.params.slug);
+    region ? response.send(pages.region(region)) : next();
+  });
+  app.get('/countries/:slug', (request, response, next) => {
+    const country = catalogue.getCountry(request.params.slug);
+    country ? response.send(pages.country(country)) : next();
+  });
+  app.get('/families', (request, response) => response.send(pages.families(catalogue.families)));
   app.get('/dishes/:slug', (request, response, next) => {
     const dish = catalogue.getDish(request.params.slug);
     dish ? response.send(pages.dish(dish)) : next();

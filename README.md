@@ -9,13 +9,16 @@ Tastify began as coursework for *Internet Application Programming*. It is now a 
 ## What works now
 
 - A homepage with a stall for each region that has dishes
-- Search by dish, country, region or family, with matches as you type
+- Region and country pages
+- One search bar for dishes, ingredients, places, families, dietary needs and cooking times, with grouped suggestions as you type
+- Searching by several ingredients, such as "rice, beef, onions", with close matches that say what's missing
+- Filters and sorting that keep the address in step, so results can be shared
 - Dish pages with a sourced story, variations and recipes side by side
 - Videos that connect to YouTube only when you press play
 - A read-only JSON API
 - Every page works without JavaScript
 
-Next are region and country pages, filters, "Surprise me" and favourites. The full plan is in the [design document](docs/DESIGN.md).
+Next are "Surprise me", favourites and more dishes. The full plan is in the [design document](docs/DESIGN.md).
 
 ## Run it
 
@@ -51,7 +54,7 @@ Then open <http://localhost:3000>.
 Dishes are text files in `content/`. A build step checks them and creates a SQLite database. The server reads it to send finished pages, and JavaScript then adds the quicker touches.
 
 ```
-content/     dishes, regions, countries and families
+content/     dishes, regions, countries, families and ingredients
 scripts/     content checks and database build
 server/      Express app, API, page templates and database queries
 public/      styles, browser JavaScript, font and photos
@@ -59,13 +62,17 @@ tests/       content, API, page and browser tests
 docs/        design document and decision records
 ```
 
-To add a dish, copy a file in `content/dishes/`, add its photo to `public/images/dishes/` at 480 and 800 pixels wide, and run `npm run build`. It lists anything that is missing. The [glossary](GLOSSARY.md) explains words such as variation and family.
+To add a dish, copy a file in `content/dishes/`, add its photo to `public/images/dishes/` at 160, 480 and 800 pixels wide, and run `npm run build`. It lists anything that is missing. The [glossary](GLOSSARY.md) explains words such as variation and family.
 
 ## API
 
 | Request | Returns |
 | --- | --- |
-| `GET /api/v1/dishes` | Dishes, filtered by `q`, `region`, `country`, `family`, `diet` or `maxMinutes`, with `page` and `pageSize` |
+| `GET /api/v1/dishes` | Dishes, filtered by `q`, `region`, `country`, `family`, `diet` or `maxMinutes`, with `sort`, `page` and `pageSize` |
+| `GET /api/v1/suggestions` | Grouped search suggestions for `q` |
+| `GET /api/v1/regions` | All regions |
+| `GET /api/v1/regions/:slug` | One region with its countries and dishes |
+| `GET /api/v1/countries/:slug` | One country with its dishes |
 | `GET /api/v1/dishes/:slug` | One dish with its variations and recipes |
 | `GET /api/v1/families` | All families |
 | `GET /api/v1/families/:slug` | One family with its dishes |
@@ -75,7 +82,9 @@ To add a dish, copy a file in `content/dishes/`, add its photo to `public/images
 | Topic | Where |
 | --- | --- |
 | DOM building, events and `<dialog>` | `public/js/` |
-| `fetch`, debouncing and cancelling old requests | `public/js/live-search.js` |
+| `fetch`, debouncing, cancelling old requests and an accessible combobox | `public/js/search-bar.js` |
+| History, shareable addresses and local storage | `public/js/live-filters.js`, `public/js/recent-searches.js` |
+| Full-text search, query reading and spelling help | `server/search.js`, `server/read-query.js`, `server/spelling.js` |
 | Progressive enhancement | Server-made pages in `server/pages.js`, improved by `public/js/` |
 | REST API design and input checking | `server/api.js`, `server/filters.js` |
 | Relational data and prepared queries | `scripts/schema.sql`, `server/catalogue.js` |

@@ -3,12 +3,12 @@ import { expect, test } from '@playwright/test';
 
 /** Where everything on the page sits, to prove that opening something moved nothing. */
 const layout = (page) => page.evaluate(() =>
-  [...document.querySelectorAll('header, main, main *:not(.hits, .hits *, .unseen, iframe, .video *), footer, footer *')].map((node) => {
+  [...document.querySelectorAll('header, .seek, .seek input, .top nav a, main, main *:not(iframe, .video *, #filters, #filters *), footer, footer *')].map((node) => {
     const { x, y, width, height } = node.getBoundingClientRect();
     return [x + scrollX, y + scrollY, width, height].map(Math.round).join();
   }).join(' '));
 
-for (const path of ['/', '/dishes', '/dishes?q=zzz', '/dishes/jollof-rice', '/dishes/pilau', '/families/rice', '/credits', '/nope']) {
+for (const path of ['/', '/dishes', '/dishes?q=zzz', '/dishes/jollof-rice', '/dishes/pilau', '/families', '/families/rice', '/regions', '/regions/africa', '/regions/oceania', '/countries/kenya', '/dishes?q=rice,beef,onions', '/credits', '/nope']) {
   test(`${path} is accessible, fits the screen and shows its images`, async ({ page }) => {
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -28,24 +28,122 @@ for (const path of ['/', '/dishes', '/dishes?q=zzz', '/dishes/jollof-rice', '/di
   });
 }
 
-test('search shows matches over the page and opens a dish', async ({ page }) => {
+const bar = (page) => page.getByRole('combobox', { name: /Search dishes/ });
+const accessible = async (page) => {
+  const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+  expect(violations.map(({ id, nodes }) => [id, nodes.map((node) => node.html)])).toEqual([]);
+};
+
+test('suggestions are grouped, sit over the page and can be used by keyboard', async ({ page }) => {
   await page.goto('/');
   await page.evaluate(() => document.fonts.ready);
   const before = await layout(page);
-  await page.getByLabel('Find a dish or country').fill('kenya');
-  await expect(page.locator('.hits a')).toHaveCount(1);
+  await bar(page).fill('ri');
+  await expect(page.getByRole('group', { name: 'Ingredients' }).getByRole('option').first()).toContainText('Rice');
+  await expect(page.getByRole('group', { name: 'More' })).toContainText('Rice dishes');
+  await expect(bar(page)).toHaveAttribute('aria-expanded', 'true');
   expect(await layout(page)).toBe(before);
+  await accessible(page);
+
+  await page.keyboard.press('ArrowDown');
+  const first = page.getByRole('option').first();
+  await expect(first).toHaveAttribute('aria-selected', 'true');
+  await expect(bar(page)).toHaveAttribute('aria-activedescendant', await first.getAttribute('id'));
+  await expect(bar(page)).toBeFocused();
+  await page.keyboard.press('ArrowUp');
+  await page.keyboard.press('ArrowUp');
+  await expect(page.getByRole('option').last()).toHaveAttribute('aria-selected', 'true');
   await page.keyboard.press('Escape');
-  await expect(page.locator('.hits')).toBeHidden();
-  await page.getByLabel('Find a dish or country').fill('kenya ');
-  await page.locator('.hits a').click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Pilau');
+  await expect(page.getByRole('listbox')).toBeHidden();
+  await expect(bar(page)).toHaveAttribute('aria-expanded', 'false');
+
+  await bar(page).fill('pila');
+  await expect(first).toContainText('Pilau');
+  await page.keyboard.press('ArrowDown');
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/\/dishes\/pilau$/);
 });
 
-test('search explains when nothing matches', async ({ page }) => {
+test('Enter searches for exactly what was typed', async ({ page }) => {
   await page.goto('/');
-  await page.getByLabel('Find a dish or country').fill('zzz');
-  await expect(page.locator('.hits')).toContainText('No dish matches');
+  await bar(page).fill('rice, beef, onions');
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Results for “rice, beef, onions”');
+  await expect(bar(page)).toHaveValue('rice, beef, onions');
+  await expect(page.locator('.also')).toContainText('No beef');
+});
+
+test('waits for a pause before asking for suggestions', async ({ page }) => {
+  const asked = [];
+  page.on('request', (request) => request.url().includes('/suggestions') && asked.push(new URL(request.url()).searchParams.get('q')));
+  await page.goto('/');
+  await bar(page).pressSequentially('kenya', { delay: 30 });
+  await expect(page.getByRole('group', { name: 'Places' })).toContainText('Kenya');
+  expect(asked.filter(Boolean)).toEqual(['kenya']);
+});
+
+test('an empty search bar offers ideas and recent searches', async ({ page }) => {
+  await page.goto('/dishes?q=potato');
+  await page.goto('/');
+  await page.keyboard.press('/');
+  await expect(bar(page)).toBeFocused();
+  await expect(bar(page)).toHaveValue('');
+  await expect(page.getByRole('group', { name: 'Recent searches' })).toContainText('potato');
+  await expect(page.getByRole('group', { name: 'Try searching for' }).getByRole('option')).toHaveCount(4);
+  await accessible(page);
+  await page.getByRole('button', { name: 'Clear recent searches' }).click();
+  await expect(page.getByRole('group', { name: 'Recent searches' })).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  await page.locator('h1').click();
+  await page.keyboard.press('Control+k');
+  await expect(bar(page)).toBeFocused();
+});
+
+test('a typing mistake gets a suggestion', async ({ page }) => {
+  await page.goto('/');
+  await bar(page).fill('jollff');
+  await page.getByRole('group', { name: 'Did you mean' }).getByRole('option').click();
+  await expect(page.locator('[data-results]')).toContainText('Jollof rice');
+});
+
+test('filters update the results, the address and the back button', async ({ page, isMobile }) => {
+  await page.goto('/dishes?q=rice');
+  await page.evaluate(() => document.fonts.ready);
+  const count = page.locator('.count');
+  await expect(count).toHaveText('4 dishes');
+  if (isMobile) {
+    const before = await layout(page);
+    await page.getByRole('button', { name: 'Filters' }).click();
+    await expect(page.locator('#filters')).toBeVisible();
+    expect(await layout(page)).toBe(before);
+    await accessible(page);
+  }
+  await page.getByLabel('45 minutes or less').check();
+  await expect(count).toHaveText('1 dish');
+  await expect(page).toHaveURL(/\/dishes\?q=rice&maxMinutes=45$/);
+  if (isMobile) {
+    await page.getByRole('button', { name: 'Show results' }).click();
+    await expect(page.locator('#filters')).toBeHidden();
+  }
+  await page.reload();
+  await expect(count).toHaveText('1 dish');
+  await page.goBack();
+  await expect(count).toHaveText('4 dishes');
+  await expect(page.locator('[name=maxMinutes][value=""]')).toBeChecked();
+  await page.goForward();
+  await expect(count).toHaveText('1 dish');
+  await page.getByRole('link', { name: 'Clear filters' }).click();
+  await expect(page).toHaveURL(/\/dishes\?q=rice$/);
+});
+
+test('from a region to a country to a dish', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Regions' }).click();
+  await page.getByRole('link', { name: 'Africa', exact: true }).click();
+  await page.getByRole('link', { name: 'Kenya', exact: true }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Kenya');
+  await page.getByRole('main').getByRole('link', { name: /Pilau/ }).click();
+  await expect(page).toHaveURL(/\/dishes\/pilau$/);
 });
 
 test('photo credits open and close without moving the page', async ({ page }) => {
@@ -92,7 +190,7 @@ test('a plate rises when reached by keyboard', async ({ page }) => {
   const top = () => stall.locator('img').evaluate((node) => node.getBoundingClientRect().top + scrollY);
   const height = await stall.locator('img').evaluate((node) => node.offsetHeight);
   const before = await top();
-  await page.getByRole('button', { name: 'Search' }).focus();
+  await page.locator('.stall h2 a').first().focus();
   await page.keyboard.press('Tab');
   await expect(stall).toBeFocused();
   await expect.poll(async () => Math.round(before - await top())).toBe(Math.round(height * 0.06));
@@ -102,7 +200,7 @@ test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
   test('search, credits and videos still work', async ({ page }) => {
     await page.goto('/');
-    await page.getByLabel('Find a dish or country').fill('spain');
+    await page.getByLabel(/Search dishes/).fill('spain');
     await page.getByRole('button', { name: 'Search' }).click();
     await expect(page).toHaveURL(/\/dishes\?q=spain/);
     await page.getByRole('link', { name: /Paella/ }).click();

@@ -45,13 +45,17 @@ const searches = [
   ['?family=rice&region=europe', ['Paella']],
   ['?diet=pescatarian', ['Paella']],
   ['?maxMinutes=45', ['Pilau']],
+  ['?maxMinutes=&region=', ['Biryani', 'Jollof rice', 'Paella', 'Pilau']],
+  ['?diet=pescatarian&diet=dairy-free', ['Paella']],
+  ['?diet=pescatarian&diet=gluten-free', []],
+  ['?sort=quickest', ['Pilau', 'Jollof rice', 'Paella', 'Biryani']],
   ['?maxMinutes=60', ['Jollof rice', 'Pilau']],
   // The pescatarian paella takes 65 minutes, so no single recipe matches both.
   ['?diet=pescatarian&maxMinutes=60', []],
 ];
 for (const [query, expected] of searches) test(`finds dishes for ${query}`, async () => assert.deepEqual(await names(query), expected));
 
-for (const query of ['?page=0', '?page=x', '?pageSize=51', '?maxMinutes=-5', '?region=atlantis', '?country=x', '?family=x', '?diet=keto', '?q=a&q=b', `?q=${'a'.repeat(81)}`]) {
+for (const query of ['?page=0', '?page=x', '?pageSize=51', '?maxMinutes=-5', '?region=atlantis', '?country=x', '?family=x', '?diet=keto', '?sort=rating', '?q=a&q=b', `?q=${'a'.repeat(81)}`]) {
   test(`rejects ${query.slice(0, 20)}`, async () => {
     const { status, body } = await json(`/api/v1/dishes${query}`);
     assert.equal(status, 400);
@@ -73,6 +77,24 @@ test('returns a family with its dishes', async () => {
   const { body } = await json('/api/v1/families/rice');
   assert.equal(body.data.name, 'Rice dishes');
   assert.equal(body.data.dishes.length, 4);
+});
+
+test('returns regions and countries', async () => {
+  const regions = (await json('/api/v1/regions')).body.data;
+  assert.equal(regions.length, 7);
+  assert.equal(regions[0].dishCount, 2);
+  const africa = (await json('/api/v1/regions/africa')).body.data;
+  assert.deepEqual(africa.countries.map((c) => c.name), ['Ghana', 'Kenya', 'Nigeria', 'Senegal', 'Tanzania']);
+  const kenya = (await json('/api/v1/countries/kenya')).body.data;
+  assert.equal(kenya.region.name, 'Africa');
+  assert.deepEqual(kenya.dishes.map((d) => d.name), ['Pilau']);
+  assert.equal((await json('/api/v1/regions/nope')).body.error.code, 'REGION_NOT_FOUND');
+  assert.equal((await json('/api/v1/countries/nope')).body.error.code, 'COUNTRY_NOT_FOUND');
+});
+
+test('suggests through the API', async () => {
+  assert.equal((await json('/api/v1/suggestions?q=pil')).body.data.groups[0].name, 'Dishes');
+  assert.equal((await json(`/api/v1/suggestions?q=${'a'.repeat(81)}`)).status, 400);
 });
 
 test('gives errors in one shape', async () => {
@@ -98,10 +120,19 @@ test('hides the details of unexpected faults', async (t) => {
 const pages = [
   ['/', 200, /What’s the world eating\?/],
   ['/dishes', 200, /4 dishes/],
-  ['/dishes?q=kenya', 200, /1 dish for “kenya”/],
-  ['/dishes?q=zzz', 200, /No dish matches “zzz”/],
+  ['/dishes?q=kenya', 200, /Results for “kenya”.*1 dish</s],
+  ['/dishes?q=zzz', 200, /No dish matches everything.*You could try/s],
   ['/dishes?q=a&q=b', 400, /search/i],
   ['/dishes/pilau', 200, /Swahili Kenyan pilau/],
+  ['/dishes?q=jollff', 200, /Did you mean .*jollof/s],
+  ['/dishes?q=rice,+beef,+onions', 200, /Close matches.*No beef/s],
+  ['/regions', 200, /Still to come.*Oceania/s],
+  ['/regions/africa', 200, /Nigeria.*Pilau/s],
+  ['/regions/oceania', 200, /No dishes from Oceania yet/],
+  ['/regions/nope', 404, /couldn’t find/],
+  ['/countries/kenya', 200, /Pilau.*More from Africa/s],
+  ['/countries/nope', 404, /couldn’t find/],
+  ['/families', 200, /Rice dishes/],
   ['/families/rice', 200, /Four places, one pot of rice/],
   ['/credits', 200, /Douglas Lopez/],
   ['/dishes/nope', 404, /couldn’t find/],

@@ -39,6 +39,7 @@ Words with a specific meaning here (dish, variation, recipe, family, related dis
 | See how one idea changes around the world | Opens a family, such as rice, and compares its dishes |
 | Compare ways of making one dish | Opens jollof rice and compares the Ghanaian and Nigerian variations |
 | Find a dish they know | Types its name, a country or a family into search |
+| Use what's in the kitchen | Types ingredients, such as "rice, beef, onions", and sees which dishes use them |
 | Narrow the choices | Filters by region, family, dietary need or cooking time |
 | Cook it | Reads the ingredients and summary, then opens the full recipe or plays the video |
 | Come back to it | Saves the dish as a favourite on that device |
@@ -47,7 +48,8 @@ Words with a specific meaning here (dish, variation, recipe, family, related dis
 
 | Page | Address | Contents, in order |
 | --- | --- | --- |
-| Home | `/` | Heading and search, region stalls, one featured family compared side by side |
+| Home | `/` | Heading, region stalls, one featured family compared side by side |
+| Regions | `/regions` | Regions with their countries |
 | Region | `/regions/africa` | Region name on its colour, countries, dishes |
 | Country | `/countries/kenya` | Country name on its region's colour, dishes |
 | Families | `/families` and `/families/rice` | What the dishes share, then a side-by-side comparison |
@@ -57,11 +59,25 @@ Words with a specific meaning here (dish, variation, recipe, family, related dis
 | Legal | `/privacy`, `/terms`, `/credits` | Plain-language text |
 | Not found | any other address | What happened, with search and links to the regions |
 
-The header has the Tastify name, Regions, Families, Surprise me, Favourites and search. The footer has copyright, the legal links and photo credits, which open in a panel over the page. The panel's link also works as an ordinary page.
+The header has the Tastify name, search, Regions, Families, Surprise me and Favourites. Search is in the same place on every page; on phones it has its own row. The footer has copyright, the legal links and photo credits, which open in a panel over the page. The panel's link also works as an ordinary page.
 
 On the homepage each stall is a region. Its name opens the region and its plate opens the dish. "Surprise me" changes the dishes on the plates.
 
 An origin is described in words and never presented as a verdict on who made a dish first.
+
+### Search
+
+One search bar looks across dish names, other names, countries, regions, families, variations, recipes and their authors, ingredients and stories. A match in a name counts most and a match in a story counts least.
+
+- **Suggestions** appear after a 200ms pause, grouped into dishes, ingredients, places and more (families, dietary labels and cooking times).
+- **Several ingredients**, such as "rice, beef, onions", find dishes with one recipe that uses them all. Below them, close matches say what each one lacks.
+- **Everyday wording** works for cooking time and dietary needs, such as "45-minute meals" or "gluten free". "Quick" means 45 minutes or less. The page says how it understood the search.
+- **Before typing**, the bar offers recent searches and a few ideas we chose. We never call them popular or trending, because we do not track visitors.
+- **When nothing matches**, the page offers a likely spelling, a way to clear filters and three dishes to try.
+- **Keyboard:** `/` or Cmd/Ctrl+K moves to search, the arrow keys choose a suggestion, Enter opens it and Escape closes the list.
+- **Addresses** hold the whole search, for example `/dishes?q=pilau&maxMinutes=45`, so results can be shared, bookmarked and gone back to.
+
+Results can be filtered by cooking time, dietary label and region, and sorted by best match, quickest or A to Z. Filters are a column on desktop and a drawer over the page on phones. Ratings are left out until visitors can give them.
 
 ## 4. How the system works
 
@@ -91,7 +107,7 @@ The catalogue only changes when the site is deployed, so pages and API responses
 ### Folders
 
 ```
-content/          dishes, regions, countries and families as text files
+content/          dishes, regions, countries, families and ingredients as text files
 server/           Express app, page templates, API routes, database queries
 public/           css, js, fonts and images sent to the browser
 scripts/          content checks and database build
@@ -125,6 +141,7 @@ erDiagram
 
 - A dish needs a sourced story and at least two recipes.
 - Every recipe links to its source. We list the ingredients and summarise the method in our own words. Full steps appear only for recipes we wrote ourselves.
+- Every ingredient line must include an ingredient from `content/ingredients.json`, so searching by ingredient stays reliable.
 - Dietary labels belong to a recipe, not a dish. They are a guide, and the page tells people to check the full recipe.
 - Every photo has a licence that allows our use, and visible credit.
 - Imported data is a starting point. A person checks each dish before it is published.
@@ -138,9 +155,11 @@ The API is read-only, returns JSON and lives under `/api/v1`.
 
 | Request | Returns |
 | --- | --- |
-| `GET /dishes` | A page of dishes. Filters: `q`, `region`, `country`, `family`, `diet`, `maxMinutes`, `page`, `pageSize` |
+| `GET /dishes` | A page of dishes. Filters: `q`, `region`, `country`, `family`, `diet` (can repeat), `maxMinutes`, `sort`, `page`, `pageSize`. A search also returns `closest`, `understood` and `correction` |
+| `GET /suggestions` | Grouped suggestions for `q` |
 | `GET /dishes/:slug` | One dish with variations, recipes, photo and related dishes |
 | `GET /regions` and `/regions/:slug` | Regions, or one with its countries |
+| `GET /countries/:slug` | One country with its region and dishes |
 | `GET /families` and `/families/:slug` | Families, or one with its dishes |
 | `GET /surprise` | One random dish for each region |
 
@@ -156,7 +175,7 @@ So do errors:
 { "error": { "code": "DISH_NOT_FOUND", "message": "We couldn't find that dish." } }
 ```
 
-An invalid filter returns 400, an unknown address 404, and an unexpected fault 500 with no internal details. `pageSize` has a maximum of 50. A dish matches a dietary or time filter when at least one of its recipes does.
+An invalid filter returns 400, an unknown address 404, and an unexpected fault 500 with no internal details. `pageSize` has a maximum of 50. A dish matches ingredient, dietary and time filters when one of its recipes meets them all.
 
 ## 7. Look and feel
 
@@ -252,7 +271,7 @@ Tests run on every push to GitHub.
 
 ### Privacy
 
-- No accounts, analytics or tracking cookies. Favourites never leave the visitor's browser.
+- No accounts, analytics or tracking cookies. Favourites and recent searches never leave the visitor's browser, and recent searches can be cleared from the search bar.
 - Videos show a still image and connect to YouTube only when played.
 - The privacy notice explains this, including the basic logs a hosting company keeps.
 

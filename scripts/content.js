@@ -1,8 +1,9 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { DIETS } from '../server/diets.js';
+import { ingredientFinder } from '../server/ingredients.js';
 
-export const DIETS = ['vegetarian', 'vegan', 'pescatarian', 'dairy-free', 'gluten-free'];
-export const PHOTO_SIZES = [480, 800];
+export const PHOTO_SIZES = [160, 480, 800];
 const DIFFICULTIES = ['Easy', 'Medium', 'Involved'];
 const PHOTO_FOLDER = 'public/images/dishes';
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
@@ -13,6 +14,7 @@ export function loadContent(folder) {
     regions: read('regions.json'),
     countries: read('countries.json'),
     families: read('families.json'),
+    ingredients: read('ingredients.json'),
     dishes: readdirSync(join(folder, 'dishes'))
       .filter((file) => file.endsWith('.json'))
       .sort()
@@ -29,8 +31,9 @@ const isHttps = (value) => {
 };
 
 /** Returns a list of problems. An empty list means the content can be published. */
-export function checkContent({ regions, countries, families, dishes }) {
+export function checkContent({ regions, countries, families, ingredients, dishes }) {
   const problems = [];
+  const findIngredients = ingredientFinder(ingredients);
   const slugs = (items) => new Set(items.map((item) => item.slug));
   const known = { region: slugs(regions), country: slugs(countries), family: slugs(families), dish: slugs(dishes) };
 
@@ -91,7 +94,10 @@ export function checkContent({ regions, countries, families, dishes }) {
       if (recipe.variation && !variations.has(recipe.variation)) problem(`${label} has unknown variation "${recipe.variation}"`);
       for (const diet of recipe.diets) if (!DIETS.includes(diet)) problem(`${label} has unknown dietary label "${diet}"`);
       if (!recipe.ingredients?.length) problem(`${label} needs ingredients`);
-      for (const line of recipe.ingredients ?? []) if (line.length !== 2 || !line[0] || !line[1]) problem(`${label} has an incomplete ingredient`);
+      for (const [amount, item] of recipe.ingredients ?? []) {
+        if (!amount || !item) problem(`${label} has an incomplete ingredient`);
+        else if (!findIngredients(item).found.length) problem(`${label} has unknown ingredient "${item}"`);
+      }
     }
   }
   return problems;

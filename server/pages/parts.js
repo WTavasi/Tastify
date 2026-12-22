@@ -1,0 +1,52 @@
+import { html } from '../html.js';
+
+const FACTS = [['cooked', 'Cooked'], ['tastes', 'Tastes of'], ['rice', 'Rice'], ['servedWith', 'Served with']];
+
+export const countDishes = (total) => `${total} ${total === 1 ? 'dish' : 'dishes'}`;
+export const places = (dish) => dish.origins.map((origin) => origin.name).join(', ');
+export const regionOf = (dish) => dish.origins[0]?.region.slug;
+
+export const photo = (dish, { sizes, eager = false }) => dish.photo
+  ? html`<img class="plate" src="/images/dishes/${dish.photo.file}-800.webp" srcset="/images/dishes/${dish.photo.file}-480.webp 480w, /images/dishes/${dish.photo.file}-800.webp 800w" sizes="${sizes}" width="800" height="800" alt="${dish.photo.alt}" ${eager ? html`fetchpriority="high"` : html`loading="lazy"`}>`
+  : html`<span class="plate plate-empty" aria-hidden="true">${dish.name}</span>`;
+
+export const facts = (list) => html`<dl class="facts">${list.map(([label, value]) => html`<div><dt>${label}</dt><dd>${value}</dd></div>`)}</dl>`;
+export const dishFacts = (dish, keys = FACTS.map(([key]) => key)) =>
+  facts(FACTS.filter(([key]) => keys.includes(key) && dish.facts[key]).map(([key, label]) => [label, dish.facts[key]]));
+export const summary = (dish) => html`<p class="quiet">${dish.summary}</p>`;
+
+/** Dishes as a row of plates. `detail` adds something under each one. */
+export const plates = (dishes, detail = summary, heading = 'h2') => html`
+  <ul class="plates">${dishes.map((dish) => html`
+    <li><a class="plate-link" href="/dishes/${dish.slug}">${photo(dish, { sizes: '(max-width: 760px) 45vw, 22vw' })}
+      ${heading === 'h3' ? html`<h3>${dish.name}</h3>` : html`<h2>${dish.name}</h2>`}</a>
+      <p>${places(dish)}</p>${detail(dish)}</li>`)}
+  </ul>`;
+
+const searchBar = (q) => html`
+  <search class="seek"><form action="/dishes" data-search>
+    <label class="unseen" for="q">Search dishes, ingredients and places</label>
+    <input id="q" name="q" type="search" value="${q}" maxlength="80" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="Dish, ingredient or place">
+    <kbd aria-hidden="true">/</kbd><button>Search</button>
+    <p class="unseen" role="status"></p>
+  </form></search>`;
+
+export const layout = ({ title, description, main, q = '' }) => String(html`<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title ? `${title} | Tastify` : 'Tastify: explore the world’s food'}</title>
+<meta name="description" content="${description}">
+<link rel="icon" href="/images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/main.css">
+<script type="module" src="/js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="/">Tastify</a>${searchBar(q)}<nav aria-label="Main"><a href="/regions">Regions</a><a href="/families">Families</a></nav></header>
+<main id="main" tabindex="-1">${main}</main>
+<footer class="foot"><p>© 2026 Tastify</p><a href="/dishes">All dishes</a><a href="/credits" data-credits>Photo credits</a></footer>
+</body>
+</html>`);

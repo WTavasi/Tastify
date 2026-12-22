@@ -9,8 +9,7 @@ CREATE TABLE dish (
   summary TEXT NOT NULL,
   facts TEXT NOT NULL,         -- JSON object
   story TEXT NOT NULL,         -- JSON list of paragraphs
-  photo TEXT,                  -- JSON object, or null when there is no trustworthy photo
-  search_text TEXT NOT NULL    -- lower case, without accents
+  photo TEXT                   -- JSON object, or null when there is no trustworthy photo
 ) STRICT;
 
 CREATE TABLE dish_country (dish TEXT NOT NULL REFERENCES dish, country TEXT NOT NULL REFERENCES country, position INTEGER NOT NULL, PRIMARY KEY (dish, country)) STRICT;
@@ -32,6 +31,19 @@ CREATE TABLE recipe (
 ) STRICT;
 CREATE TABLE recipe_diet (recipe INTEGER NOT NULL REFERENCES recipe, diet TEXT NOT NULL, PRIMARY KEY (recipe, diet)) STRICT;
 CREATE TABLE ingredient (recipe INTEGER NOT NULL REFERENCES recipe, position INTEGER NOT NULL, amount TEXT NOT NULL, item TEXT NOT NULL, PRIMARY KEY (recipe, position)) STRICT;
+
+-- Known ingredients, so "basmati" and "long-grain rice" can both be found as rice
+CREATE TABLE known_ingredient (
+  slug TEXT PRIMARY KEY, name TEXT NOT NULL, also TEXT NOT NULL, -- JSON list
+  is_a TEXT REFERENCES known_ingredient, basic INTEGER NOT NULL  -- 1 for water, salt and oil, which are never suggested
+) STRICT;
+CREATE TABLE recipe_ingredient (recipe INTEGER NOT NULL REFERENCES recipe, ingredient TEXT NOT NULL REFERENCES known_ingredient, PRIMARY KEY (recipe, ingredient)) STRICT;
+
+-- Everything a visitor might type about a dish. Column order matches the weights in server/catalogue.js.
+CREATE VIRTUAL TABLE dish_index USING fts5(
+  dish UNINDEXED, name, other_names, places, families, recipes, ingredients, story,
+  tokenize = 'unicode61 remove_diacritics 2'
+);
 
 CREATE INDEX recipe_by_dish ON recipe (dish);
 CREATE INDEX dish_country_by_country ON dish_country (country);

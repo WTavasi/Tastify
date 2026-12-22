@@ -1,13 +1,30 @@
 import { Router } from 'express';
-import { InvalidFilter, readFilters } from './filters.js';
+import { InvalidFilter, readFilters, readSearch } from './filters.js';
 
 const fail = (response, status, code, message) => response.status(status).json({ error: { code, message } });
 
-export function createApi(catalogue) {
+export function createApi(catalogue, search) {
   const api = Router();
 
   api.get('/dishes', (request, response) => {
-    response.json(catalogue.listDishes(readFilters(request.query, catalogue)));
+    response.json(search.find(readFilters(request.query, catalogue)));
+  });
+  api.get('/suggestions', (request, response) => {
+    response.json({ data: search.suggest(readSearch(request.query)) });
+  });
+  api.get('/regions', (request, response) => {
+    response.json({ data: catalogue.regions });
+  });
+  api.get('/regions/:slug', (request, response) => {
+    const data = catalogue.getRegion(request.params.slug);
+    if (!data) return fail(response, 404, 'REGION_NOT_FOUND', "We couldn't find that region.");
+    response.json({ data });
+  });
+  api.get('/countries/:slug', (request, response) => {
+    const country = catalogue.getCountry(request.params.slug);
+    if (!country) return fail(response, 404, 'COUNTRY_NOT_FOUND', "We couldn't find that country.");
+    const { slug, name } = country.region;
+    response.json({ data: { ...country, region: { slug, name } } });
   });
   api.get('/dishes/:slug', (request, response) => {
     const data = catalogue.getDish(request.params.slug);

@@ -1,50 +1,9 @@
-import { html } from './html.js';
+import { html } from '../html.js';
+import { duration } from '../wording.js';
+import { dishFacts, facts, layout, photo, places, plates, regionOf } from './parts.js';
 
-const FACTS = [['cooked', 'Cooked'], ['tastes', 'Tastes of'], ['rice', 'Rice'], ['servedWith', 'Served with']];
-const places = (dish) => dish.origins.map((origin) => origin.name).join(', ');
-const regionOf = (dish) => dish.origins[0]?.region.slug;
-
-const photo = (dish, { sizes, eager = false }) => dish.photo
-  ? html`<img class="plate" src="/images/dishes/${dish.photo.file}-800.webp" srcset="/images/dishes/${dish.photo.file}-480.webp 480w, /images/dishes/${dish.photo.file}-800.webp 800w" sizes="${sizes}" width="800" height="800" alt="${dish.photo.alt}" ${eager ? html`fetchpriority="high"` : html`loading="lazy"`}>`
-  : html`<span class="plate plate-empty" aria-hidden="true">${dish.name}</span>`;
-
-const searchBox = (q = '') => html`
-  <search class="seek"><form action="/dishes" data-search>
-    <label for="q">Find a dish or country</label>
-    <div class="seek-row"><input id="q" name="q" type="search" value="${q}" maxlength="80" autocomplete="off" placeholder="Try rice or Kenya"><button>Search</button></div>
-    <ul class="hits" hidden></ul><p class="unseen" role="status"></p>
-  </form></search>`;
-
-const facts = (list) => html`<dl class="facts">${list.map(([label, value]) => html`<div><dt>${label}</dt><dd>${value}</dd></div>`)}</dl>`;
-const dishFacts = (dish, keys = FACTS.map(([key]) => key)) =>
-  facts(FACTS.filter(([key]) => keys.includes(key) && dish.facts[key]).map(([key, label]) => [label, dish.facts[key]]));
-
-const plates = (dishes, detail, heading = 'h2') => html`
-  <ul class="plates">${dishes.map((dish) => html`
-    <li><a class="plate-link" href="/dishes/${dish.slug}">${photo(dish, { sizes: '(max-width: 760px) 45vw, 22vw' })}
-      ${heading === 'h3' ? html`<h3>${dish.name}</h3>` : html`<h2>${dish.name}</h2>`}</a>
-      <p>${places(dish)}</p>${detail(dish)}</li>`)}
-  </ul>`;
-
-const layout = ({ title, description, main }) => String(html`<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${title ? `${title} | Tastify` : 'Tastify: explore the world’s food'}</title>
-<meta name="description" content="${description}">
-<link rel="icon" href="/images/icon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/main.css">
-<script type="module" src="/js/main.js"></script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top"><a class="logo" href="/">Tastify</a><nav aria-label="Main"><a href="/dishes">All dishes</a><a href="/families/rice">Rice dishes</a></nav></header>
-<main id="main">${main}</main>
-<footer class="foot"><p>© 2026 Tastify</p><a href="/credits" data-credits>Photo credits</a></footer>
-</body>
-</html>`);
+export { dishes } from './dishes.js';
+export { country, region, regions } from './places.js';
 
 export function home(catalogue) {
   const dishes = catalogue.listDishes({ pageSize: 50 }).data;
@@ -55,9 +14,9 @@ export function home(catalogue) {
   return layout({
     description: 'Find a dish, learn where it comes from and compare the different ways people make it.',
     main: html`
-      <div class="hello"><h1>What’s the world eating?</h1>${searchBox()}</div>
+      <div class="hello"><h1>What’s the world eating?</h1></div>
       <section class="stalls" aria-label="A dish from each region">${stalls.map(({ region, dish }) => html`
-        <article class="stall" data-region="${region.slug}"><h2>${region.name}</h2>
+        <article class="stall" data-region="${region.slug}"><h2><a href="/regions/${region.slug}">${region.name}</a></h2>
           <a class="serve" href="/dishes/${dish.slug}"><span><b>${dish.name}</b>${places(dish)}</span>${photo(dish, { sizes: '(max-width: 760px) 48vw, 30vw', eager: true })}</a>
         </article>`)}
       </section>
@@ -68,29 +27,6 @@ export function home(catalogue) {
   });
 }
 
-export function dishes({ q, data, pagination }) {
-  const { page, totalItems, totalPages } = pagination;
-  const count = `${totalItems} ${totalItems === 1 ? 'dish' : 'dishes'}`;
-  const link = (to, label) => html`<a class="button" href="/dishes?${new URLSearchParams({ ...(q && { q }), page: to })}">${label}</a>`;
-  return layout({
-    title: q ? `Search: ${q}` : 'All dishes',
-    description: 'Every dish on Tastify, with its origins and the ways people make it.',
-    main: html`
-      <div class="hello"><h1>All dishes</h1>${searchBox(q)}</div>
-      <section class="block block-close" aria-label="Results">
-        <p class="count">${totalItems ? `${count}${q ? ` for “${q}”` : ''}` : `No dish matches “${q}” yet. Try a country such as Spain, or a family such as rice.`}</p>
-        ${plates(data, (dish) => html`<p class="quiet">${dish.summary}</p>`)}
-        ${totalPages > 1 && html`<nav class="more" aria-label="Pages">${page > 1 && link(page - 1, 'Previous')} ${page < totalPages && link(page + 1, 'Next')}</nav>`}
-      </section>`,
-  });
-}
-
-const minutes = (total) => {
-  const hours = Math.floor(total / 60);
-  const rest = total % 60;
-  return [hours && `${hours} ${hours === 1 ? 'hour' : 'hours'}`, rest && `${rest} minutes`].filter(Boolean).join(' ');
-};
-
 const recipe = (item, dish) => {
   const variation = dish.variations.find(({ slug }) => slug === item.variation);
   return html`
@@ -98,7 +34,7 @@ const recipe = (item, dish) => {
       <h3>${item.title}</h3>
       <p>From <a href="${item.url}" rel="noopener">${item.author}</a>${variation && html`, a ${variation.name} recipe`}</p>
       ${facts([
-        ['Total time', item.minutes ? minutes(item.minutes) : item.timeNote],
+        ['Total time', item.minutes ? duration(item.minutes) : item.timeNote],
         ['Serves', item.serves],
         ['Difficulty', item.difficulty],
         ...(item.diets.length ? [['Dietary guide', item.diets.join(', ')]] : []),
@@ -119,7 +55,7 @@ export const dish = (item) => layout({
   main: html`
     <article>
       <header class="dish-top" data-region="${regionOf(item)}">
-        <div><h1>${item.name}</h1><p class="origins">${places(item)}</p><p class="lead">${item.summary}</p>
+        <div><h1>${item.name}</h1><p class="origins">${item.origins.map((origin, index) => html`${index > 0 && ', '}<a href="/countries/${origin.slug}">${origin.name}</a>`)}</p><p class="lead">${item.summary}</p>
           ${item.otherNames.length > 0 && html`<p>Also called ${item.otherNames.join(', ')}</p>`}</div>
         ${photo(item, { sizes: '(max-width: 760px) 80vw, 34vw', eager: true })}
       </header>
@@ -139,6 +75,14 @@ export const dish = (item) => layout({
           ${item.families.map((family) => html`<li><div><h3><a href="/families/${family.slug}">${family.name}</a></h3><p>Compare ${item.name.toLowerCase()} with others built on the same idea.</p></div></li>`)}</ul>
       </section>
     </article>`,
+});
+
+export const families = (all) => layout({
+  title: 'Families',
+  description: 'Groups of dishes built on the same idea, compared side by side.',
+  main: html`
+    <div class="intro"><h1>Food families</h1><p class="lead">Dishes built on the same idea, compared side by side.</p></div>
+    <section class="block block-close" aria-label="Families"><ul class="next">${all.map((item) => html`<li><div><h2><a href="/families/${item.slug}">${item.name}</a></h2><p>${item.intro}</p></div></li>`)}</ul></section>`,
 });
 
 export const family = (item) => layout({
@@ -161,8 +105,8 @@ export const credits = (list) => layout({
 const message = (title, text) => layout({
   title,
   description: text,
-  main: html`<div class="hello"><div><h1>${title}</h1><p class="lead">${text} You can also <a href="/dishes">see every dish</a>.</p></div>${searchBox()}</div>`,
+  main: html`<div class="intro"><h1>${title}</h1><p class="lead">${text} You can also <a href="/dishes">see every dish</a> or <a href="/regions">choose a region</a>.</p></div>`,
 });
-export const notFound = () => message('We couldn’t find that page', 'It may have moved, or the address may have a typing mistake. Try searching instead.');
+export const notFound = () => message('We couldn’t find that page', 'It may have moved, or the address may have a typing mistake. Try the search bar above.');
 export const badSearch = (reason) => message('That search didn’t work', reason);
 export const fault = () => message('Something went wrong', 'The problem is on our side. Please try again in a moment.');
