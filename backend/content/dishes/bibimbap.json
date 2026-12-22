@@ -1,0 +1,127 @@
+{
+  "slug": "bibimbap",
+  "name": "Bibimbap",
+  "otherNames": ["Goldongban", "Dolsot bibimbap"],
+  "summary": "Warm rice topped with vegetables, meat, egg and chilli paste, then stirred together at the table.",
+  "facts": {
+    "cooked": "Toppings prepared separately, then mixed with rice",
+    "tastes": "Chilli paste, sesame, soy sauce",
+    "rice": "Short-grain, cooked plain",
+    "servedWith": "Gochujang sauce and small side dishes"
+  },
+  "story": [
+    "The name means mixed rice. Nobody knows exactly how it began. One idea is that people mixed the food offered at ancestral rites into a single bowl, and another that it was a quick meal for farmers in the fields.",
+    "Written names for it go back to about 1590, and the first known recipe is in Siuijeonseo, a cookbook from the late 1800s. Today the city of Jeonju is especially known for its version and holds a festival for it."
+  ],
+  "sources": [
+    {
+      "title": "Bibimbap: Korea’s famous dish, National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/bibimbap-koreas-famous-dish"
+    },
+    {
+      "title": "Bibimbap, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bibimbap"
+    }
+  ],
+  "origins": ["south-korea"],
+  "families": ["rice"],
+  "related": [
+    {
+      "slug": "biryani",
+      "why": "Also builds rice and toppings in separate parts, but layers and steams them together."
+    }
+  ],
+  "photo": {
+    "file": "bibimbap",
+    "alt": "Bibimbap in a black bowl with a fried egg in the centre, ringed by minced beef, spinach, cucumber, carrot and bean sprouts, seen from above",
+    "author": "Luis Becerra",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/cooked-food-on-black-ceramic-bowl-5773967/",
+    "changes": "Cropped"
+  },
+  "variations": [
+    {
+      "slug": "jeonju",
+      "name": "Jeonju bibimbap",
+      "place": "Jeonju",
+      "cooked": "Rice cooked in beef broth",
+      "tastes": "Beef, chilli paste, sesame oil",
+      "difference": "Topped with soybean sprouts, mung bean jelly and seasoned raw beef, with a bean sprout soup beside it."
+    },
+    {
+      "slug": "dolsot",
+      "name": "Dolsot bibimbap",
+      "place": "Across South Korea, mostly in restaurants",
+      "cooked": "Served in a very hot stone pot",
+      "tastes": "Toasted rice, chilli paste, sesame",
+      "difference": "The hot stone keeps cooking the food and crisps the rice at the bottom."
+    }
+  ],
+  "recipes": [
+    {
+      "title": "Bibimbap",
+      "author": "Hyosun, Korean Bapsang",
+      "url": "https://www.koreanbapsang.com/bibimbap/",
+      "minutes": 55,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Cook the rice a little drier than usual. Season and quickly cook each topping on its own: blanch the sprouts and spinach, salt the cucumber, and fry the mushrooms, carrots and marinated beef. Arrange over rice and mix with the sauce.",
+      "ingredients": [
+        ["3 cups", "short-grain rice"],
+        ["225 g", "tender beef, thinly sliced, or minced beef"],
+        ["225 g", "mung bean or soybean sprouts"],
+        ["225 g", "spinach"],
+        ["2", "small cucumbers"],
+        ["115 g", "mushrooms, such as shiitake"],
+        ["2", "carrots"],
+        ["4", "eggs (optional)"],
+        ["4 tbsp", "gochujang"],
+        ["1½ tbsp", "soy sauce"],
+        ["2 tsp", "rice wine, such as mirin"],
+        ["2½ tsp", "garlic, minced"],
+        ["4 tbsp", "spring onions, chopped"],
+        ["2 tbsp", "sesame oil, plus more to season"],
+        ["4 tsp", "sugar"],
+        ["To finish", "sesame seeds"],
+        ["To taste", "salt and black pepper"]
+      ]
+    },
+    {
+      "title": "Bibimbap",
+      "author": "Nagi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/bibimbap/",
+      "video": "lqUtV6lT1n4",
+      "minutes": 70,
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Marinate thin slices of beef with grated apple, garlic, ginger and soy, then fry them over high heat. Cook each vegetable in turn, fry the eggs, and serve everything over rice with a sweet and sharp gochujang sauce.",
+      "ingredients": [
+        ["4 cups", "cooked short-grain rice"],
+        ["250 g", "beef tenderloin or steak, very finely sliced"],
+        ["4", "eggs"],
+        ["¼", "green apple, grated"],
+        ["2", "large carrots, cut into batons"],
+        ["2", "large courgettes, cut into batons"],
+        ["1 bunch", "spinach"],
+        ["8", "dried shiitake mushrooms"],
+        ["4 cups", "bean sprouts"],
+        ["4 tbsp", "gochujang"],
+        ["2 tbsp", "rice wine, such as mirin"],
+        ["2 tbsp", "rice vinegar"],
+        ["2 tbsp", "soy sauce"],
+        ["1 tbsp", "honey"],
+        ["About 7 cloves", "garlic, minced"],
+        ["1 tsp", "ginger, minced"],
+        ["2 tbsp", "sesame oil"],
+        ["2 tsp", "sesame seeds"],
+        ["8 tsp", "vegetable oil"],
+        ["1 tbsp", "sugar"],
+        ["¼ tsp", "fish sauce"],
+        ["½ tsp", "salt"]
+      ]
+    }
+  ]
+}

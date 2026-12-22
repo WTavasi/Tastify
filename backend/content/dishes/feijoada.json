@@ -1,0 +1,91 @@
+{
+  "slug": "feijoada",
+  "name": "Feijoada",
+  "otherNames": ["Feijoada à brasileira", "Feijoada completa"],
+  "summary": "A slow black bean stew, rich with smoked and salted meats and served with bright, fresh sides.",
+  "facts": {
+    "cooked": "Beans and meats simmered together",
+    "tastes": "Smoke, garlic, bay leaf",
+    "servedWith": "Rice, greens, orange slices and toasted cassava flour"
+  },
+  "story": [
+    "The name comes from feijão, Portuguese for bean, and stews called feijoada are made across the Portuguese-speaking world. The Brazilian one uses black beans, which were first grown by Indigenous peoples of the Americas. Its earliest known mention is an 1827 newspaper advertisement in Recife.",
+    "A popular story says enslaved people created it from cuts their owners did not want. Records do not support that: wealthy households bought and prized the same cuts, while enslaved people mostly ate beans with cassava flour. It is probably a Brazilian version of Portuguese bean stews."
+  ],
+  "sources": [
+    {
+      "title": "Feijoada (Brazilian dish), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Feijoada_(Brazilian_dish)"
+    }
+  ],
+  "origins": ["brazil"],
+  "families": [],
+  "related": [],
+  "photo": {
+    "file": "feijoada",
+    "alt": "Feijoada with sausage and other meats on a plate with rice, toasted cassava flour, shredded greens and orange, seen from above",
+    "author": "Beatriz Haiana",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/traditional-brazilian-feijoada-with-sides-34234277/",
+    "changes": "Cropped"
+  },
+  "variations": [],
+  "recipes": [
+    {
+      "title": "Feijoada, Brazilian black bean stew",
+      "author": "Easy and Delish",
+      "url": "https://easyanddelish.com/feijoada-black-bean-stew",
+      "video": "1Fg8MtsX1xQ",
+      "minutes": 140,
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Brown the bacon, sausage and ribs in turn, then soften onion and garlic in the same pan. Cook everything slowly with the beans, blend a cupful or two to thicken the stew, and finish with a little vinegar. Soaking the beans overnight is optional.",
+      "ingredients": [
+        ["450 g", "dried black beans"],
+        ["225 g", "thick-cut smoked bacon, chopped"],
+        ["400 g", "smoked sausage, such as paio or calabresa, sliced"],
+        ["900 g", "pork ribs, separated"],
+        ["1", "onion, chopped"],
+        ["6 cloves", "garlic, minced"],
+        ["1.4 litres", "water or stock"],
+        ["1 tsp", "ground cumin"],
+        ["2", "bay leaves"],
+        ["2 tbsp", "tomato paste"],
+        ["2 to 3 tbsp", "red wine vinegar"],
+        ["1½ tbsp", "salt"],
+        ["1 tsp", "black pepper"],
+        ["2 tbsp", "olive oil, if needed"],
+        ["1 tsp", "bicarbonate of soda, if the beans were not soaked"],
+        ["A small handful", "fresh coriander or parsley, chopped (optional)"]
+      ]
+    },
+    {
+      "title": "Pork and black bean stew",
+      "author": "Therezinha Neves de Souza Paula, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/pork-and-black-bean-stew-feijoada/6kda512xk",
+      "minutes": 90,
+      "serves": "10",
+      "difficulty": "Involved",
+      "diets": ["dairy-free"],
+      "summary": "Start the beans in a pressure cooker with dried beef and pig’s ear. Brown the smoked cuts with onion and garlic, then simmer everything together with bay leaves. Smoked hock can stand in for the harder-to-find cuts.",
+      "ingredients": [
+        ["600 g", "dried black beans"],
+        ["300 g", "dried beef"],
+        ["1", "pig’s ear (pork)"],
+        ["2 each", "smoked pork feet and tails"],
+        ["200 g", "smoked bacon, roughly chopped"],
+        ["500 g", "smoked pork ribs, chopped"],
+        ["300 g", "pork loin, chopped"],
+        ["300 g", "smoked sausage, thickly sliced"],
+        ["1", "large onion, diced"],
+        ["8 cloves", "garlic, crushed"],
+        ["4", "bay leaves"],
+        ["2 litres", "water"],
+        ["½ bunch each", "parsley and chives, chopped"],
+        ["To serve", "orange slices, greens, rice and toasted cassava flour (optional)"]
+      ]
+    }
+  ]
+}

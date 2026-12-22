@@ -1,0 +1,118 @@
+{
+  "slug": "pho",
+  "name": "Pho",
+  "otherNames": ["Phở", "Phở bò"],
+  "summary": "Rice noodles and beef in a clear, fragrant broth, simmered for hours with charred ginger and spices.",
+  "facts": {
+    "cooked": "Broth simmered for hours, poured over noodles",
+    "tastes": "Star anise, cinnamon, charred ginger",
+    "servedWith": "Fresh herbs, lime and chilli"
+  },
+  "story": [
+    "Pho is younger than many people expect. It took shape in northern Vietnam in the early 1900s, and the most common account begins in Nam Định province, near Hanoi. French demand for beef left bones and scraps, which local cooks turned into broth. How much it owes to French and Chinese cooking is still debated.",
+    "At first it was a street food, sold at dawn and dusk from kitchens carried on shoulder poles. When Vietnam was divided in 1954, people moving south took it with them, and a sweeter style with more herbs and sauces grew up there."
+  ],
+  "sources": [
+    {
+      "title": "Why pho tastes different depending on where you are, National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/pho-soup-history-vietnam"
+    },
+    {
+      "title": "Pho, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pho"
+    }
+  ],
+  "origins": ["vietnam"],
+  "families": [],
+  "related": [],
+  "photo": {
+    "file": "pho",
+    "alt": "Beef pho in a white bowl with rice noodles, bean sprouts and spring onion, seen from directly above",
+    "author": "UNDO KIM",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/delicious-vietnamese-pho-with-chopsticks-34683319/",
+    "changes": "Cropped"
+  },
+  "variations": [
+    {
+      "slug": "northern",
+      "name": "Northern pho",
+      "place": "Hanoi and the north",
+      "cooked": "A clear, light broth",
+      "tastes": "Savoury, with little sweetness",
+      "difference": "Few toppings, mostly spring onion, onion and coriander, so the broth stands out."
+    },
+    {
+      "slug": "southern",
+      "name": "Southern pho",
+      "place": "Ho Chi Minh City and the south",
+      "cooked": "A darker, richer broth",
+      "tastes": "Sweeter",
+      "difference": "Comes with a plate of herbs, bean sprouts and lime, and with hoisin and chilli sauces."
+    }
+  ],
+  "recipes": [
+    {
+      "title": "Authentic Vietnamese beef pho",
+      "author": "Sophie Pham, Delightful Plate",
+      "url": "https://delightfulplate.com/authentic-vietnamese-beef-pho-noodle-soup/",
+      "variation": "northern",
+      "minutes": 420,
+      "serves": "6",
+      "difficulty": "Involved",
+      "diets": ["dairy-free", "gluten-free"],
+      "summary": "Boil and rinse the bones for a clear broth, then simmer them very gently for six to eight hours, taking out the brisket and shank when tender. Add charred onion, ginger and shallots and the toasted spices for the last two hours.",
+      "ingredients": [
+        ["1.4 kg", "beef bones"],
+        ["570 g", "beef brisket"],
+        ["450 g", "beef shank"],
+        ["3.5 litres", "water"],
+        ["700 to 900 g", "cooked rice noodles"],
+        ["3", "onions, two charred and one thinly sliced"],
+        ["70 g", "ginger, charred"],
+        ["4 to 5", "shallots, charred"],
+        ["6", "star anise"],
+        ["2 to 3", "cinnamon sticks"],
+        ["6 to 7", "cloves"],
+        ["2", "black cardamom pods"],
+        ["1 tbsp", "coriander seeds"],
+        ["2 tsp", "fennel seeds"],
+        ["1 tbsp", "fish sauce"],
+        ["1 tbsp", "rock sugar"],
+        ["1 tbsp", "salt"],
+        ["To finish", "spring onions, coriander and black pepper"]
+      ]
+    },
+    {
+      "title": "Vietnamese pho",
+      "author": "Nagi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/vietnamese-pho-recipe/",
+      "video": "9Sg21AHuO4A",
+      "minutes": 240,
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Char the onion and ginger and toast the spices. Simmer them with briefly boiled bones and brisket for three hours, then uncover to deepen the flavour. Pour the hot broth over noodles, brisket and raw beef, which it cooks. The noodle and topping amounts are for one bowl.",
+      "ingredients": [
+        ["1.5 kg", "beef brisket"],
+        ["2 kg", "beef bones, half meaty and half marrow"],
+        ["3.5 litres", "water"],
+        ["2", "large onions, halved"],
+        ["150 g", "ginger"],
+        ["10", "star anise"],
+        ["4", "cinnamon sticks"],
+        ["4", "cardamom pods"],
+        ["3", "cloves"],
+        ["1½ tbsp", "coriander seeds"],
+        ["3 tbsp", "fish sauce"],
+        ["2 tbsp", "sugar"],
+        ["1 tbsp", "salt"],
+        ["50 g a bowl", "dried rice noodles"],
+        ["30 g a bowl", "raw beef tenderloin, very thinly sliced"],
+        ["To serve", "bean sprouts, Thai basil, coriander, lime and chilli"],
+        ["To serve", "hoisin sauce and sriracha"]
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@ Each step ends with something that works and can be looked at.
 | --- | --- | --- |
 | 1. Rice, start to finish | Four dishes with real content, database, API, pages and tests | Done, except a test version on Vercel |
 | 2. Exploring | Regions, countries, families, search, filters, "Surprise me" and favourites | Done |
-| 3. Content | About 60 dishes, starting with the least-covered regions | 4 so far |
+| 3. Content | About 60 dishes, starting with the least-covered regions | 12 so far, with at least one for every region |
 | 4. Launch | Legal pages, accessibility and speed checks, logo and domain | Not started |
 
 ## Still open

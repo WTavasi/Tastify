@@ -96,6 +96,8 @@ export function movingStalls(stalls) {
     const hidesNames = open > width / 2;
     for (const { stall, away: distance, grown, width: wide, left } of row) {
       const gap = Math.abs(distance);
+      // Photos load well before their stall slides into view, but not before they are needed.
+      if (gap < 2.6) stall.querySelector('img')?.setAttribute('loading', 'eager');
       stall.style.width = `${wide + 1}px`; // the extra pixel hides hairlines between stalls
       stall.style.transform = `translateX(${left + shift}px)`;
       stall.style.setProperty('--grown', grown.toFixed(4));
@@ -268,5 +270,6 @@ export function movingStalls(stalls) {
     isPaused = calm.matches;
     showHold();
   });
+  draw();
   frame = requestAnimationFrame(move);
 }

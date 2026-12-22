@@ -2,7 +2,13 @@
   {
     "slug": "rice",
     "name": "Rice dishes",
-    "headline": "Four places, one pot of rice",
-    "intro": "Each of these starts with rice taking on the flavour of whatever it cooks with. The differences are in the liquid, the spices and whether anyone is allowed to stir."
+    "headline": "One grain, many pots",
+    "intro": "All of these are built on rice. In most, it takes on the flavour of whatever it cooks with. In others, it waits plain until the end. The differences are in the liquid, the spices and whether anyone is allowed to stir."
+  },
+  {
+    "slug": "citrus-cured-fish",
+    "name": "Citrus-cured fish",
+    "headline": "Fish, citrus and no heat",
+    "intro": "Two coasts of the Pacific, and one idea: let sharp juice turn raw fish firm and white. What goes in afterwards sets them apart."
   }
 ]

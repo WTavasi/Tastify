@@ -9,15 +9,15 @@ GitHub runs both on every push and pull request, along with the lint and layout 
 
 ## Results
 
-Measured on 22 December 2026, with four dishes, on a MacBook.
+Measured on 22 December 2026, with twelve dishes, on a MacBook.
 
 | Check | Result |
 | --- | --- |
-| Content, search, API and page tests | 119 passed |
-| Browser tests, at desktop and phone sizes | 81 passed |
-| Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 15 addresses at both sizes |
-| Time to answer a search or suggestion request | About 2 ms, with the browser and server on the same computer |
-| Homepage download, before compression | 568 KB on desktop and 713 KB on a phone with a sharp screen, mostly photos |
+| Content, search, API and page tests | 124 passed |
+| Browser tests, at desktop and phone sizes | 89 passed |
+| Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 18 addresses at both sizes |
+| Time to answer a search or suggestion request | About 2 to 3 ms, with the browser and server on the same computer |
+| Homepage download, before compression | 869 KB on desktop and 1.2 MB on a phone with a sharp screen, mostly photos |
 | JavaScript on the homepage, before compression | 25 KB |
 | Moving stalls | 60 frames a second, including with the processor slowed to a quarter of its speed |
 
@@ -26,9 +26,12 @@ Measured on 22 December 2026, with four dishes, on a MacBook.
 | Tests | What they check |
 | --- | --- |
 | [Content](../backend/tests/content.test.js) | Each content rule catches a dish that breaks it |
+| [Catalogue](../backend/tests/catalogue.test.js) | Every region has a dish, every dish can be found by name, dietary labels, and every link inside the site |
 | [Search](../backend/tests/search.test.js) | Ingredients, times, dietary needs, close matches, spelling and suggestions |
-| [Site](../backend/tests/site.test.js) | Every page and API request, bad input, security headers, caching and every link inside the site |
+| [Site](../backend/tests/site.test.js) | Every page and API request, bad input, security headers and caching |
 | [Browser](../frontend/tests/site.spec.js) | Search by keyboard, filters and the back button, the moving stalls, favourites, narrow phones, credits, videos, and use without JavaScript |
+
+The search and site tests use a [fixed set of four dishes](../backend/tests/four-dishes.js), so they stay the same as the catalogue grows. The table's other tests use the real one.
 
 Opening suggestions, filters, credits or a video is also checked to move nothing else on the page.
 

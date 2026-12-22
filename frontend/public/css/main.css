@@ -753,6 +753,7 @@ main:focus {
   display: inline-block;
   padding: 0.5rem 0;
   font-weight: 600;
+  min-width: 2.75rem;
 }
 .tally {
   font-size: 1rem;

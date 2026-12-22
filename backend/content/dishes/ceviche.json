@@ -1,0 +1,94 @@
+{
+  "slug": "ceviche",
+  "name": "Ceviche",
+  "otherNames": ["Cebiche", "Seviche"],
+  "summary": "Raw fish cured in sharp lime juice with chilli and onion, served cold and very fresh.",
+  "facts": {
+    "cooked": "Cured in lime juice, without heat",
+    "tastes": "Lime, chilli, coriander",
+    "servedWith": "Sweet potato and corn"
+  },
+  "story": [
+    "Ceviche is eaten along much of Latin America’s Pacific coast, and Peru treats it as part of its national culture. UNESCO recognises the Peruvian tradition, from everyday meals to the feast of Saint Peter, patron saint of small-boat fishers.",
+    "People on this coast were preparing fish in local acids long before Europeans arrived. Limes and onions came with the Spanish, and historians place the modern dish in colonial Peru. Ecuador and others have their own claims and their own versions.",
+    "Lime juice turns the fish firm and white, but it does not kill germs as cooking does. The fish has to be very fresh and eaten straight away."
+  ],
+  "sources": [
+    {
+      "title": "Ceviche in Peruvian traditional cuisine, UNESCO",
+      "url": "https://ich.unesco.org/en/RL/practices-and-meanings-associated-with-the-preparation-and-consumption-of-ceviche-an-expression-of-peruvian-traditional-cuisine-01952"
+    },
+    {
+      "title": "Ceviche, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ceviche"
+    }
+  ],
+  "origins": ["peru"],
+  "families": ["citrus-cured-fish"],
+  "related": [
+    {
+      "slug": "kokoda",
+      "why": "Fish cured in citrus on the other side of the Pacific, softened with coconut milk."
+    }
+  ],
+  "photo": {
+    "file": "ceviche",
+    "alt": "Peruvian ceviche in a yellow chilli sauce with sweet potato, large white corn and toasted corn, seen from a high angle",
+    "author": "Nano Erdozain",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/traditional-peruvian-ceviche-with-sweet-potato-30766451/",
+    "changes": "Cropped"
+  },
+  "variations": [],
+  "recipes": [
+    {
+      "title": "Peruvian fish ceviche with radishes and orange",
+      "author": "America’s Test Kitchen, on The Splendid Table",
+      "url": "https://www.splendidtable.org/recipes/peruvian-fish-ceviche-with-radishes-and-orange",
+      "timeNote": "The source does not give a total time. Curing takes 30 to 40 minutes",
+      "serves": "4 to 6",
+      "difficulty": "Medium",
+      "diets": ["pescatarian", "dairy-free"],
+      "summary": "Blend a little of the fish with lime juice, oil, chilli paste and garlic, then strain it to make leche de tigre, the curing liquid. Salt the sliced fish briefly, then chill it in the liquid with orange and radish.",
+      "ingredients": [
+        ["450 g", "skinless red snapper, very fresh"],
+        ["180 ml", "lime juice"],
+        ["3 tbsp", "extra-virgin olive oil"],
+        ["1 tbsp", "aji amarillo chilli paste"],
+        ["2 cloves", "garlic"],
+        ["3", "oranges"],
+        ["225 g", "radishes, thinly sliced"],
+        ["A small handful", "fresh coriander, chopped"],
+        ["To taste", "salt"],
+        ["To serve", "corn nuts and popcorn"]
+      ]
+    },
+    {
+      "title": "Peruvian-style ceviche with leche de tigre",
+      "author": "A.J. Forget, Mashed",
+      "url": "https://www.mashed.com/1809590/peruvian-style-ceviche-leche-de-tigre-recipe",
+      "minutes": 80,
+      "serves": "8",
+      "difficulty": "Easy",
+      "diets": ["pescatarian", "dairy-free", "gluten-free"],
+      "summary": "Blend and strain a leche de tigre of lime, celery, ginger, garlic and chilli. Stir in cubed fish, onion and cooked sweet potato, then chill for an hour until the fish is firm and white.",
+      "ingredients": [
+        ["450 g", "firm white fish, cubed, plus 2 tbsp of trimmings"],
+        ["90 ml", "lime juice"],
+        ["120 ml", "water"],
+        ["60 ml", "olive oil"],
+        ["4 tbsp", "celery, diced"],
+        ["4 tbsp", "white onion, diced"],
+        ["1 tbsp each", "garlic and ginger, minced"],
+        ["1 tbsp", "coriander stems, minced"],
+        ["2 tsp", "habanero chilli, minced"],
+        ["¼ tsp", "cumin"],
+        ["1 tsp", "salt"],
+        ["4 tbsp", "jalapeño chilli, finely diced"],
+        ["4 tbsp", "red onion, finely diced"],
+        ["70 g", "cooked sweet potato, diced"]
+      ]
+    }
+  ]
+}
