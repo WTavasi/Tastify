@@ -1,0 +1,80 @@
+{
+  "slug": "pavlova",
+  "name": "Pavlova",
+  "otherNames": ["Pav"],
+  "summary": "Meringue with a crisp shell and a soft centre, piled with whipped cream and fresh fruit.",
+  "facts": {
+    "cooked": "Baked slowly, then cooled in the oven",
+    "tastes": "Sweet meringue, cream, sharp fruit",
+    "servedWith": "Kiwifruit, passionfruit or berries"
+  },
+  "story": [
+    "Pavlova is named after the Russian ballerina Anna Pavlova, who toured Australia and New Zealand in the 1920s. Both countries claim it, and both serve it at summer celebrations, including Christmas.",
+    "A pavlova cake recipe appeared in New Zealand in 1929. A well-known Australian account credits a Perth hotel chef in 1935. Other researchers trace the idea to older meringue cakes from central Europe, carried abroad by people who moved. The argument is unlikely to end soon."
+  ],
+  "sources": [
+    {
+      "title": "The surprising truth about pavlova’s origins, RNZ",
+      "url": "https://www.rnz.co.nz/news/on-the-inside/423073/the-surprising-truth-about-pavlova-s-origins"
+    },
+    {
+      "title": "Pavlova, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pavlova"
+    }
+  ],
+  "origins": ["australia", "new-zealand"],
+  "families": [],
+  "related": [],
+  "photo": {
+    "file": "pavlova",
+    "alt": "Pavlova topped with cream, strawberries, blackberries and flaked chocolate, seen from a high angle",
+    "author": "Leonie Bourke",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Australian_pavlova.jpg",
+    "changes": "Cropped"
+  },
+  "variations": [],
+  "recipes": [
+    {
+      "title": "Perfect pavlova",
+      "author": "Chelsea Sugar",
+      "url": "https://www.chelsea.co.nz/recipes/browse-recipes/pavlova",
+      "video": "aoWR27ropvE",
+      "timeNote": "1 hour 50 minutes, then at least an hour cooling in the oven",
+      "serves": "12",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Beat the egg whites and add the sugar slowly, for at least ten minutes, until thick and glossy. Bake low until dry and crisp, then leave in the oven to cool. Add the cream and fruit just before serving.",
+      "ingredients": [
+        ["6", "egg whites, at room temperature"],
+        ["450 g", "caster sugar"],
+        ["1 tsp", "vanilla essence"],
+        ["1 tsp", "white vinegar"],
+        ["2 tsp", "cornflour"],
+        ["300 ml", "cream, whipped"],
+        ["To decorate", "fruit, such as kiwifruit or strawberries"]
+      ]
+    },
+    {
+      "title": "Pavlova",
+      "author": "Nagi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/pavlova-recipe/",
+      "video": "rXvsycMglzI",
+      "minutes": 315,
+      "serves": "10 to 12",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Measure the egg whites, as eggs vary. Beat in fine sugar a spoonful at a time until no grit is left, then add cornflour and vinegar. Shape, bake and cool completely before topping. Most of the time is baking and cooling.",
+      "ingredients": [
+        ["160 ml", "egg whites, at room temperature"],
+        ["270 g", "caster sugar, plus 2 tbsp for the cream"],
+        ["1 tbsp", "cornflour"],
+        ["1 tsp", "white vinegar or lemon juice"],
+        ["500 ml", "thickened cream, cold"],
+        ["1 tsp", "vanilla extract"],
+        ["To decorate", "strawberries, raspberries, blueberries, mango, kiwifruit and passionfruit"]
+      ]
+    }
+  ]
+}

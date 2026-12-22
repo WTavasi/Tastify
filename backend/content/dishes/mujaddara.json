@@ -1,0 +1,102 @@
+{
+  "slug": "mujaddara",
+  "name": "Mujaddara",
+  "otherNames": ["Mujadara", "Mejadra", "Mudardara"],
+  "summary": "Lentils and rice under a pile of deeply browned onions, simple, cheap and much loved.",
+  "facts": {
+    "cooked": "Lentils and rice simmered in one pot",
+    "tastes": "Sweet browned onion, olive oil",
+    "rice": "Long or medium-grain",
+    "servedWith": "Yoghurt and a sharp salad"
+  },
+  "story": [
+    "Mujaddara means pockmarked in Arabic, after the way the lentils dot the rice. The first known recipe is in a cookbook written by al-Baghdadi in 1226. That one contained meat and was for celebrations, while the plain version fed people with little money.",
+    "It is now everyday comfort food across the eastern Mediterranean, and names shift from place to place. In Lebanon, mjaddara usually means a smooth, thick version, and mudardara the one with whole grains."
+  ],
+  "sources": [
+    {
+      "title": "Mujaddara, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mujaddara"
+    }
+  ],
+  "origins": ["lebanon", "syria"],
+  "families": ["rice"],
+  "related": [
+    {
+      "slug": "pilau",
+      "why": "Another pot of rice that takes its colour and depth from patiently browned onions."
+    }
+  ],
+  "photo": {
+    "file": "mujaddara",
+    "alt": "Mujaddara on an oval plate, covered with glossy browned onions",
+    "author": "Bazel",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mujaddara.jpg",
+    "changes": "Cropped"
+  },
+  "variations": [
+    {
+      "slug": "mudardara",
+      "name": "Mudardara",
+      "place": "Lebanon",
+      "cooked": "Simmered until just tender",
+      "tastes": "Browned onion",
+      "difference": "The rice and lentils stay whole and separate."
+    },
+    {
+      "slug": "bulgur",
+      "name": "Bulgur mujaddara",
+      "place": "Palestinian cooking and southern Lebanon",
+      "cooked": "Bulgur wheat simmered with lentils",
+      "tastes": "Nuttier, with olive oil",
+      "difference": "Uses bulgur wheat in place of rice."
+    }
+  ],
+  "recipes": [
+    {
+      "title": "Mujaddara",
+      "author": "Emma Sofy, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/mujaddara/5od5aaaqw",
+      "minutes": 70,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Soften onion in plenty of olive oil, simmer the lentils for 20 minutes, then add the rice and cook until most of the water has gone. Top with crisp onions and serve with a garlicky cabbage salad.",
+      "ingredients": [
+        ["430 g", "brown lentils"],
+        ["100 g", "medium-grain rice"],
+        ["3", "onions, two chopped and one sliced and fried until crisp"],
+        ["125 ml", "olive oil"],
+        ["1 litre", "water"],
+        ["1 tbsp", "salt"],
+        ["½", "green cabbage, thinly sliced, for the salad"],
+        ["2 cloves", "garlic, for the salad"],
+        ["60 ml", "white vinegar, for the salad"],
+        ["1 to 2 tbsp", "olive oil, for the salad"]
+      ]
+    },
+    {
+      "title": "Mujadarat roz",
+      "author": "Lina Jebeile, SBS Food",
+      "url": "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/mujadarat-roz/kxl6s1lrw",
+      "minutes": 40,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegetarian"],
+      "summary": "Simmer the lentils with baharat while the onions turn deep golden in another pan. Stir most of the onions into the lentils with the rice, cover and cook until tender, then pile the rest on top.",
+      "ingredients": [
+        ["1½ cups", "dried brown lentils"],
+        ["1 cup", "basmati rice"],
+        ["3", "onions, thinly sliced"],
+        ["1.25 litres", "vegetable stock or water"],
+        ["80 ml", "olive oil"],
+        ["80 ml", "vegetable oil"],
+        ["½ tsp", "baharat"],
+        ["1½ tsp", "salt"],
+        ["To serve", "salad, lemon and thick yoghurt"]
+      ]
+    }
+  ]
+}

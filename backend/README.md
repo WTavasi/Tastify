@@ -7,7 +7,8 @@ The server, the content and the database. It sends every page and answers the AP
 | [`content/`](content) | Dishes, regions, countries, families and ingredients, as text files |
 | [`database/content.js`](database/content.js) | The rules every dish must follow |
 | [`database/schema.sql`](database/schema.sql) | The tables and the full-text index |
-| [`database/build.js`](database/build.js) | Checks the content and creates `build/catalogue.db` |
+| [`database/build.js`](database/build.js) | Checks the content, then builds `build/catalogue.db` |
+| [`database/write-database.js`](database/write-database.js) | Writes the content into a database file |
 | [`src/index.js`](src/index.js) | Starts the server |
 | [`src/app.js`](src/app.js) | Addresses, security headers, caching and errors |
 | [`src/api.js`](src/api.js) | The JSON API ([reference](../docs/api.md)) |

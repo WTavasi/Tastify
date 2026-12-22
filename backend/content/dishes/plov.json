@@ -1,0 +1,93 @@
+{
+  "slug": "plov",
+  "name": "Plov",
+  "otherNames": ["Osh", "Palov"],
+  "summary": "Rice steamed over lamb, carrots and onions in one heavy pot, made for guests and celebrations.",
+  "facts": {
+    "cooked": "Steamed on top of a meat and carrot base",
+    "tastes": "Cumin, lamb, sweet carrot",
+    "rice": "Devzira, or another firm grain",
+    "servedWith": "Tomato and onion salad"
+  },
+  "story": [
+    "In Uzbekistan it is said that guests can only leave once plov has been offered. It is an everyday meal as well as the food of weddings, new year and other gatherings, often cooked outdoors in a huge pot called a kazan. UNESCO recognises the tradition.",
+    "It belongs to the same large family as pilau. What sets it apart is the zirvak, a rich base of meat, onions and carrots that cooks first. The rice goes on top in a layer and is left unstirred while it steams."
+  ],
+  "sources": [
+    {
+      "title": "Palov culture and tradition, UNESCO",
+      "url": "https://ich.unesco.org/en/RL/palov-culture-and-tradition-01166"
+    },
+    {
+      "title": "Uzbek plov, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Uzbek_plov"
+    }
+  ],
+  "origins": ["uzbekistan"],
+  "families": ["rice"],
+  "related": [
+    {
+      "slug": "pilau",
+      "why": "A relative from East Africa. The rice simmers in the spiced stock instead of steaming above it."
+    }
+  ],
+  "photo": {
+    "file": "plov",
+    "alt": "Plov topped with chopped meat and quail eggs on a patterned plate, seen from above",
+    "author": "Otabek Xatipov",
+    "licence": "Unsplash Licence",
+    "licenceUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/pwFCqIdUe8w",
+    "changes": "Cropped"
+  },
+  "variations": [],
+  "recipes": [
+    {
+      "title": "Plov, Uzbek lamb pilau",
+      "author": "Alissa Timoshkina, Great British Chefs",
+      "url": "https://www.greatbritishchefs.com/recipes/plov-recipe",
+      "minutes": 100,
+      "serves": "6 to 8",
+      "difficulty": "Easy",
+      "diets": ["dairy-free", "gluten-free"],
+      "summary": "Brown the lamb, then fry it with onions and carrots. Add water, spices, barberries and a whole garlic bulb and simmer into a golden base. Lay the soaked rice on top without mixing, cover and steam.",
+      "ingredients": [
+        ["500 g", "rice, traditionally devzira, or basmati or arborio"],
+        ["800 g", "lamb shoulder, diced"],
+        ["2", "large onions, thinly sliced"],
+        ["3", "carrots, cut into large batons"],
+        ["1 bulb", "garlic"],
+        ["100 ml", "vegetable oil"],
+        ["2 tsp", "cumin seeds, toasted and crushed"],
+        ["1 tsp", "coriander seeds, crushed"],
+        ["½ tsp", "chilli powder"],
+        ["½ tsp", "black pepper"],
+        ["1 tbsp", "dried barberries"],
+        ["A pinch", "saffron"],
+        ["1 tbsp", "salt"]
+      ]
+    },
+    {
+      "title": "Uzbek plov",
+      "author": "Myra Karakelle, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/uzbek-plov/6wbgjgopn",
+      "timeNote": "1 hour 20 minutes, after soaking the rice overnight",
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["dairy-free", "gluten-free"],
+      "summary": "Fry the onions until golden, brown the lamb, then cook the carrots and spices. Spread the soaked rice over the top with garlic in the centre, cover with water and simmer gently. Rest for 15 minutes before fluffing.",
+      "ingredients": [
+        ["650 g", "lamb, in chunks"],
+        ["3 cups", "basmati rice"],
+        ["2", "large onions, thinly sliced"],
+        ["2", "large carrots, cut into thin strips"],
+        ["1 bulb", "garlic"],
+        ["120 ml", "vegetable oil"],
+        ["1 tbsp", "cumin seeds"],
+        ["1 tsp", "ground coriander"],
+        ["2 tsp", "salt"],
+        ["180 ml", "water, or enough to cover the rice"]
+      ]
+    }
+  ]
+}

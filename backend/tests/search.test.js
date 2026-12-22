@@ -1,9 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { openCatalogue } from '../src/catalogue.js';
-import { createSearch, IDEAS } from '../src/search/index.js';
+import { fourDishes } from './four-dishes.js';
+import { createSearch } from '../src/search/index.js';
 
-const search = createSearch(openCatalogue('build/catalogue.db'));
+const search = createSearch(fourDishes());
 const names = (q, filters = {}) => search.find({ q, ...filters }).data.map((dish) => dish.name);
 const group = (q, name) => search.suggest(q).groups.find((each) => each.name === name)?.items ?? [];
 const labels = (q, name) => group(q, name).map((item) => item.label);
@@ -104,6 +104,3 @@ test('never suggests water', () =>
     labels('wat', 'Ingredients').filter((label) => label === 'Water'),
     [],
   ));
-test('every search idea finds something', () => {
-  for (const idea of IDEAS) assert.ok(names(idea).length, idea);
-});

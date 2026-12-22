@@ -1,4 +1,5 @@
 import { DatabaseSync } from 'node:sqlite';
+import { suits } from './diets.js';
 
 /** How much a match counts, in the order of dish_index's columns. A name matters most and a story least. */
 const WEIGHTS = '0, 12, 8, 6, 5, 4, 3, 1';
@@ -134,8 +135,8 @@ export function openCatalogue(file) {
       add(
         recipe,
         'recipe',
-        'EXISTS (SELECT 1 FROM recipe_diet WHERE recipe = r.id AND diet = ?)',
-        diet,
+        'EXISTS (SELECT 1 FROM recipe_diet WHERE recipe = r.id AND diet IN (SELECT value FROM json_each(?)))',
+        JSON.stringify(suits(diet)),
       );
     for (const slug of using)
       add(

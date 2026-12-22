@@ -27,6 +27,9 @@ for (const path of [
   '/regions',
   '/regions/africa',
   '/regions/oceania',
+  '/dishes/kokoda',
+  '/dishes/bibimbap',
+  '/families/citrus-cured-fish',
   '/countries/kenya',
   '/dishes?q=rice,beef,onions',
   '/favourites',
@@ -52,6 +55,8 @@ for (const path of [
       await page.evaluate(() => document.documentElement.scrollWidth - document.body.offsetWidth),
     ).toBe(0);
     for (const image of await page.locator('img:not([aria-hidden] *)').all()) {
+      // Photos in stalls that are off the screen wait until they are close.
+      await image.evaluate((node) => (node.loading = 'eager'));
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate((node) => node.naturalWidth)).toBeGreaterThan(0);
       const box = await image.evaluate((node) => [node.offsetWidth, node.offsetHeight]);
@@ -217,7 +222,9 @@ test('filters update the results, the address and the back button', async ({ pag
   await page.goto('/dishes?q=rice');
   await page.evaluate(() => document.fonts.ready);
   const count = page.locator('.count');
-  await expect(count).toHaveText('4 dishes');
+  await expect(count).toHaveText(/^\d+ dishes$/);
+  const all = await count.textContent();
+  const some = page.locator('.count', { hasNotText: all });
   if (isMobile) {
     const before = await layout(page);
     await page.getByRole('button', { name: 'Filters' }).click();
@@ -226,19 +233,21 @@ test('filters update the results, the address and the back button', async ({ pag
     await accessible(page);
   }
   await page.getByLabel('45 minutes or less').check();
-  await expect(count).toHaveText('1 dish');
+  await expect(some).toHaveText(/^\d+ dish(es)?$/);
+  const fewer = await some.textContent();
+  expect(parseInt(fewer)).toBeLessThan(parseInt(all));
   await expect(page).toHaveURL(/\/dishes\?q=rice&maxMinutes=45$/);
   if (isMobile) {
     await page.getByRole('button', { name: 'Show results' }).click();
     await expect(page.locator('#filters')).toBeHidden();
   }
   await page.reload();
-  await expect(count).toHaveText('1 dish');
+  await expect(count).toHaveText(fewer);
   await page.goBack();
-  await expect(count).toHaveText('4 dishes');
+  await expect(count).toHaveText(all);
   await expect(page.locator('[name=maxMinutes][value=""]')).toBeChecked();
   await page.goForward();
-  await expect(count).toHaveText('1 dish');
+  await expect(count).toHaveText(fewer);
   await page.getByRole('link', { name: 'Clear filters' }).click();
   await expect(page).toHaveURL(/\/dishes\?q=rice$/);
 });
@@ -307,7 +316,17 @@ test('the same fact lines up across dishes', async ({ page }) => {
 });
 
 test.describe('the homepage stalls', () => {
-  const heading = (page) => page.getByRole('button', { name: 'Europe', exact: true });
+  /** Phones have no room for seven dots, so there the arrows are used. */
+  const choose = async (page, region, name) => {
+    const dot = page.getByRole('button', { name, exact: true });
+    if (await dot.isVisible()) await dot.click();
+    else
+      for (let turn = 0; turn < 7 && !(await isOpen(page, region)); turn++) {
+        await page.getByRole('button', { name: 'Next region' }).click();
+        await page.waitForTimeout(800);
+      }
+    await expect.poll(() => isOpen(page, region)).toBe(true);
+  };
   // The row joins up with copies of itself, so the open stall may be a copy.
   const isOpen = (page, region) =>
     page
@@ -337,6 +356,7 @@ test.describe('the homepage stalls', () => {
     await watch(page);
     const start = await places(page);
     await expect.poll(() => places(page), { timeout: 5000 }).not.toBe(start);
+    await page.waitForTimeout(1500); // up to full speed
     await page.mouse.move(...(await point(page)));
     const atOnce = await places(page);
     await page.waitForTimeout(300);
@@ -352,15 +372,14 @@ test.describe('the homepage stalls', () => {
   test('can be paused, chosen and stepped through', async ({ page }) => {
     await watch(page);
     await page.getByRole('button', { name: 'Pause' }).click();
-    await heading(page).click();
-    await expect.poll(() => isOpen(page, 'europe')).toBe(true);
-    await expect(heading(page)).toHaveAttribute('aria-current', 'true');
+    await choose(page, 'europe', 'Europe');
+    await expect(page.locator('.dot[aria-current]')).toHaveAttribute('aria-label', 'Europe');
     const told = page.locator('.stall[data-region=europe] .about');
     await expect
       .poll(() => told.evaluateAll((all) => all.map((node) => getComputedStyle(node).opacity)))
       .toContain('1');
     await page.getByRole('button', { name: 'Previous region' }).click();
-    await expect.poll(() => isOpen(page, 'south-asia')).toBe(true);
+    await expect.poll(() => isOpen(page, 'east-and-southeast-asia')).toBe(true);
     await page.keyboard.press('ArrowRight');
     await expect.poll(() => isOpen(page, 'europe')).toBe(true);
     const stopped = await places(page);
@@ -376,7 +395,7 @@ test.describe('the homepage stalls', () => {
         .first()
         .evaluate((node) => node.getBoundingClientRect().top + scrollY);
     const before = await top();
-    for (const region of ['africa', 'south-asia', 'europe']) {
+    for (const region of ['africa', 'americas', 'south-asia', 'oceania']) {
       await page.locator(`.stall[data-region=${region}] h2 a`).first().focus();
       await page.keyboard.press('Tab');
       await expect(page.locator(`.stall[data-region=${region}] .serve`).first()).toBeFocused();
@@ -388,7 +407,7 @@ test.describe('the homepage stalls', () => {
   test('can be dragged without opening a dish, and pressed to open one', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await watch(page);
-    await page.getByRole('button', { name: 'South Asia', exact: true }).click();
+    await choose(page, 'east-and-southeast-asia', 'East and Southeast Asia');
     const [x, y] = await point(page);
     await page.mouse.move(x, y);
     await page.mouse.down();
@@ -398,6 +417,24 @@ test.describe('the homepage stalls', () => {
     await expect(page).toHaveURL('/');
     await page.mouse.click(x, y);
     await expect(page).toHaveURL(/\/dishes\/paella$/);
+  });
+
+  test('have their photos ready before they slide into view', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await watch(page);
+    for (let turn = 0; turn < 7; turn++) {
+      await page.waitForLoadState('networkidle');
+      await page.getByRole('button', { name: 'Next region' }).click();
+      const blank = await page.locator('.window img').evaluateAll((all) =>
+        all
+          .filter((node) => {
+            const { left, right } = node.closest('.stall').getBoundingClientRect();
+            return right > 0 && left < innerWidth && !node.naturalWidth;
+          })
+          .map((node) => node.alt),
+      );
+      expect(blank).toEqual([]);
+    }
   });
 
   test('stay still for people who ask for less movement', async ({ page }) => {
@@ -436,9 +473,10 @@ test.describe('the homepage stalls', () => {
     await page.getByRole('button', { name: 'Play' }).waitFor();
     // A stall waiting off the screen may move to the other side of it.
     const width = page.viewportSize().width;
+    const stalls = await page.locator('.stall:not([aria-hidden])').count();
     const after = await boxes();
     before.forEach((box, index) => {
-      if (box[0] < width * 0.8 || index > 2) expect(after[index]).toEqual(box);
+      if (box[0] < width * 0.8 || index >= stalls) expect(after[index]).toEqual(box);
     });
   });
 });

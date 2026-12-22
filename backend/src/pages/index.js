@@ -21,7 +21,10 @@ export { country, region, regions } from './places.js';
 export function home(catalogue) {
   const dishes = catalogue.listDishes({ pageSize: 50 }).data;
   const stalls = catalogue.regions
-    .map((region) => ({ region, dish: dishes.find((dish) => regionOf(dish) === region.slug) }))
+    .map((region) => {
+      const from = dishes.filter((dish) => regionOf(dish) === region.slug);
+      return { region, dish: from.find((dish) => dish.photo) ?? from[0] };
+    })
     .filter(({ dish }) => dish);
   const rice = catalogue.getFamily('rice');
   return layout({
@@ -34,16 +37,16 @@ export function home(catalogue) {
         <div class="ideas"><span id="ideas">Try</span><ul aria-labelledby="ideas">${IDEAS.map((idea) => html`<li><a href="/dishes?${new URLSearchParams({ q: idea })}">${idea}</a></li>`)}<li><a class="surprise" href="/surprise">Surprise me</a></li></ul></div>
       </div>
       <section class="stalls" aria-label="A dish from each region" data-stalls>${stalls.map(
-        ({ region, dish }) => html`
+        ({ region, dish }, index) => html`
         <article class="stall" data-region="${region.slug}"><h2><a href="/regions/${region.slug}">${region.name}</a></h2>
-          <a class="serve" href="/dishes/${dish.slug}"><span class="words"><b>${dish.name}</b><span class="from">${places(dish)}</span><span class="about">${dish.summary}</span></span><span class="window">${stallPhoto(dish)}</span></a>
+          <a class="serve" href="/dishes/${dish.slug}"><span class="words"><b>${dish.name}</b><span class="from">${places(dish)}</span><span class="about">${dish.summary}</span></span><span class="window">${stallPhoto(dish, index < 3)}</span></a>
         </article>`,
       )}
       </section>
       <div class="steer"></div>
       <section class="block"><h2 class="big">${rice.headline}</h2>
-        ${plates(rice.dishes, (dish) => dishFacts(dish, ['cooked', 'tastes']), 'h3')}
-        <p class="more"><a class="button" href="/families/rice">Compare all four</a></p>
+        ${plates(rice.dishes.slice(0, 4), (dish) => dishFacts(dish, ['cooked', 'tastes']), 'h3')}
+        <p class="more"><a class="button" href="/families/rice">Compare all ${rice.dishes.length}</a></p>
       </section>`,
   });
 }

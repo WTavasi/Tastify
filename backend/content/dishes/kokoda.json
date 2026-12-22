@@ -1,0 +1,86 @@
+{
+  "slug": "kokoda",
+  "name": "Kokoda",
+  "otherNames": [],
+  "summary": "Raw fish cured in citrus, then mixed with coconut milk, tomato and chilli and served cold.",
+  "facts": {
+    "cooked": "Cured in lime juice, without heat",
+    "tastes": "Lime, coconut, chilli",
+    "servedWith": "Lettuce, or rice"
+  },
+  "story": [
+    "Kokoda is Fiji’s dish of raw fish in citrus and coconut milk. The coconut softens the sharpness of the lime. Robert Oliver, a chef raised in Fiji, describes it as traditionally made with walu, or Spanish mackerel, with chillies, onions and seawater.",
+    "It has close relatives across the Pacific. In Tonga, Samoa and Tahiti, raw fish is dressed in much the same way, and Tonga counts its version, ʻota ʻika, as its national dish.",
+    "Lime juice turns the fish white, but it does not kill germs as cooking does. The fish has to be very fresh and kept cold."
+  ],
+  "sources": [
+    {
+      "title": "Kokoda from Fiji, The Foreign Fork",
+      "url": "https://foreignfork.com/ceviche-kokoda/"
+    },
+    {
+      "title": "ʻOta ʻika, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/'Ota_'ika"
+    },
+    {
+      "title": "Fijian ceviche (kokoda), SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/fijian-ceviche-kokoda/fnh3cvfuv"
+    }
+  ],
+  "origins": ["fiji"],
+  "families": ["citrus-cured-fish"],
+  "related": [
+    {
+      "slug": "ceviche",
+      "why": "Peru’s fish cured in citrus, sharper and without coconut milk."
+    }
+  ],
+  "photo": null,
+  "variations": [],
+  "recipes": [
+    {
+      "title": "Fijian ceviche (kokoda)",
+      "author": "Louis Tikaram, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/fijian-ceviche-kokoda/fnh3cvfuv",
+      "minutes": 30,
+      "serves": "2",
+      "difficulty": "Medium",
+      "diets": ["pescatarian", "dairy-free", "gluten-free"],
+      "summary": "Make fresh coconut milk by soaking grated coconut in hot water and squeezing it through cloth. Slice the snapper thinly, season it with salt and lime, then mix in everything else and serve at once.",
+      "ingredients": [
+        ["200 g", "snapper fillet, very fresh"],
+        ["1", "mature coconut, for about 125 ml of coconut milk"],
+        ["Juice of 1", "lime"],
+        ["6", "cherry tomatoes, quartered"],
+        ["1", "red shallot, finely sliced"],
+        ["1", "bird’s eye chilli, finely sliced"],
+        ["1", "long red chilli, finely diced"],
+        ["A pinch", "salt"],
+        ["To serve", "coriander"]
+      ]
+    },
+    {
+      "title": "Kokoda from Fiji",
+      "author": "The Foreign Fork",
+      "url": "https://foreignfork.com/ceviche-kokoda/",
+      "minutes": 380,
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["pescatarian", "dairy-free", "gluten-free"],
+      "summary": "Cover cubes of fish with lime juice and chill for about six hours, until white all the way through. Stir in coconut milk and finely chopped vegetables, then season.",
+      "ingredients": [
+        ["340 g", "mahi mahi, cubed, very fresh"],
+        ["180 ml", "lime juice"],
+        ["180 ml", "coconut milk"],
+        ["2", "tomatoes, finely chopped"],
+        ["1", "green pepper, finely chopped"],
+        ["50 g", "red onion, finely chopped"],
+        ["½", "cucumber, finely diced"],
+        ["A handful", "parsley, chopped"],
+        ["1", "jalapeño chilli, finely diced"],
+        ["To taste", "salt and black pepper"],
+        ["To serve", "lettuce or fresh coconut (optional)"]
+      ]
+    }
+  ]
+}

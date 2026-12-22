@@ -6,13 +6,13 @@
 
 Tastify began as coursework for *Internet Application Programming*. It is now a small, complete web application built with Node.js, SQLite and plain JavaScript, with no front-end framework.
 
-> **In development.** The first family, rice, works from start to finish with four dishes: biryani, jollof rice, paella and pilau.
+> **In development.** Twelve dishes so far, with at least one from every region: bibimbap, biryani, ceviche, feijoada, jollof rice, kokoda, mujaddara, paella, pavlova, pho, pilau and plov.
 
 ## Results
 
 | Measure | Result |
 | --- | --- |
-| **Automated tests** | 200 passing: 119 for content, search, API and pages, and 81 in the browser |
+| **Automated tests** | 213 passing: 124 for content, search, API and pages, and 89 in the browser |
 | **Accessibility** | No problems found by automatic WCAG 2.2 AA checks, at desktop and phone sizes |
 | **Search** | Answered in about 2 ms on a laptop |
 | **JavaScript** | 25 KB on the homepage, and every page but Favourites works without it |
