@@ -1,0 +1,97 @@
+{
+  "slug": "fufu",
+  "name": "Fufu",
+  "otherNames": ["Fufuo", "Foofoo", "Foutou", "Akpu"],
+  "summary": "Smooth, stretchy dough of cassava, plantain or yam, pinched off by hand and dipped in soup.",
+  "facts": {
+    "cooked": "Boiled then pounded, or stirred over heat",
+    "tastes": "Mild and starchy, sour when fermented",
+    "servedWith": "Light soup, palm nut soup, egusi or efo riro"
+  },
+  "story": [
+    "Fufu is a Twi word, and the dish is widely thought to have begun with the Akan people of what is now Ghana. There, boiled cassava is pounded with green plantain or cocoyam in a wooden mortar, while someone turns the dough between blows. In Nigeria it is usually made from fermented cassava alone, and is also called akpu.",
+    "It is older than cassava in Africa. Before Portuguese traders brought that root from Brazil in the 16th century, cooks used yam, plantain and cocoyam. To eat it, pinch off a piece with your right hand, roll it into a ball and dip it in the soup."
+  ],
+  "sources": [
+    {
+      "title": "Fufu, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fufu"
+    },
+    {
+      "title": "What is fufu?, Fine Dining Lovers",
+      "url": "https://www.finedininglovers.com/explore/articles/what-fufu-west-african-delicacy"
+    }
+  ],
+  "origins": ["ghana", "nigeria"],
+  "families": ["maize-and-cassava"],
+  "related": [
+    {
+      "slug": "ugali",
+      "why": "East Africa’s answer, made firm with maize flour and eaten by hand in the same way."
+    },
+    {
+      "slug": "jollof-rice",
+      "why": "The other dish Ghana and Nigeria both claim with pride."
+    }
+  ],
+  "photo": {
+    "file": "fufu",
+    "alt": "A smooth white mound of fufu on a long white plate beside a bowl of efo riro, a Nigerian spinach stew",
+    "author": "Femoree",
+    "licence": "Unsplash Licence",
+    "licenceUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/white-ceramic-bowl-with-green-vegetable-dish-kn_ANxnwCQ0",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Blender fufu",
+      "author": "Chef Lola’s Kitchen",
+      "url": "https://cheflolaskitchen.com/fufu-recipe-how-to-make-fufu/",
+      "video": "QhRNI077VBY",
+      "minutes": 25,
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Blend raw cassava and green plantain with a little water until smooth. Cook the batter in a pan, stirring all the time, until it turns into a thick, stretchy dough.",
+      "ingredients": [
+        ["1 root", "cassava"],
+        ["1", "green plantain"],
+        ["60 ml, plus a splash", "water"]
+      ]
+    },
+    {
+      "title": "Boiled fufu",
+      "author": "Izzy Yu, Izzy Cooking",
+      "url": "https://izzycooking.com/fufu/",
+      "minutes": 25,
+      "serves": "Makes 8 balls",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Boil chunks of cassava and plantain until soft, then blend them, adding water a little at a time. Season and shape into balls.",
+      "ingredients": [
+        ["about 450 g", "cassava"],
+        ["about 450 g", "plantain, not fully ripe"],
+        ["As needed", "water"],
+        ["To taste", "salt"],
+        ["To taste", "black pepper"]
+      ]
+    },
+    {
+      "title": "Cassava fufu",
+      "author": "Tasty",
+      "url": "https://tasty.co/recipe/cassava-fufu",
+      "minutes": 20,
+      "serves": "5",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Loosen thawed cassava purée with water, then stir it over the heat for about 15 minutes until it turns off-white and stretchy. Shape it with wet hands.",
+      "ingredients": [
+        ["about 450 g", "frozen cassava purée, thawed"],
+        ["120 ml, plus more as needed", "water"]
+      ]
+    }
+  ],
+  "variations": []
+}

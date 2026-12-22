@@ -17,7 +17,7 @@ const dish = (slug, { families = [], origins = [], ingredients = [] } = {}) => (
   ingredients,
 });
 /** Unrelated dishes, so that a shared ingredient is not one that everything uses. */
-const others = Array.from({ length: 6 }, (_, index) => dish(`other-${index}`));
+const others = Array.from({ length: 12 }, (_, index) => dish(`other-${index}`));
 
 test('puts a shared family before a shared country, and a country before a region', () => {
   const pilau = dish('pilau', { families: [rice], origins: [kenya] });

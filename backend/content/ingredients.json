@@ -245,7 +245,8 @@
   },
   {
     "slug": "flour",
-    "name": "Flour"
+    "name": "Flour",
+    "also": ["atta", "atta flour", "wholemeal flour", "plain flour"]
   },
   {
     "slug": "stock",
@@ -675,5 +676,54 @@
     "slug": "wonton-wrappers",
     "name": "wonton wrappers",
     "also": ["dumpling wrappers"]
+  },
+  {
+    "slug": "cassava",
+    "name": "cassava",
+    "also": ["yuca", "manioc"]
+  },
+  {
+    "slug": "plantain",
+    "name": "plantain",
+    "also": ["green plantain"]
+  },
+  {
+    "slug": "papaya",
+    "name": "papaya",
+    "also": ["green papaya"]
+  },
+  {
+    "slug": "nigella-seeds",
+    "name": "nigella seeds",
+    "also": ["kalonji"]
+  },
+  {
+    "slug": "ajwain",
+    "name": "ajwain seeds",
+    "also": ["ajwain", "carom seeds"]
+  },
+  {
+    "slug": "amchur",
+    "name": "amchur",
+    "also": ["dried mango powder"]
+  },
+  {
+    "slug": "asafoetida",
+    "name": "asafoetida",
+    "also": ["hing"]
+  },
+  {
+    "slug": "mustard-seeds",
+    "name": "mustard seeds",
+    "also": ["black mustard seeds"]
+  },
+  {
+    "slug": "tamarind",
+    "name": "tamarind",
+    "also": ["tamarind paste"]
+  },
+  {
+    "slug": "baking-powder",
+    "name": "baking powder"
   }
 ]

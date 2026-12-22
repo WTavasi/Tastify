@@ -23,7 +23,7 @@
     }
   ],
   "origins": ["colombia", "venezuela"],
-  "families": ["maize"],
+  "families": ["maize-and-cassava"],
   "related": [
     {
       "slug": "ugali",

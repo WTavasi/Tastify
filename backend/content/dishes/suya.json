@@ -22,6 +22,10 @@
   "families": ["skewers"],
   "related": [
     {
+      "slug": "mshikaki",
+      "why": "East Africa’s street skewer, soaked in a wet marinade before it meets the charcoal."
+    },
+    {
       "slug": "satay",
       "why": "Also grilled on sticks and also about peanuts, but here they become a sauce for dipping."
     },

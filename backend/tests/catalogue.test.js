@@ -7,7 +7,7 @@ import { createSearch, IDEAS } from '../src/search/index.js';
 // These run on the real catalogue, and hold however many dishes it has.
 const catalogue = openCatalogue('build/catalogue.db');
 const search = createSearch(catalogue);
-const names = (q) => search.find({ q }).data.map((dish) => dish.name);
+const names = (q) => search.find({ q, pageSize: 100 }).data.map((dish) => dish.name);
 
 let server, base;
 before(async () => {

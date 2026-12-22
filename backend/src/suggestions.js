@@ -3,8 +3,8 @@ import { listOf } from './wording.js';
 /** How many dishes a page suggests, counting the ones picked by hand. */
 export const SUGGESTIONS = 4;
 
-/** Ingredients found in more than a third of dishes, such as onions, say little about taste. */
-const COMMON = 1 / 3;
+/** Ingredients found in more than a fifth of dishes, such as onions, say little about taste. */
+const COMMON = 1 / 5;
 
 /**
  * Works out what else someone may like, best match first, each with the reason it was chosen.

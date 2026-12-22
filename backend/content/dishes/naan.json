@@ -1,0 +1,98 @@
+{
+  "slug": "naan",
+  "name": "Naan",
+  "otherNames": ["Nan"],
+  "summary": "Soft, blistered bread that puffs in fierce heat, then gets a brush of butter or ghee.",
+  "facts": {
+    "cooked": "Slapped onto the wall of a tandoor, or cooked in a very hot pan",
+    "tastes": "Soft, slightly tangy, buttery",
+    "servedWith": "Curries, dal and grilled meat"
+  },
+  "story": [
+    "Naan is the Persian word for bread of any kind. In South Asia it came to mean one in particular: a soft, raised bread, stuck to the inside wall of a clay oven called a tandoor and cooked there within minutes.",
+    "The poet Amir Khusrau described two kinds in Delhi in the 1300s, one thin and one baked in the tandoor. It was a dish for nobles long before it was everyday food. Recipes for home kitchens use a very hot pan instead, and sometimes an open flame to char the top."
+  ],
+  "sources": [
+    {
+      "title": "Naan, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Naan"
+    },
+    {
+      "title": "Naan: a bread that made Sultans come seeking, Gulf News",
+      "url": "https://gulfnews.com/food/naan-a-bread-that-made-sultans-come-seeking-1.1667818202436"
+    }
+  ],
+  "origins": ["india", "pakistan"],
+  "families": ["flatbreads"],
+  "related": [
+    {
+      "slug": "chapati",
+      "why": "The thinner, everyday bread, made without yeast."
+    },
+    {
+      "slug": "lahmacun",
+      "why": "Another bread for a fierce oven, rolled thin and covered in spiced meat."
+    }
+  ],
+  "photo": {
+    "file": "naan",
+    "alt": "A garlic naan cut in two and scattered with coriander, on a square white plate, seen from directly above",
+    "author": "Alberta Studios",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/a-plate-of-a-cheese-garlic-naan-10337726/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Butter naan",
+      "author": "Swasthi’s Recipes",
+      "url": "https://www.indianhealthyrecipes.com/naan/",
+      "video": "_O8aJNARSYA",
+      "minutes": 30,
+      "serves": "Makes 6",
+      "difficulty": "Easy",
+      "diets": ["vegetarian"],
+      "summary": "Baking powder and yoghurt stand in for yeast. Knead a soft dough, roll it into ovals and cook in a very hot pan until it bubbles. Flip to brown the other side, then brush with butter.",
+      "ingredients": [
+        ["250 g", "plain flour"],
+        ["120 ml", "plain yoghurt"],
+        ["90 to 120 ml", "lukewarm milk"],
+        ["2 tbsp", "oil"],
+        ["2 tsp", "sugar"],
+        ["1/2 to 3/4 tsp", "salt"],
+        ["1/2 tsp", "baking powder"],
+        ["1/4 tsp", "bicarbonate of soda"],
+        ["5 to 6 cloves", "garlic, sliced"],
+        ["3 tbsp", "melted butter"],
+        ["A handful", "coriander leaves"],
+        ["1 tsp, optional", "nigella seeds"]
+      ]
+    },
+    {
+      "title": "Garlic naan",
+      "author": "Cook With Manali",
+      "url": "https://www.cookwithmanali.com/restaurant-style-garlic-naan/",
+      "minutes": 125,
+      "serves": "Makes 8",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Wake the yeast in warm water and sugar, mix the dough and let it double in size. Roll into ovals and cook in a hot iron pan, then turn over a flame. Brush with garlic butter.",
+      "ingredients": [
+        ["about 455 g", "plain flour"],
+        ["1 tsp", "salt"],
+        ["240 ml", "lukewarm water"],
+        ["1 tbsp", "sugar"],
+        ["2 tsp", "dried yeast"],
+        ["80 ml", "lukewarm milk"],
+        ["2 tbsp", "plain yoghurt"],
+        ["3 tbsp", "oil"],
+        ["2 cloves, plus 2 tsp minced", "garlic"],
+        ["3 tbsp", "butter"],
+        ["3 tbsp", "chopped coriander"],
+        ["To sprinkle, optional", "nigella seeds"]
+      ]
+    }
+  ],
+  "variations": []
+}

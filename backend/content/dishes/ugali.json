@@ -27,8 +27,12 @@
     }
   ],
   "origins": ["kenya", "tanzania", "uganda", "malawi"],
-  "families": ["maize"],
+  "families": ["maize-and-cassava"],
   "related": [
+    {
+      "slug": "fufu",
+      "why": "West Africa’s hand-eaten staple, made with cassava and plantain."
+    },
     {
       "slug": "arepas",
       "why": "Maize again, but from precooked flour, shaped into rounds and browned in a pan."
