@@ -51,6 +51,12 @@ export function createApp(catalogue) {
     const filters = readFilters(request.query, catalogue);
     response.send(pages.dishes({ filters, results: search.find(filters), catalogue }));
   });
+  app.get('/surprise', (request, response) => {
+    const slug = catalogue.surprise(String(request.query.after ?? ''));
+    response.set('Cache-Control', 'no-store');
+    response.redirect(slug ? `/dishes/${slug}` : '/dishes');
+  });
+  app.get('/favourites', (request, response) => response.send(pages.favourites(catalogue)));
   app.get('/regions', (request, response) => response.send(pages.regions(catalogue)));
   app.get('/regions/:slug', (request, response, next) => {
     const region = catalogue.getRegion(request.params.slug);

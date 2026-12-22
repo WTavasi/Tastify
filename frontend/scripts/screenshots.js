@@ -14,6 +14,11 @@ const type = (text) => async (page) => {
   await page.getByRole('option').first().waitFor();
 };
 
+const saveTwo = async (page) => {
+  await page.evaluate(() => localStorage.setItem('favourites', '["paella","jollof-rice"]'));
+  await page.reload();
+};
+
 const SHOTS = [
   ['home', '/', DESKTOP],
   ['suggestions', '/', DESKTOP, type('ri')],
@@ -21,6 +26,7 @@ const SHOTS = [
   ['region', '/regions/africa', DESKTOP],
   ['dish', '/dishes/jollof-rice', DESKTOP],
   ['family', '/families/rice', DESKTOP],
+  ['favourites', '/favourites', DESKTOP, saveTwo],
   ['phone-home', '/', PHONE],
   ['phone-suggestions', '/', PHONE, type('ri')],
   ['phone-dish', '/dishes/jollof-rice', PHONE],

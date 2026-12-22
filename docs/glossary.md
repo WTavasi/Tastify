@@ -30,6 +30,10 @@ _Avoid_: Variation, similar dish
 A country a **Dish** is associated with. A **Dish** can have several or none, and sharing one is not a claim about who made it first.
 _Avoid_: Marker, nationality, area
 
+**Favourite**:
+A **Dish** a visitor has saved in their own browser. Tastify's server never learns which.
+_Avoid_: Bookmark, like, saved recipe
+
 **Region**:
 A part of the world that groups countries, used as the first step in exploring.
 _Avoid_: Area, continent

@@ -29,6 +29,7 @@ for (const path of [
   '/regions/oceania',
   '/countries/kenya',
   '/dishes?q=rice,beef,onions',
+  '/favourites',
   '/credits',
   '/nope',
 ]) {
@@ -136,6 +137,7 @@ test('every control is big enough to press', async ({ page, isMobile }) => {
     '/regions',
     '/regions/africa',
     '/families',
+    '/favourites',
   ]) {
     await page.goto(path);
     if (isMobile && path === '/dishes') await page.getByRole('button', { name: 'Filters' }).click();
@@ -441,6 +443,96 @@ test.describe('the homepage stalls', () => {
   });
 });
 
+test.describe('favourites', () => {
+  const heart = (page, dish) => page.getByRole('button', { name: `Favourite ${dish}` });
+  const names = (page) => page.locator('[data-favourites] h2');
+  const save = async (page, slug, dish) => {
+    await page.goto(`/dishes/${slug}`);
+    await heart(page, dish).click();
+    await expect(heart(page, dish)).toHaveAttribute('aria-pressed', 'true');
+  };
+
+  test('are saved in this browser, newest first, without telling the server', async ({ page }) => {
+    await page.goto('/favourites');
+    await expect(page.getByText('Nothing saved yet')).toBeVisible();
+    await expect(names(page).first()).toBeHidden();
+    await page.goto('/dishes/pilau');
+    const before = await layout(page);
+    await heart(page, 'Pilau').click();
+    expect(await layout(page), 'nothing moves').toBe(before);
+    await save(page, 'paella', 'Paella');
+    const asked = [];
+    page.on('request', (request) => asked.push(request.url()));
+    await page.getByRole('link', { name: 'Favourites', exact: true }).click();
+    await expect(names(page)).toHaveText(['Paella', 'Pilau']);
+    await expect(page.getByText('Nothing saved yet')).toBeHidden();
+    expect(asked.filter((url) => /api|[?&](?!v=)/.test(url))).toEqual([]);
+    const { violations } = await new AxeBuilder({ page }).analyze();
+    expect(violations.map(({ id }) => id)).toEqual([]);
+  });
+
+  test('stay in place when removed, so they can be put back', async ({ page }) => {
+    await save(page, 'pilau', 'Pilau');
+    await page.goto('/favourites');
+    await heart(page, 'Pilau').click();
+    await expect(heart(page, 'Pilau')).toHaveAttribute('aria-pressed', 'false');
+    await expect(names(page)).toHaveText(['Pilau']);
+    await page.reload();
+    await expect(page.getByText('Nothing saved yet')).toBeVisible();
+    await page.goto('/dishes/pilau');
+    await expect(heart(page, 'Pilau')).toHaveAttribute('aria-pressed', 'false');
+  });
+
+  test('agree between two tabs', async ({ page, context }) => {
+    await page.goto('/dishes/pilau');
+    const other = await context.newPage();
+    await save(other, 'pilau', 'Pilau');
+    await expect(heart(page, 'Pilau')).toHaveAttribute('aria-pressed', 'true');
+  });
+
+  test('survive damaged storage, and say when saving fails', async ({ page }) => {
+    await page.goto('/');
+    await page.evaluate(() => localStorage.setItem('favourites', '{"broken'));
+    await page.goto('/favourites');
+    await expect(page.getByText('Nothing saved yet')).toBeVisible();
+    await page.evaluate(() => localStorage.setItem('favourites', '["gone-dish","pilau",7]'));
+    await page.reload();
+    await expect(names(page)).toHaveText(['Pilau']);
+    await page.addInitScript(() => {
+      Storage.prototype.setItem = () => {
+        throw new Error('full');
+      };
+    });
+    await page.goto('/dishes/paella');
+    await heart(page, 'Paella').click();
+    await expect(page.getByRole('button', { name: /can’t save/ })).toBeDisabled();
+  });
+});
+
+test('"Surprise me" opens a dish, then a different one', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('link', { name: 'Surprise me' }).click();
+  await expect(page).toHaveURL(/\/dishes\/[a-z-]+$/);
+  const first = page.url();
+  await page.getByRole('link', { name: 'Surprise me' }).click();
+  await expect(page).toHaveURL(
+    (url) => /^\/dishes\/[a-z-]+$/.test(url.pathname) && url.href !== first,
+  );
+});
+
+test('pages fit narrow phones', async ({ page }) => {
+  for (const path of ['/', '/dishes/jollof-rice', '/favourites']) {
+    await page.goto(path);
+    for (const width of [320, 360, 375]) {
+      await page.setViewportSize({ width, height: 640 });
+      const spare = await page.evaluate(
+        () => document.documentElement.scrollWidth - document.body.offsetWidth,
+      );
+      expect(spare, `${path} at ${width}`).toBe(0);
+    }
+  }
+});
+
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
   test('search, credits and videos still work', async ({ page }) => {
@@ -452,6 +544,9 @@ test.describe('without JavaScript', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Paella');
     await page.getByRole('link', { name: 'Photo credits' }).click();
     await expect(page).toHaveURL(/\/credits/);
+    await page.goto('/favourites');
+    await expect(page.locator('noscript p')).toBeVisible();
+    await expect(page.locator('[data-favourites] h2').first()).toBeHidden();
     await page.goto('/dishes/pilau');
     await expect(page.locator('[data-video]').first()).toHaveAttribute(
       'href',

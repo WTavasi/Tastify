@@ -10,6 +10,8 @@
 | Country | `/countries/kenya` | Its dishes |
 | Families | `/families`, `/families/rice` | What the dishes share, compared side by side |
 | Dish | `/dishes/jollof-rice` | Story, variations, recipes, videos and related dishes |
+| Favourites | `/favourites` | Dishes saved in this browser |
+| Surprise me | `/surprise` | Opens a dish chosen at random |
 | Search results | `/dishes` | Matches, close matches, filters and sorting |
 | Photo credits | `/credits` | Every photographer and licence |
 | Not found | any other address | What happened, with links to the dishes and regions |
@@ -70,9 +72,19 @@ A dish page has a short story with its sources, the ways people make it, and rec
 
 The same facts line up across every dish, so differences are easy to spot.
 
+## Favourites
+
+![Two saved dishes on the Favourites page](images/favourites.jpg)
+
+Press Favourite on a dish page to keep it. Favourites stay in that browser, newest first, and open tabs agree with each other. The page arrives with every dish hidden and the browser shows the saved ones, so the server never learns what anyone saved. A dish removed by mistake stays on the page until it is next opened, so it can be put back.
+
+## Surprise me
+
+Opens a dish chosen at random, from the homepage or the end of a dish page. It never gives the same dish twice in a row.
+
 ## For everyone
 
-- Every page works without JavaScript and by keyboard
+- Every page works by keyboard, and all but Favourites work without JavaScript
 - Opening something never moves the rest of the page
 - Movement is switched off for people who ask their device for less of it
 - No accounts, adverts, analytics or tracking

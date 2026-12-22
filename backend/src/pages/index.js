@@ -4,6 +4,7 @@ import { duration } from '../wording.js';
 import {
   dishFacts,
   facts,
+  favouriteButton,
   layout,
   photo,
   places,
@@ -11,6 +12,7 @@ import {
   regionOf,
   searchBar,
   stallPhoto,
+  summary,
 } from './parts.js';
 
 export { dishes } from './dishes.js';
@@ -29,7 +31,7 @@ export function home(catalogue) {
     main: html`
       <div class="hello"><h1>What’s the world eating?</h1>
         ${searchBar()}
-        <div class="ideas"><span id="ideas">Try</span><ul aria-labelledby="ideas">${IDEAS.map((idea) => html`<li><a href="/dishes?${new URLSearchParams({ q: idea })}">${idea}</a></li>`)}</ul></div>
+        <div class="ideas"><span id="ideas">Try</span><ul aria-labelledby="ideas">${IDEAS.map((idea) => html`<li><a href="/dishes?${new URLSearchParams({ q: idea })}">${idea}</a></li>`)}<li><a class="surprise" href="/surprise">Surprise me</a></li></ul></div>
       </div>
       <section class="stalls" aria-label="A dish from each region" data-stalls>${stalls.map(
         ({ region, dish }) => html`
@@ -76,7 +78,8 @@ export const dish = (item) =>
     <article>
       <header class="dish-top" data-region="${regionOf(item)}">
         <div><h1>${item.name}</h1><p class="origins">${item.origins.map((origin, index) => html`${index > 0 && ', '}<a href="/countries/${origin.slug}">${origin.name}</a>`)}</p><p class="lead">${item.summary}</p>
-          ${item.otherNames.length > 0 && html`<p>Also called ${item.otherNames.join(', ')}</p>`}</div>
+          ${item.otherNames.length > 0 && html`<p>Also called ${item.otherNames.join(', ')}</p>`}
+          ${favouriteButton(item)}</div>
         ${photo(item, { sizes: '(max-width: 760px) 80vw, 34vw', eager: true })}
       </header>
       <section class="block story"><div><h2>The story</h2>${item.story.map((paragraph) => html`<p>${paragraph}</p>`)}
@@ -103,8 +106,24 @@ export const dish = (item) =>
       <section class="block"><h2 class="big">Where to next</h2>
         <ul class="next">${item.related.map((related) => html`<li>${photo(related, { sizes: '8rem' })}<div><h3><a href="/dishes/${related.slug}">${related.name}</a></h3><p>${related.why}</p></div></li>`)}
           ${item.families.map((family) => html`<li><div><h3><a href="/families/${family.slug}">${family.name}</a></h3><p>Compare ${item.name.toLowerCase()} with others built on the same idea.</p></div></li>`)}</ul>
+        <p class="more"><a class="button" href="/surprise?after=${item.slug}">Surprise me</a></p>
       </section>
     </article>`,
+  });
+
+/** Holds every dish, hidden. The browser shows the saved ones, so the server never learns which. */
+export const favourites = (catalogue) =>
+  layout({
+    title: 'Favourites',
+    description: 'The dishes you have saved in this browser.',
+    main: html`
+    <div class="intro"><h1>Favourites</h1><p class="lead">Dishes you save are kept in this browser only. Clearing its data removes them.</p>
+      <noscript><p class="lead">Favourites need JavaScript, which is switched off. You can still <a href="/dishes">see every dish</a>.</p></noscript></div>
+    <section class="block block-close" aria-label="Your favourites" data-favourites>
+      <div data-none hidden><p class="lead">Nothing saved yet. Press Favourite on a dish page to keep it here.</p>
+        <p class="more"><a class="button" href="/dishes">See every dish</a></p></div>
+      ${plates(catalogue.allCards(), (dish) => html`${summary(dish)}${favouriteButton(dish)}`)}
+    </section>`,
   });
 
 export const families = (all) =>
