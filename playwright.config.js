@@ -4,7 +4,12 @@ export default defineConfig({
   testDir: 'tests/browser',
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
-  use: { baseURL: 'http://localhost:3210', channel: 'chrome' },
+  use: {
+    baseURL: 'http://localhost:3210',
+    channel: 'chrome',
+    // Macs float scrollbars over the page. Give them width, as Windows and Linux do.
+    launchOptions: { args: ['--disable-features=OverlayScrollbar'] },
+  },
   projects: [
     { name: 'desktop', use: { viewport: { width: 1360, height: 850 } } },
     { name: 'phone', use: { ...devices['Pixel 7'], channel: 'chrome' } },

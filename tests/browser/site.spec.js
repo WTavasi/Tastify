@@ -16,7 +16,8 @@ for (const path of ['/', '/dishes', '/dishes?q=zzz', '/dishes/jollof-rice', '/di
     await page.goto(path);
     const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
     expect(violations.map(({ id, nodes }) => [id, nodes.map((node) => node.html)])).toEqual([]);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBe(0);
+    // The body's width leaves out any space kept for a scrollbar; the window's width may not.
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.body.offsetWidth)).toBe(0);
     for (const image of await page.locator('img').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate((node) => node.naturalWidth)).toBeGreaterThan(0);
