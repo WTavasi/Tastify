@@ -1,0 +1,21 @@
+# Adding a dish
+
+1. Copy a file in `backend/content/dishes/` and give it the dish's address as its name, such as `pilau.json`.
+2. Fill in the dish, its story and sources, its variations and at least two recipes.
+3. Add its photo to `frontend/public/images/dishes/` as WebP files. The homepage stall uses the wide ones, cropped close to the food.
+   - Squares: `pilau-160.webp`, `pilau-480.webp` and `pilau-800.webp`
+   - Wide, three across for every two down: `pilau-wide-640.webp` and `pilau-wide-1200.webp`
+4. Run `npm run build`. It lists anything missing or misspelt.
+5. Open the dish and read it as a visitor would.
+
+## Rules
+
+- A dish needs a sourced story and at least two recipes.
+- Every recipe links to its source. List the ingredients and summarise the method in your own words. Full steps appear only for recipes we wrote ourselves.
+- Every ingredient line must include an ingredient from `backend/content/ingredients.json`. Add new ones there, with other names under `also` and a wider kind under `isA`.
+- Dietary labels belong to a recipe, not a dish.
+- Every photo needs a licence that allows our use, and a visible credit. [DESIGN.md](../DESIGN.md#food-images) says how to choose one.
+- Imported data is only a starting point. A person checks each dish before it is published.
+- TheMealDB is credited wherever its data is used.
+
+The build checks these rules where a computer can. Sources, licences and wording need a person.

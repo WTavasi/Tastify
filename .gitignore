@@ -9,7 +9,7 @@ desktop.ini
 .idea/
 *.swp
 
-# Dependencies & build output (if tooling is added later)
+# Dependencies & build output
 node_modules/
 dist/
 coverage/
@@ -18,13 +18,12 @@ coverage/
 *.log
 npm-debug.log*
 
-# Secrets: API keys belong in a local config, never in the repo
+# Secrets never belong in the repo
 .env
 .env.*
 !.env.example
-js/config.local.js
 
-# Built from content/ by npm run build
+# Built from backend/content/ by npm run build
 build/
 
 # Browser test output

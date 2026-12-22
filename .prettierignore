@@ -1,0 +1,13 @@
+# Written by hand, and easier to read that way
+*.md
+
+# Made by tools
+package-lock.json
+build/
+test-results/
+playwright-report/
+
+# Local working files
+.*/
+!.github/
+prototype/

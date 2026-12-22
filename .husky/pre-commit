@@ -1,0 +1,2 @@
+# Formatting and lint, on the files being committed only.
+npx lint-staged

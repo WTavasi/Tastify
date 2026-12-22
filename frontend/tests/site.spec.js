@@ -1,0 +1,461 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test } from '@playwright/test';
+
+/** Where everything on the page sits, to prove that opening something moved nothing. */
+const layout = (page) =>
+  page.evaluate(() =>
+    [
+      ...document.querySelectorAll(
+        'header, .seek, .seek input, .top nav a, main, main *:not(iframe, .video *, .hits, .hits *, .stalls *, #filters, #filters *), footer, footer *',
+      ),
+    ]
+      .map((node) => {
+        const { x, y, width, height } = node.getBoundingClientRect();
+        return [x + scrollX, y + scrollY, width, height].map(Math.round).join();
+      })
+      .join(' '),
+  );
+
+for (const path of [
+  '/',
+  '/dishes',
+  '/dishes?q=zzz',
+  '/dishes/jollof-rice',
+  '/dishes/pilau',
+  '/families',
+  '/families/rice',
+  '/regions',
+  '/regions/africa',
+  '/regions/oceania',
+  '/countries/kenya',
+  '/dishes?q=rice,beef,onions',
+  '/credits',
+  '/nope',
+]) {
+  test(`${path} is accessible, fits the screen and shows its images`, async ({ page }) => {
+    const errors = [];
+    // Words fading in and out would be measured at a random moment.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    page.on('pageerror', (error) => errors.push(error.message));
+    page.on(
+      'console',
+      (message) => /Content Security Policy/.test(message.text()) && errors.push(message.text()),
+    );
+    await page.goto(path);
+    const { violations } = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
+      .analyze();
+    expect(violations.map(({ id, nodes }) => [id, nodes.map((node) => node.html)])).toEqual([]);
+    // The body's width leaves out any space kept for a scrollbar; the window's width may not.
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth - document.body.offsetWidth),
+    ).toBe(0);
+    for (const image of await page.locator('img:not([aria-hidden] *)').all()) {
+      await image.scrollIntoViewIfNeeded();
+      await expect.poll(() => image.evaluate((node) => node.naturalWidth)).toBeGreaterThan(0);
+      const box = await image.evaluate((node) => [node.offsetWidth, node.offsetHeight]);
+      const isWide = await image.evaluate((node) => Boolean(node.closest('.window')));
+      expect(Math.abs(box[0] - box[1] * (isWide ? 1.5 : 1))).toBeLessThanOrEqual(1);
+    }
+    expect(errors).toEqual([]);
+  });
+}
+
+const bar = (page) => page.getByRole('combobox', { name: /Search dishes/ });
+/** Checks an open panel. The stalls behind it are half covered, and are checked with it closed above. */
+const accessible = async (page) => {
+  const { violations } = await new AxeBuilder({ page })
+    .exclude('.stalls')
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
+    .analyze();
+  expect(violations.map(({ id, nodes }) => [id, nodes.map((node) => node.html)])).toEqual([]);
+};
+
+test('suggestions are grouped, sit over the page and can be used by keyboard', async ({ page }) => {
+  await page.goto('/');
+  await page.evaluate(() => document.fonts.ready);
+  const before = await layout(page);
+  await bar(page).fill('ri');
+  await expect(
+    page.getByRole('group', { name: 'Ingredients' }).getByRole('option').first(),
+  ).toContainText('Rice');
+  await expect(page.getByRole('group', { name: 'More' })).toContainText('Rice dishes');
+  await expect(bar(page)).toHaveAttribute('aria-expanded', 'true');
+  expect(await layout(page)).toBe(before);
+  await accessible(page);
+
+  await page.keyboard.press('ArrowDown');
+  const first = page.getByRole('option').first();
+  await expect(first).toHaveAttribute('aria-selected', 'true');
+  await expect(bar(page)).toHaveAttribute('aria-activedescendant', await first.getAttribute('id'));
+  await expect(bar(page)).toBeFocused();
+  await page.keyboard.press('ArrowUp');
+  await page.keyboard.press('ArrowUp');
+  await expect(page.getByRole('option').last()).toHaveAttribute('aria-selected', 'true');
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('listbox')).toBeHidden();
+  await expect(bar(page)).toHaveAttribute('aria-expanded', 'false');
+
+  await bar(page).fill('pila');
+  await expect(first).toContainText('Pilau');
+  await page.keyboard.press('ArrowDown');
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/\/dishes\/pilau$/);
+});
+
+test('the search bar is one joined piece with one highlight', async ({ page }) => {
+  for (const path of ['/', '/regions/africa']) {
+    await page.goto(path);
+    await expect(page.locator('.seek')).toHaveCount(1);
+    await bar(page).focus();
+    const look = await page.locator('.seek form').evaluate((form) => {
+      const outer = form.getBoundingClientRect();
+      const [input, button] = ['input', 'button'].map((name) =>
+        form.querySelector(`:scope > ${name}`).getBoundingClientRect(),
+      );
+      return {
+        gap: Math.round(button.left - input.right),
+        inside:
+          input.left > outer.left &&
+          button.right < outer.right &&
+          button.top > outer.top &&
+          button.bottom < outer.bottom,
+        highlight: getComputedStyle(form).outlineWidth,
+        inner: getComputedStyle(form.querySelector('input')).outlineStyle,
+      };
+    });
+    expect(look).toEqual({ gap: 4, inside: true, highlight: '3px', inner: 'none' });
+  }
+});
+
+test('every control is big enough to press', async ({ page, isMobile }) => {
+  for (const path of [
+    '/',
+    '/dishes',
+    '/dishes/pilau',
+    '/regions',
+    '/regions/africa',
+    '/families',
+  ]) {
+    await page.goto(path);
+    if (isMobile && path === '/dishes') await page.getByRole('button', { name: 'Filters' }).click();
+    // Links inside a sentence are left out, as they follow the size of the text.
+    const small = await page.evaluate(() =>
+      [...document.querySelectorAll('a:not(.skip), button, select, .tick, [type=search]')]
+        .filter((node) => node.checkVisibility() && (node.matches('.button') || !node.closest('p')))
+        .map((node) => [node.textContent.trim() || node.name, node.getBoundingClientRect()])
+        .filter(([, { width, height }]) => width < 44 || height < 44)
+        .map(([name, { width, height }]) => `${name} ${width} x ${height}`),
+    );
+    expect.soft(small, path).toEqual([]);
+  }
+});
+
+test('ideas under the homepage search can be opened', async ({ page }) => {
+  await page.goto('/');
+  await page
+    .getByRole('list', { name: 'Try' })
+    .getByRole('link', { name: 'rice, beef, onions' })
+    .click();
+  await expect(page.locator('.also')).toContainText('No beef');
+});
+
+test('Enter searches for exactly what was typed', async ({ page }) => {
+  await page.goto('/');
+  await bar(page).fill('rice, beef, onions');
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+    'Results for “rice, beef, onions”',
+  );
+  await expect(bar(page)).toHaveValue('rice, beef, onions');
+  await expect(page.locator('.also')).toContainText('No beef');
+});
+
+test('waits for a pause before asking for suggestions', async ({ page }) => {
+  const asked = [];
+  page.on(
+    'request',
+    (request) =>
+      request.url().includes('/suggestions') &&
+      asked.push(new URL(request.url()).searchParams.get('q')),
+  );
+  await page.goto('/');
+  await bar(page).pressSequentially('kenya', { delay: 30 });
+  await expect(page.getByRole('group', { name: 'Places' })).toContainText('Kenya');
+  expect(asked.filter(Boolean)).toEqual(['kenya']);
+});
+
+test('an empty search bar offers ideas and recent searches', async ({ page }) => {
+  await page.goto('/dishes?q=potato');
+  await page.goto('/');
+  await page.keyboard.press('/');
+  await expect(bar(page)).toBeFocused();
+  await expect(bar(page)).toHaveValue('');
+  await expect(page.getByRole('group', { name: 'Recent searches' })).toContainText('potato');
+  await expect(
+    page.getByRole('group', { name: 'Try searching for' }).getByRole('option'),
+  ).toHaveCount(4);
+  await accessible(page);
+  await page.getByRole('button', { name: 'Clear recent searches' }).click();
+  await expect(page.getByRole('group', { name: 'Recent searches' })).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  await page.locator('h1').click();
+  await page.keyboard.press('Control+k');
+  await expect(bar(page)).toBeFocused();
+});
+
+test('a typing mistake gets a suggestion', async ({ page }) => {
+  await page.goto('/');
+  await bar(page).fill('jollff');
+  await page.getByRole('group', { name: 'Did you mean' }).getByRole('option').click();
+  await expect(page.locator('[data-results]')).toContainText('Jollof rice');
+});
+
+test('filters update the results, the address and the back button', async ({ page, isMobile }) => {
+  await page.goto('/dishes?q=rice');
+  await page.evaluate(() => document.fonts.ready);
+  const count = page.locator('.count');
+  await expect(count).toHaveText('4 dishes');
+  if (isMobile) {
+    const before = await layout(page);
+    await page.getByRole('button', { name: 'Filters' }).click();
+    await expect(page.locator('#filters')).toBeVisible();
+    expect(await layout(page)).toBe(before);
+    await accessible(page);
+  }
+  await page.getByLabel('45 minutes or less').check();
+  await expect(count).toHaveText('1 dish');
+  await expect(page).toHaveURL(/\/dishes\?q=rice&maxMinutes=45$/);
+  if (isMobile) {
+    await page.getByRole('button', { name: 'Show results' }).click();
+    await expect(page.locator('#filters')).toBeHidden();
+  }
+  await page.reload();
+  await expect(count).toHaveText('1 dish');
+  await page.goBack();
+  await expect(count).toHaveText('4 dishes');
+  await expect(page.locator('[name=maxMinutes][value=""]')).toBeChecked();
+  await page.goForward();
+  await expect(count).toHaveText('1 dish');
+  await page.getByRole('link', { name: 'Clear filters' }).click();
+  await expect(page).toHaveURL(/\/dishes\?q=rice$/);
+});
+
+test('from a region to a country to a dish', async ({ page }) => {
+  await page.goto('/');
+  await page
+    .getByRole('navigation', { name: 'Main' })
+    .getByRole('link', { name: 'Regions' })
+    .click();
+  await page.getByRole('link', { name: 'Africa', exact: true }).click();
+  await page.getByRole('link', { name: 'Kenya', exact: true }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Kenya');
+  await page.getByRole('main').getByRole('link', { name: /Pilau/ }).click();
+  await expect(page).toHaveURL(/\/dishes\/pilau$/);
+});
+
+test('photo credits open and close without moving the page', async ({ page }) => {
+  await page.goto('/');
+  await page.evaluate(() => document.fonts.ready);
+  const link = page.getByRole('link', { name: 'Photo credits' });
+  await link.scrollIntoViewIfNeeded();
+  const before = [await layout(page), await page.evaluate(() => scrollY)];
+  await link.click();
+  await expect(page.getByRole('dialog', { name: 'Photo credits' })).toContainText('Douglas Lopez');
+  expect([await layout(page), await page.evaluate(() => scrollY)]).toEqual(before);
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog')).toBeHidden();
+  await expect(link).toBeFocused();
+});
+
+test('a video contacts YouTube only when played, in the same space', async ({ page }) => {
+  const youtube = [];
+  await page.route(/youtube|ytimg/, (route) => {
+    youtube.push(route.request().url());
+    return route.fulfill({ contentType: 'text/html', body: 'player' });
+  });
+  await page.goto('/dishes/pilau');
+  await page.evaluate(() => document.fonts.ready);
+  const before = await layout(page);
+  expect(youtube).toEqual([]);
+  await page.getByRole('link', { name: /Watch Swahili/ }).click();
+  await expect(page.locator('iframe')).toHaveAttribute(
+    'src',
+    /youtube-nocookie\.com\/embed\/pm4TgsV7PfQ/,
+  );
+  await expect.poll(() => youtube.length).toBe(1);
+  expect(await layout(page)).toBe(before);
+});
+
+test('the same fact lines up across dishes', async ({ page }) => {
+  await page.goto('/families/rice');
+  const tops = await page
+    .locator('.plates li')
+    .evaluateAll((dishes) =>
+      dishes
+        .slice(0, 2)
+        .map((dish) =>
+          [...dish.querySelectorAll('dt')].map((fact) =>
+            Math.round(fact.getBoundingClientRect().top),
+          ),
+        ),
+    );
+  expect(tops[0]).toHaveLength(4);
+  expect(tops[0]).toEqual(tops[1]);
+});
+
+test.describe('the homepage stalls', () => {
+  const heading = (page) => page.getByRole('button', { name: 'Europe', exact: true });
+  // The row joins up with copies of itself, so the open stall may be a copy.
+  const isOpen = (page, region) =>
+    page
+      .locator(`.stall[data-region=${region}]`)
+      .evaluateAll((all) =>
+        all.some((stall) => Number(stall.style.getPropertyValue('--grown')) > 0.99),
+      );
+  const places = (page) =>
+    page.locator('.stall').evaluateAll((all) => all.map((stall) => stall.style.transform).join());
+  const watch = async (page) => {
+    await page.goto('/');
+    await page
+      .locator('.stalls')
+      .evaluate((node) => scrollTo(0, node.getBoundingClientRect().top + scrollY - 60));
+    await page.mouse.move(5, 5);
+  };
+  const point = async (page) => {
+    const { x, y, width, height } = await page.locator('.stalls').boundingBox();
+    return [x + width / 2, y + height * 0.7];
+  };
+
+  test('move by themselves, slow to a stop when pointed at, then carry on', async ({
+    page,
+    isMobile,
+  }) => {
+    test.skip(isMobile, 'phones have no pointer');
+    await watch(page);
+    const start = await places(page);
+    await expect.poll(() => places(page), { timeout: 5000 }).not.toBe(start);
+    await page.mouse.move(...(await point(page)));
+    const atOnce = await places(page);
+    await page.waitForTimeout(300);
+    expect(await places(page), 'slows rather than stopping dead').not.toBe(atOnce);
+    await page.waitForTimeout(2500);
+    const stopped = await places(page);
+    await page.waitForTimeout(500);
+    expect(await places(page)).toBe(stopped);
+    await page.mouse.move(5, 5);
+    await expect.poll(() => places(page)).not.toBe(stopped);
+  });
+
+  test('can be paused, chosen and stepped through', async ({ page }) => {
+    await watch(page);
+    await page.getByRole('button', { name: 'Pause' }).click();
+    await heading(page).click();
+    await expect.poll(() => isOpen(page, 'europe')).toBe(true);
+    await expect(heading(page)).toHaveAttribute('aria-current', 'true');
+    const told = page.locator('.stall[data-region=europe] .about');
+    await expect
+      .poll(() => told.evaluateAll((all) => all.map((node) => getComputedStyle(node).opacity)))
+      .toContain('1');
+    await page.getByRole('button', { name: 'Previous region' }).click();
+    await expect.poll(() => isOpen(page, 'south-asia')).toBe(true);
+    await page.keyboard.press('ArrowRight');
+    await expect.poll(() => isOpen(page, 'europe')).toBe(true);
+    const stopped = await places(page);
+    await page.waitForTimeout(4000);
+    expect(await places(page), 'stays paused').toBe(stopped);
+  });
+
+  test('open when reached by keyboard', async ({ page }) => {
+    await page.goto('/');
+    const top = () =>
+      page
+        .locator('.stall h2 a')
+        .first()
+        .evaluate((node) => node.getBoundingClientRect().top + scrollY);
+    const before = await top();
+    for (const region of ['africa', 'south-asia', 'europe']) {
+      await page.locator(`.stall[data-region=${region}] h2 a`).first().focus();
+      await page.keyboard.press('Tab');
+      await expect(page.locator(`.stall[data-region=${region}] .serve`).first()).toBeFocused();
+      await expect.poll(() => isOpen(page, region)).toBe(true);
+    }
+    expect(await top(), 'names stay level').toBe(before);
+  });
+
+  test('can be dragged without opening a dish, and pressed to open one', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await watch(page);
+    await page.getByRole('button', { name: 'South Asia', exact: true }).click();
+    const [x, y] = await point(page);
+    await page.mouse.move(x, y);
+    await page.mouse.down();
+    await page.mouse.move(x - 120, y, { steps: 5 });
+    await page.mouse.up();
+    await expect.poll(() => isOpen(page, 'europe')).toBe(true);
+    await expect(page).toHaveURL('/');
+    await page.mouse.click(x, y);
+    await expect(page).toHaveURL(/\/dishes\/paella$/);
+  });
+
+  test('stay still for people who ask for less movement', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await watch(page);
+    await expect(page.getByRole('button', { name: 'Play' })).toBeVisible();
+    const start = await places(page);
+    await page.waitForTimeout(3000);
+    expect(await places(page)).toBe(start);
+  });
+
+  test('start exactly where the page first drew them', async ({ page }) => {
+    const boxes = () =>
+      page.evaluate(() =>
+        [...document.querySelectorAll('.stall:not([aria-hidden]), .steer, .steer ~ *')].map(
+          (node) => {
+            const { x, y, height } = node.getBoundingClientRect();
+            return [x, y, height].map(Math.round);
+          },
+        ),
+      );
+    // Hold the script back to see the page as it first appears.
+    let send;
+    const ready = new Promise((resolve) => (send = resolve));
+    await page.route('**/js/moving-stalls.js', async (route) => {
+      await ready;
+      await route.continue();
+    });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/', { waitUntil: 'commit' });
+    await page.locator('.foot').waitFor();
+    await expect(page.locator('.stalls')).toHaveCSS('display', 'flex');
+    await page.evaluate(() => document.fonts.ready);
+    const before = await boxes();
+    send();
+    await page.getByRole('button', { name: 'Play' }).waitFor();
+    // A stall waiting off the screen may move to the other side of it.
+    const width = page.viewportSize().width;
+    const after = await boxes();
+    before.forEach((box, index) => {
+      if (box[0] < width * 0.8 || index > 2) expect(after[index]).toEqual(box);
+    });
+  });
+});
+
+test.describe('without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+  test('search, credits and videos still work', async ({ page }) => {
+    await page.goto('/');
+    await page.getByLabel(/Search dishes/).fill('spain');
+    await page.getByRole('button', { name: 'Search' }).click();
+    await expect(page).toHaveURL(/\/dishes\?q=spain/);
+    await page.getByRole('link', { name: /Paella/ }).click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Paella');
+    await page.getByRole('link', { name: 'Photo credits' }).click();
+    await expect(page).toHaveURL(/\/credits/);
+    await page.goto('/dishes/pilau');
+    await expect(page.locator('[data-video]').first()).toHaveAttribute(
+      'href',
+      /youtube\.com\/watch/,
+    );
+  });
+});
