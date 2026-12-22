@@ -26,6 +26,10 @@
   "families": ["maize-and-cassava"],
   "related": [
     {
+      "slug": "pupusas",
+      "why": "El Salvador’s maize cake, with the filling sealed in before cooking."
+    },
+    {
       "slug": "ugali",
       "why": "Maize flour and water again, stirred in a pot until firm instead of shaped and browned."
     },

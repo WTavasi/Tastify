@@ -26,6 +26,10 @@
   "families": ["stuffed-doughs"],
   "related": [
     {
+      "slug": "mapo-tofu",
+      "why": "A hot, numbing dish from the other side of Chinese cooking."
+    },
+    {
       "slug": "momo",
       "why": "The Himalayan dumpling, usually steamed and served with a hot tomato dip."
     },

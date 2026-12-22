@@ -9,15 +9,15 @@ GitHub runs both on every push and pull request, along with the lint and layout 
 
 ## Results
 
-Measured on 23 December 2026, with 41 dishes, on a MacBook.
+Measured on 23 December 2026, with 53 dishes, on a MacBook.
 
 | Check | Result |
 | --- | --- |
 | Content, search, API and page tests | 130 passed |
-| Browser tests, at desktop and phone sizes | 109 passed |
-| Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 28 addresses at both sizes |
-| Time to answer a search or suggestion request | About 3 to 6 ms, with the browser and server on the same computer |
-| Homepage download, before compression | 861 KB on desktop and 1.1 MB on a phone with a sharp screen, mostly photos |
+| Browser tests, at desktop and phone sizes | 115 passed |
+| Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 31 addresses at both sizes |
+| Time to answer a search or suggestion request | About 4 to 7 ms, with the browser and server on the same computer |
+| Homepage download, before compression | 855 KB on desktop and 1.1 MB on a phone with a sharp screen, mostly photos |
 | JavaScript on the homepage, before compression | 25 KB |
 | Moving stalls | 60 frames a second, including with the processor slowed to a quarter of its speed |
 

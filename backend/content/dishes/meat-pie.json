@@ -1,0 +1,101 @@
+{
+  "slug": "meat-pie",
+  "name": "Meat pie",
+  "otherNames": ["Aussie meat pie"],
+  "summary": "A small, hand-held pie of beef in thick gravy, usually with tomato sauce on top.",
+  "facts": {
+    "cooked": "Filling simmered, then baked in pastry",
+    "tastes": "Rich gravy, tender beef and crisp pastry",
+    "servedWith": "Tomato sauce, the kind like ketchup"
+  },
+  "story": [
+    "In Australia and New Zealand, a meat pie is a snack you hold in one hand. It is sold at bakeries and football grounds and eaten without a knife and fork. In 2003 the premier of New South Wales called it Australia’s national dish.",
+    "New Zealand counts it as part of its own cooking, and has held a national pie competition since 1997. Mince is the usual filling in Australia. Some pies have chunks of steak, and Tasmania has “cottage pies” topped with mashed potato."
+  ],
+  "sources": [
+    {
+      "title": "Australian and New Zealand meat pie, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Australian_and_New_Zealand_meat_pie"
+    }
+  ],
+  "origins": ["australia", "new-zealand"],
+  "families": ["savoury-bakes"],
+  "related": [
+    {
+      "slug": "empanadas",
+      "why": "Argentina’s way of putting beef in pastry, folded and crimped."
+    },
+    {
+      "slug": "beef-bourguignon",
+      "why": "Beef in a rich wine sauce, without the pastry."
+    }
+  ],
+  "photo": {
+    "file": "meat-pie",
+    "alt": "A round golden meat pie sprinkled with black seeds on a speckled blue plate, with a cup and milk jug behind",
+    "author": "Jeremy Wong",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/classic-australian-meat-pie-with-tea-setting-36506113/",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Aussie meat pies",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/meat-pie-recipe/",
+      "video": "sYIEW5VvQUw",
+      "minutes": 260,
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Beef simmered in red wine until it falls apart. Let the filling go cold before it goes into the pastry, or the base will turn soggy.",
+      "ingredients": [
+        ["1.25 kg", "beef chuck"],
+        ["750 ml", "dry red wine"],
+        ["315 ml", "beef stock"],
+        ["1 1/2 batches", "shortcrust pastry"],
+        ["3 sheets", "puff pastry"],
+        ["1", "onion"],
+        ["4 cloves", "garlic"],
+        ["5 tbsp", "plain flour"],
+        ["2 tbsp", "tomato paste"],
+        ["1 tsp", "Worcestershire sauce"],
+        ["2 tsp", "black pepper"],
+        ["2", "bay leaves"],
+        ["1", "egg"],
+        ["2 to 3 tbsp", "olive oil"]
+      ]
+    },
+    {
+      "title": "Aussie beef pies",
+      "author": "Jane Lawson, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/aussie-beef-pies/29dncuj9n",
+      "minutes": 300,
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Use diced steak or mince. Beer and a spoonful of Vegemite deepen the gravy. There is a recipe for home-made tomato sauce as well.",
+      "ingredients": [
+        ["600 g", "chuck steak, or minced beef"],
+        ["250 ml", "beer"],
+        ["375 ml", "beef stock"],
+        ["1 1/2 tsp", "Vegemite"],
+        ["1 1/2 tbsp", "Worcestershire sauce"],
+        ["6 sheets in all", "shortcrust and puff pastry"],
+        ["1", "brown onion"],
+        ["1 small", "carrot"],
+        ["1 stalk", "celery"],
+        ["2 cloves", "garlic"],
+        ["1/2 tsp", "thyme"],
+        ["1 tbsp", "tomato paste"],
+        ["2 tbsp", "plain flour"],
+        ["1 1/2 tbsp", "butter"],
+        ["1", "egg"],
+        ["For the sauce, 1.5 kg", "ripe tomatoes"]
+      ]
+    }
+  ],
+  "variations": []
+}

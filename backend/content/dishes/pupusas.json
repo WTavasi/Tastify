@@ -1,0 +1,124 @@
+{
+  "slug": "pupusas",
+  "name": "Pupusas",
+  "otherNames": [],
+  "summary": "Thick maize cakes with a filling sealed inside, cooked on a griddle and topped with sharp cabbage slaw.",
+  "facts": {
+    "cooked": "Filled, patted flat and browned on a griddle",
+    "tastes": "Toasted maize, melted cheese and beans",
+    "servedWith": "Curtido, a pickled cabbage slaw, and tomato salsa"
+  },
+  "story": [
+    "The pupusa is El Salvador’s national dish, with a day of its own on the second Sunday of November. The date falls at the height of the maize harvest. You eat them with your hands.",
+    "Both El Salvador and Honduras claim it. Its roots are older than either country, among the peoples who lived in the region before the Spanish came. The name may come from a Nawat word for something fluffy or puffed up, though that is argued over too. Salvadorans who left during the civil war made pupusas popular in the United States in the 1980s."
+  ],
+  "sources": [
+    {
+      "title": "Pupusa, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pupusa"
+    }
+  ],
+  "origins": ["el-salvador", "honduras"],
+  "families": ["maize-and-cassava", "stuffed-doughs"],
+  "related": [
+    {
+      "slug": "arepas",
+      "why": "The maize cake of Colombia and Venezuela, usually filled after it is cooked."
+    },
+    {
+      "slug": "empanadas",
+      "why": "A filling sealed in wheat dough instead, then baked or fried."
+    }
+  ],
+  "photo": {
+    "file": "pupusas",
+    "alt": "Two browned pupusas and a heap of cabbage slaw on a round red plate, seen from directly above",
+    "author": "Renee Comet, National Cancer Institute",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pupusas_(1).jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Pupusas with pork, beans and cheese",
+      "author": "Lilian Funes de Murga, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/pupusas/aplqefbze",
+      "variation": "revueltas",
+      "timeNote": "2 hours 50 minutes, plus a night to soak the beans and cure the slaw",
+      "serves": "10",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Grind fried pork belly, mash the beans and mix in two cheeses. Seal the filling in balls of maize dough and press them flat. Make the slaw the day before.",
+      "ingredients": [
+        ["2 cups", "white maize flour (masa lista)"],
+        ["1 cup", "red kidney beans or black beans"],
+        ["250 g", "pork belly"],
+        ["1 cup", "mozzarella"],
+        ["1/2 cup", "feta"],
+        ["1/4", "cabbage"],
+        ["1", "carrot"],
+        ["3 in all", "onions"],
+        ["5", "tomatoes"],
+        ["1 1/2", "green peppers"],
+        ["3", "red chillies"],
+        ["3 cloves", "garlic"],
+        ["1 tbsp", "dried oregano"],
+        ["500 ml", "brown vinegar"],
+        ["4 tbsp, plus more for frying", "vegetable oil"]
+      ]
+    },
+    {
+      "title": "Bean and cheese pupusas",
+      "author": "Molly Marzalek-Kelly, King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/recipes/pupusas-recipe",
+      "variation": "beans-cheese",
+      "minutes": 269,
+      "serves": "Makes 14",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "A meatless filling of refried black beans, cheese and pickled jalapeños, all made from scratch. Much of the time is waiting for the slaw and the pickles.",
+      "ingredients": [
+        ["5 cups, or 462 g", "masa harina"],
+        ["1 can, about 425 g", "black beans"],
+        ["2 cups, or 226 g", "grated cheese, such as mozzarella"],
+        ["4 to 5", "jalapeños"],
+        ["1/2 head", "green cabbage"],
+        ["1 large", "carrot"],
+        ["1 small, plus 1 cup", "onions"],
+        ["4 to 5 cloves", "garlic"],
+        ["1 1/4 cups in all", "white vinegar"],
+        ["2 tsp", "dried oregano"],
+        ["1/2 tsp", "ground cumin"],
+        ["1 to 2 tsp", "chipotle chilli powder"],
+        ["2 tbsp each", "olive oil and vegetable oil"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "revueltas",
+      "name": "Pupusas revueltas",
+      "place": "El Salvador",
+      "cooked": "Filled with pork, beans and cheese together",
+      "tastes": "Rich, salty and savoury",
+      "difference": "Revueltas means mixed: all three fillings go in at once."
+    },
+    {
+      "slug": "beans-cheese",
+      "name": "Bean and cheese",
+      "place": "El Salvador and Honduras",
+      "cooked": "Filled with refried beans and cheese",
+      "tastes": "Creamy and mild",
+      "difference": "No meat."
+    },
+    {
+      "slug": "arroz",
+      "name": "Pupusas de arroz",
+      "place": "El Salvador",
+      "cooked": "Made with rice flour dough",
+      "tastes": "Lighter and crisper",
+      "difference": "Rice flour takes the place of maize."
+    }
+  ]
+}

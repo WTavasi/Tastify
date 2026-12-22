@@ -40,6 +40,9 @@ for (const path of [
   '/dishes/lamington',
   '/families/stews',
   '/countries/japan',
+  '/dishes/tagine',
+  '/families/savoury-bakes',
+  '/countries/mexico',
   '/countries/kenya',
   '/dishes?q=rice,beef,onions',
   '/favourites',
@@ -196,8 +199,12 @@ test('waits for a pause before asking for suggestions', async ({ page }) => {
       request.url().includes('/suggestions') &&
       asked.push(new URL(request.url()).searchParams.get('q')),
   );
+  await page.clock.install();
   await page.goto('/');
-  await bar(page).pressSequentially('kenya', { delay: 30 });
+  await page.clock.pauseAt(Date.now() + 60_000);
+  await bar(page).pressSequentially('kenya');
+  expect(asked.filter(Boolean), 'asks nothing while typing').toEqual([]);
+  await page.clock.runFor(1000);
   await expect(page.getByRole('group', { name: 'Places' })).toContainText('Kenya');
   expect(asked.filter(Boolean)).toEqual(['kenya']);
 });
@@ -425,8 +432,16 @@ test.describe('the homepage stalls', () => {
     await page.mouse.up();
     await expect.poll(() => isOpen(page, 'europe')).toBe(true);
     await expect(page).toHaveURL('/');
+    const dish = await page.evaluate(
+      ([left, top]) => {
+        const link = document.elementFromPoint(left, top).closest('.stall[data-region=europe] a');
+        return link.getAttribute('href');
+      },
+      [x, y],
+    );
+    expect(dish).toMatch(/^\/dishes\/[a-z-]+$/);
     await page.mouse.click(x, y);
-    await expect(page).toHaveURL(/\/dishes\/paella$/);
+    await expect(page).toHaveURL(dish);
   });
 
   test('have their photos ready before they slide into view', async ({ page }) => {

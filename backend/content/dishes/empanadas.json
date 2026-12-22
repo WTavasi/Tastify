@@ -1,0 +1,100 @@
+{
+  "slug": "empanadas",
+  "name": "Empanadas",
+  "otherNames": ["Empanadas argentinas"],
+  "summary": "Half-moons of pastry with a spiced beef filling, sealed with a neat crimped edge.",
+  "facts": {
+    "cooked": "Baked or fried",
+    "tastes": "Juicy beef with cumin and paprika, often with olive and egg",
+    "servedWith": "Nothing, or a squeeze of lemon"
+  },
+  "story": [
+    "The name comes from the Spanish empanar, to wrap in bread. Empanadas were known in Galicia, in north-west Spain, long before they crossed the Atlantic, and a Catalan cookbook of 1520 has recipes for them. Many countries now have their own.",
+    "In Argentina each province makes them its own way. Salta’s are small and juicy, with potato and chilli. Mendoza’s are large, with olives and garlic. In Tucumán, the town of Famaillá holds a national empanada festival every year. The crimped edge is called the repulgue."
+  ],
+  "sources": [
+    {
+      "title": "Empanada, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Empanada"
+    }
+  ],
+  "origins": ["argentina"],
+  "families": ["stuffed-doughs", "savoury-bakes"],
+  "related": [
+    {
+      "slug": "samosa",
+      "why": "South Asia’s fried pastry parcel, folded into a triangle."
+    },
+    {
+      "slug": "pupusas",
+      "why": "A filling sealed in maize dough and cooked on a griddle."
+    },
+    {
+      "slug": "meat-pie",
+      "why": "Beef and pastry again, with gravy and a lid."
+    }
+  ],
+  "photo": {
+    "file": "empanadas",
+    "alt": "Two rows of golden fried empanadas from Salta with bubbled pastry and crimped edges, seen from directly above",
+    "author": "Horacio Cambeiro",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Docena_de_empanadas_fritas_al_estilo_salte%C3%B1o_argentino.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Meat empanadas",
+      "author": "Enrique Zanoni, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/meat-empanadas-clasico-argentino/sloycy6tm",
+      "timeNote": "1 hour 30 minutes, plus making the dough",
+      "serves": "Makes 20",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "A classic Argentine filling of beef, onion and red pepper with plenty of cumin. Rest it for a day in the fridge if you can. The dough is a separate recipe.",
+      "ingredients": [
+        ["1 batch", "empanada pastry"],
+        ["500 g", "minced beef"],
+        ["2", "onions"],
+        ["1", "red pepper"],
+        ["6, green part only", "spring onions"],
+        ["1 tbsp", "aji molido, or 2 tsp chilli flakes"],
+        ["1 1/2 tbsp", "ground cumin"],
+        ["3 tsp", "paprika"],
+        ["3 tsp", "ground cinnamon"],
+        ["3 yolks", "eggs"],
+        ["For frying", "sunflower oil"]
+      ]
+    },
+    {
+      "title": "Beef empanadas",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/beef-empanadas/",
+      "video": "lQzOBhuEri0",
+      "timeNote": "95 minutes, plus about 2 hours for the filling to cool",
+      "serves": "Makes 10 to 11",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Pastry and filling from scratch. Chorizo and potato join the beef, with olives and chopped boiled egg added as you fold.",
+      "ingredients": [
+        ["2 1/2 cups", "plain flour"],
+        ["175 g", "unsalted butter"],
+        ["125 ml", "milk"],
+        ["300 g", "beef mince"],
+        ["120 g", "chorizo"],
+        ["150 g", "potato"],
+        ["5 in all", "eggs"],
+        ["1/4 cup", "green olives"],
+        ["1/2", "onion"],
+        ["1/3 cup", "spring onions"],
+        ["1 clove", "garlic"],
+        ["2 tsp", "tomato paste"],
+        ["1/2 cup", "tomato passata"],
+        ["3/4 cup", "chicken stock"],
+        ["1/2 tsp each", "dried oregano, cumin and paprika"]
+      ]
+    }
+  ],
+  "variations": []
+}

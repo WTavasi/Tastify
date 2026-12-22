@@ -1,0 +1,106 @@
+{
+  "slug": "moussaka",
+  "name": "Moussaka",
+  "otherNames": ["Mousakas", "Musakka"],
+  "summary": "Layers of fried aubergine and spiced minced lamb under a thick, golden white sauce.",
+  "facts": {
+    "cooked": "Three layers cooked apart, then baked together",
+    "tastes": "Silky aubergine, cinnamon, tomato and cream",
+    "servedWith": "A Greek salad"
+  },
+  "story": [
+    "Aubergine and spiced meat were being layered together in Baghdad in the 1200s, in a dish that looks like an ancestor of this one. The name came to Greek from Arabic by way of Turkish. Versions are eaten across the Balkans and the Middle East.",
+    "The creamy top is modern. Nikolaos Tselementes, a Greek chef trained in French cooking, added béchamel in his cookbook in the 1920s, and that became the Greek moussaka people know. In Turkey, musakka has no white sauce at all. Tselementes also wrote a version without meat or dairy for Orthodox fast days."
+  ],
+  "sources": [
+    {
+      "title": "Everything you need to know about moussaka, National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/everything-you-need-to-know-about-moussaka-classic-greek-dish"
+    },
+    {
+      "title": "Moussaka, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moussaka"
+    }
+  ],
+  "origins": ["greece"],
+  "families": ["savoury-bakes"],
+  "related": [
+    {
+      "slug": "dolma",
+      "why": "Vine leaves with rice and herbs, found on many of the same tables."
+    },
+    {
+      "slug": "meat-pie",
+      "why": "Another baked dish of minced meat, with pastry in place of aubergine."
+    }
+  ],
+  "photo": {
+    "file": "moussaka",
+    "alt": "An oval white dish of moussaka with a browned béchamel top and a sprig of parsley, seen from above",
+    "author": "Arne Buss",
+    "licence": "Unsplash Licence",
+    "licenceUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/baked-dish-with-cheese-and-bread-garnish-ZYFdlqvNWFg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Moussaka",
+      "author": "Matt Moran, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/baked-moussaka/84rqp5152",
+      "minutes": 105,
+      "serves": "8",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Fry sliced aubergine, or a mix with courgette and potato. Cook the lamb with cinnamon and red wine until nearly dry. The topping is a custard with six eggs in it.",
+      "ingredients": [
+        ["1 kg", "aubergine"],
+        ["1 kg", "minced lamb"],
+        ["2", "onions"],
+        ["3 cloves", "garlic"],
+        ["500 g tin", "chopped tomatoes"],
+        ["1/2 cup", "tomato passata"],
+        ["3/4 cup", "red wine"],
+        ["1 tsp each", "cinnamon and oregano"],
+        ["1/2 tsp, plus a pinch", "nutmeg"],
+        ["1/2 bunch", "parsley"],
+        ["100 g, plus more for frying", "butter"],
+        ["1/2 cup, plus 2 tbsp", "plain flour"],
+        ["4 cups", "milk"],
+        ["6", "eggs"],
+        ["200 g", "Parmesan cheese"]
+      ]
+    },
+    {
+      "title": "Slow-cooked lamb moussaka",
+      "author": "Kirrily La Rosa, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/moussaka/ehjybeqm2",
+      "minutes": 225,
+      "serves": "8",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Pieces of lamb shoulder simmer for hours in place of mince. Soak the aubergine in water before frying, and top it with a cheese sauce.",
+      "ingredients": [
+        ["1.5 kg", "lamb shoulder"],
+        ["1.5 kg", "aubergine"],
+        ["800 g", "tinned tomatoes"],
+        ["125 ml", "dry red wine"],
+        ["1 large", "onion"],
+        ["1", "carrot"],
+        ["1 stalk", "celery"],
+        ["2 cloves", "garlic"],
+        ["2 tbsp", "tomato paste"],
+        ["1", "cinnamon stick"],
+        ["1 tsp", "ground allspice"],
+        ["1 sprig", "rosemary"],
+        ["80 g", "butter"],
+        ["75 g", "plain flour"],
+        ["500 ml", "milk"],
+        ["100 g", "kefalograviera cheese"],
+        ["2 yolks", "eggs"],
+        ["185 ml", "olive oil"]
+      ]
+    }
+  ],
+  "variations": []
+}

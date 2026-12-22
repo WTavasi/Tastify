@@ -110,7 +110,8 @@
       "chilies",
       "jalapeño chilli",
       "habanero chilli",
-      "bird’s eye chilli"
+      "bird’s eye chilli",
+      "jalapeños"
     ]
   },
   {
@@ -281,7 +282,7 @@
   {
     "slug": "sausage",
     "name": "Sausage",
-    "also": ["smoked sausage"]
+    "also": ["smoked sausage", "chorizo"]
   },
   {
     "slug": "eggs",
@@ -529,7 +530,7 @@
   {
     "slug": "maize-flour",
     "name": "maize flour",
-    "also": ["maize meal", "cornmeal"]
+    "also": ["maize meal", "cornmeal", "masa harina"]
   },
   {
     "slug": "masarepa",
@@ -844,5 +845,99 @@
   {
     "slug": "golden-syrup",
     "name": "golden syrup"
+  },
+  {
+    "slug": "aubergine",
+    "name": "aubergine",
+    "also": ["eggplant"]
+  },
+  {
+    "slug": "chickpeas",
+    "name": "chickpeas"
+  },
+  {
+    "slug": "pasta",
+    "name": "pasta",
+    "also": ["macaroni"]
+  },
+  {
+    "slug": "olives",
+    "name": "olives",
+    "also": ["green olives"]
+  },
+  {
+    "slug": "preserved-lemon",
+    "name": "preserved lemon",
+    "also": ["preserved lemons"]
+  },
+  {
+    "slug": "apricots",
+    "name": "apricots",
+    "also": ["dried apricots"]
+  },
+  {
+    "slug": "couscous",
+    "name": "couscous"
+  },
+  {
+    "slug": "achiote",
+    "name": "achiote",
+    "also": ["annatto"]
+  },
+  {
+    "slug": "corn-tortillas",
+    "name": "corn tortillas"
+  },
+  {
+    "slug": "oregano",
+    "name": "oregano"
+  },
+  {
+    "slug": "tomatillos",
+    "name": "tomatillos"
+  },
+  {
+    "slug": "curry-leaves",
+    "name": "curry leaves"
+  },
+  {
+    "slug": "urad-dal",
+    "name": "urad dal",
+    "also": ["black gram"]
+  },
+  {
+    "slug": "chana-dal",
+    "name": "chana dal"
+  },
+  {
+    "slug": "flattened-rice",
+    "name": "flattened rice",
+    "also": ["poha"]
+  },
+  {
+    "slug": "oyster-sauce",
+    "name": "oyster sauce"
+  },
+  {
+    "slug": "fermented-black-beans",
+    "name": "fermented black beans",
+    "also": ["salted black beans"]
+  },
+  {
+    "slug": "worcestershire-sauce",
+    "name": "Worcestershire sauce"
+  },
+  {
+    "slug": "vegemite",
+    "name": "Vegemite"
+  },
+  {
+    "slug": "beer",
+    "name": "beer"
+  },
+  {
+    "slug": "pastry",
+    "name": "pastry",
+    "also": ["shortcrust pastry", "puff pastry"]
   }
 ]

@@ -26,6 +26,10 @@
   "families": ["stuffed-doughs"],
   "related": [
     {
+      "slug": "empanadas",
+      "why": "A baked or fried pastry from Argentina, with spiced beef."
+    },
+    {
       "slug": "momo",
       "why": "A stuffed parcel from the Himalayas, steamed instead of fried."
     },

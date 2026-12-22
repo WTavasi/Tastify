@@ -24,7 +24,7 @@
     }
   ],
   "origins": ["costa-rica", "nicaragua"],
-  "families": ["rice-and-beans", "rice"],
+  "families": ["rice-and-beans", "rice", "breakfasts"],
   "related": [
     {
       "slug": "rice-and-peas",

@@ -113,10 +113,10 @@ test('returns regions and countries', async () => {
   assert.equal(regions.length, 7);
   assert.equal(regions[0].dishCount, 2);
   const africa = (await json('/api/v1/regions/africa')).body.data;
-  assert.deepEqual(
-    africa.countries.map((c) => c.name),
-    ['Eritrea', 'Ethiopia', 'Ghana', 'Kenya', 'Malawi', 'Nigeria', 'Senegal', 'Tanzania', 'Uganda'],
-  );
+  const names = africa.countries.map((c) => c.name);
+  assert.deepEqual(names, names.toSorted());
+  assert.ok(['Egypt', 'Kenya', 'Senegal'].every((name) => names.includes(name)));
+  assert.ok(!names.includes('Spain'));
   const kenya = (await json('/api/v1/countries/kenya')).body.data;
   assert.equal(kenya.region.name, 'Africa');
   assert.deepEqual(

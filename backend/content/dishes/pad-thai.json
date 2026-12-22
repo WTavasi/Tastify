@@ -1,0 +1,109 @@
+{
+  "slug": "pad-thai",
+  "name": "Pad thai",
+  "otherNames": ["Phat thai", "Phad thai"],
+  "summary": "Rice noodles stir-fried with egg, prawns or chicken and tamarind, finished with peanuts and lime.",
+  "facts": {
+    "cooked": "Stir-fried quickly over high heat",
+    "tastes": "Sweet, sour and salty at once",
+    "servedWith": "Bean sprouts, crushed peanuts, chilli and lime"
+  },
+  "story": [
+    "Pad thai is younger than it looks. Stir-fried noodles came to Thailand with Chinese traders centuries ago, but this dish became famous around the Second World War. The prime minister, Plaek Phibunsongkhram, wanted a national culture strong enough to keep the country independent.",
+    "His government ran a campaign called “Noodle is Your Lunch”, handing out recipes and free noodle carts. One historian says he chose this version because his housekeeper made it and he liked it. Eating noodles was also a way to save rice, which was short."
+  ],
+  "sources": [
+    {
+      "title": "The oddly autocratic roots of pad Thai, Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/who-invented-pad-thai"
+    },
+    {
+      "title": "Pad thai, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pad_thai"
+    }
+  ],
+  "origins": ["thailand"],
+  "families": ["wok-dishes"],
+  "related": [
+    {
+      "slug": "nasi-goreng",
+      "why": "Fast, hot and a little sweet, with rice instead of noodles."
+    },
+    {
+      "slug": "laksa",
+      "why": "More rice noodles and prawns, this time in a spicy soup."
+    },
+    {
+      "slug": "satay",
+      "why": "More peanuts, as a sauce for grilled skewers."
+    }
+  ],
+  "photo": {
+    "file": "pad-thai",
+    "alt": "A white plate of pad thai with prawns, bean sprouts, crushed peanuts and a wedge of lime, on a wooden table",
+    "author": "UNDO KIM",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/authentic-pad-thai-dish-with-shrimp-and-bean-sprouts-34723305/",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Pad thai with prawns",
+      "author": "Jay Phao-Chinda, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/pad-thai/hbdxhi7fd",
+      "minutes": 30,
+      "serves": "2",
+      "difficulty": "Medium",
+      "diets": ["dairy-free"],
+      "summary": "Boil tamarind and palm sugar into a sticky sauce. Soak the noodles for half an hour first. After that everything happens fast in one wok.",
+      "ingredients": [
+        ["200 g", "flat rice noodles"],
+        ["6 large", "green prawns"],
+        ["10 g", "dried shrimp"],
+        ["2", "eggs"],
+        ["40 g", "firm tofu"],
+        ["40 g", "preserved radish"],
+        ["100 g", "bean sprouts"],
+        ["1/4", "red onion"],
+        ["A handful", "garlic chives"],
+        ["100 g", "tamarind pulp"],
+        ["200 g", "palm sugar"],
+        ["50 g", "caster sugar"],
+        ["150 ml", "Thai seasoning soy sauce"],
+        ["To serve", "roasted peanuts, chilli powder and lime"],
+        ["40 ml", "vegetable oil"]
+      ]
+    },
+    {
+      "title": "Chicken pad thai",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/chicken-pad-thai/",
+      "video": "Pvl8LIDOhWw",
+      "minutes": 30,
+      "serves": "2 to 3",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "A home version with ingredients from an ordinary supermarket. Mix the sauce first, have everything chopped, and do not leave the soaked noodles sitting around.",
+      "ingredients": [
+        ["125 g", "dried rice noodles"],
+        ["150 g", "chicken breast"],
+        ["2", "eggs"],
+        ["1/2 cup", "firm tofu"],
+        ["1 1/2 cups", "bean sprouts"],
+        ["1/4 cup", "garlic chives"],
+        ["1/2", "onion"],
+        ["2 cloves", "garlic"],
+        ["1 1/2 tbsp", "tamarind purée"],
+        ["3 tbsp", "brown sugar"],
+        ["2 tbsp", "fish sauce"],
+        ["1 1/2 tbsp", "oyster sauce"],
+        ["1/4 cup", "peanuts"],
+        ["To serve", "lime"],
+        ["2 to 3 tbsp", "vegetable oil"]
+      ]
+    }
+  ],
+  "variations": []
+}

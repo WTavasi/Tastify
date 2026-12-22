@@ -1,0 +1,116 @@
+{
+  "slug": "adobo",
+  "name": "Adobo",
+  "otherNames": ["Philippine adobo", "Adobong manok", "Adobong baboy"],
+  "summary": "Chicken or pork braised in vinegar, soy sauce and garlic until the sauce turns dark and glossy.",
+  "facts": {
+    "cooked": "Marinated, browned and simmered in one pot",
+    "tastes": "Sharp, salty and garlicky, with black pepper",
+    "servedWith": "Steamed rice"
+  },
+  "story": [
+    "Filipinos were cooking with vinegar and salt long before the Spanish arrived, because it kept food from spoiling in the heat. The Spanish saw something like their own marinade and used the same word for it. A dictionary from 1613 calls it “adobo of the natives”.",
+    "It is less a recipe than a method, and every household has its own. The white version uses salt in place of soy sauce. Some cooks add coconut milk, and in Batangas and Laguna turmeric turns it yellow. Vinegar also makes it a good dish to pack for a journey."
+  ],
+  "sources": [
+    {
+      "title": "Philippine adobo, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Philippine_adobo"
+    }
+  ],
+  "origins": ["philippines"],
+  "families": ["stews"],
+  "related": [
+    {
+      "slug": "tagine",
+      "why": "Another slow pot named with a borrowed word, sweet with fruit instead of sharp."
+    },
+    {
+      "slug": "nasi-goreng",
+      "why": "Soy sauce and garlic again, from the islands to the south."
+    }
+  ],
+  "photo": {
+    "file": "adobo",
+    "alt": "A pan of dark pork adobo with halved boiled eggs around the edge and a bowl of white rice beside it, seen from directly above",
+    "author": "Eiliv Aceron",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/mouthwatering-pork-adobo-with-eggs-beside-the-bowl-of-rice-6896058/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Chicken adobo",
+      "author": "Panlasang Pinoy",
+      "url": "https://panlasangpinoy.com/filipino-chicken-adobo-recipe/",
+      "video": "FWjp0ieChzs",
+      "variation": "itim",
+      "minutes": 120,
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "Marinate the chicken in soy sauce and garlic for an hour, then brown it. Simmer with peppercorns and bay, and add the vinegar near the end.",
+      "ingredients": [
+        ["about 900 g", "chicken pieces"],
+        ["4 tbsp", "soy sauce"],
+        ["4 1/2 tbsp", "white vinegar"],
+        ["10 cloves", "garlic"],
+        ["3", "bay leaves"],
+        ["1 tsp", "whole peppercorns"],
+        ["1 tsp", "sugar"],
+        ["1 1/2 cups", "water"],
+        ["4 tbsp", "cooking oil"]
+      ]
+    },
+    {
+      "title": "Chicken adobo with coconut milk",
+      "author": "Yasmin Newman, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/chicken-and-coconut-milk-adobo-adobong-manok-sa-gata/vugobhflo",
+      "variation": "gata",
+      "timeNote": "65 minutes, plus at least 3 hours to marinate",
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "Everything goes into one bowl to marinate, then into one pot. Take the chicken out while the sauce boils down, so that it stays tender.",
+      "ingredients": [
+        ["1 whole, jointed", "chicken"],
+        ["400 ml", "coconut milk"],
+        ["170 ml", "coconut or rice vinegar"],
+        ["60 ml", "soy sauce"],
+        ["6 cloves", "garlic"],
+        ["3 cm piece", "turmeric or ginger"],
+        ["3", "bay leaves"],
+        ["3", "bird’s eye chillies"],
+        ["1 tsp", "black pepper"],
+        ["To serve", "steamed rice"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "itim",
+      "name": "Adobong itim",
+      "place": "Philippines",
+      "cooked": "Simmered with soy sauce",
+      "tastes": "Dark, salty and sharp",
+      "difference": "The most common kind today. Itim means black."
+    },
+    {
+      "slug": "puti",
+      "name": "Adobong puti",
+      "place": "Philippines",
+      "cooked": "Seasoned with salt, not soy sauce",
+      "tastes": "Cleaner and more sour",
+      "difference": "A rarer version. Puti means white."
+    },
+    {
+      "slug": "gata",
+      "name": "Adobo sa gata",
+      "place": "Philippines",
+      "cooked": "Finished with coconut milk",
+      "tastes": "Creamy and mellow",
+      "difference": "Coconut milk softens the vinegar."
+    }
+  ]
+}

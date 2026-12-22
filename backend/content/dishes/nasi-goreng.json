@@ -20,8 +20,12 @@
     }
   ],
   "origins": ["indonesia", "malaysia"],
-  "families": ["rice"],
+  "families": ["rice", "wok-dishes"],
   "related": [
+    {
+      "slug": "pad-thai",
+      "why": "Thailand’s quick stir-fry, with rice noodles and tamarind."
+    },
     {
       "slug": "satay",
       "why": "Grilled skewers from the same tables, also glazed with sweet soy sauce."

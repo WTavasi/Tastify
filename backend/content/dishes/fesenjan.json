@@ -26,6 +26,10 @@
   "families": ["stews"],
   "related": [
     {
+      "slug": "tagine",
+      "why": "Morocco’s slow-cooked pot, which also pairs meat with fruit."
+    },
+    {
       "slug": "plov",
       "why": "Rice from Central Asia that also mixes savoury with fruit."
     },

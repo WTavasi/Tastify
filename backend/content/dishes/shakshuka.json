@@ -1,0 +1,93 @@
+{
+  "slug": "shakshuka",
+  "name": "Shakshuka",
+  "otherNames": ["Shakshouka", "Chakchouka"],
+  "summary": "Eggs cooked in a pan of tomatoes and peppers, and eaten straight from it with bread.",
+  "facts": {
+    "cooked": "Sauce first, then eggs cracked into it",
+    "tastes": "Sweet peppers, tangy tomato and soft yolk",
+    "servedWith": "Bread to mop up the sauce"
+  },
+  "story": [
+    "Shakshuka comes from the Maghreb, and is eaten all over North Africa and the Middle East. In Tunisian Arabic the name means “mixed”. Others hear the sound of the pan in it, from a verb for bubbling and sizzling.",
+    "Food writers disagree about its past. One theory ties it to an Ottoman vegetable dish called şakşuka. Another puts it in a wide family of Mediterranean vegetable stews that includes ratatouille. Tunisian cooks may add potatoes, broad beans or artichokes, and in Algeria it is often a side dish."
+  ],
+  "sources": [
+    {
+      "title": "Shakshouka, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shakshouka"
+    }
+  ],
+  "origins": ["tunisia", "algeria"],
+  "families": ["breakfasts"],
+  "related": [
+    {
+      "slug": "koshari",
+      "why": "Egypt’s favourite use for tomato sauce, poured over rice, lentils and pasta."
+    },
+    {
+      "slug": "khachapuri",
+      "why": "Another egg to break into with a piece of bread."
+    }
+  ],
+  "photo": {
+    "file": "shakshuka",
+    "alt": "A black pan of shakshuka with eggs set in red tomato and pepper sauce, scattered with parsley, seen from directly above",
+    "author": "Nataliya Vaitkevich",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/overhead-shot-of-shakshuka-in-a-pan-6275160/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Tunisian baked eggs",
+      "author": "Anneka Manning, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/tunisian-baked-eggs-shakshuka/g6pvitrri",
+      "minutes": 52,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["vegetarian"],
+      "summary": "Soften peppers and onion slowly, then add cumin, chilli and tomatoes. Bake the eggs in the sauce with spoonfuls of garlic yoghurt around them.",
+      "ingredients": [
+        ["6", "eggs"],
+        ["2 cans, 400 g each", "tomatoes"],
+        ["2", "red peppers"],
+        ["1", "red onion"],
+        ["1 tsp", "ground cumin"],
+        ["1/2 tsp", "chilli flakes"],
+        ["200 g", "Greek-style yoghurt"],
+        ["1 clove", "garlic"],
+        ["2 tsp", "lemon juice"],
+        ["1/2 cup", "coriander leaves"],
+        ["1 tbsp", "olive oil"]
+      ]
+    },
+    {
+      "title": "Shakshuka",
+      "author": "Nagi Maehashi, RecipeTin Eats",
+      "url": "https://www.recipetineats.com/shakshuka-baked-eggs/",
+      "video": "hsYgYOihP8c",
+      "minutes": 30,
+      "serves": "2 to 3",
+      "difficulty": "Easy",
+      "diets": ["dairy-free"],
+      "summary": "One pan, half an hour. Simmer the sauce until it holds a dent, crack in the eggs, and finish in the oven or under a lid on the hob.",
+      "ingredients": [
+        ["4 to 6", "eggs"],
+        ["1 can, 400 g", "crushed tomatoes"],
+        ["1", "fresh tomato"],
+        ["1 small", "red pepper"],
+        ["1 small", "red onion"],
+        ["1 clove", "garlic"],
+        ["1 tbsp", "tomato paste"],
+        ["125 ml", "chicken or vegetable stock"],
+        ["1 tsp each", "paprika and cumin"],
+        ["1/4 tsp", "cayenne pepper"],
+        ["2 tbsp", "parsley or coriander"],
+        ["2 tbsp", "olive oil"]
+      ]
+    }
+  ],
+  "variations": []
+}

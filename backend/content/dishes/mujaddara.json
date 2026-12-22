@@ -23,6 +23,10 @@
   "families": ["rice"],
   "related": [
     {
+      "slug": "koshari",
+      "why": "Egypt’s rice and lentils, with pasta and tomato sauce as well."
+    },
+    {
       "slug": "pilau",
       "why": "Another pot of rice that takes its colour and depth from patiently browned onions."
     }
