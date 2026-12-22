@@ -1,7 +1,17 @@
 import { html } from './html.js';
 import { IDEAS } from '../search/index.js';
 import { duration } from '../wording.js';
-import { dishFacts, facts, layout, photo, places, plates, regionOf, searchBar } from './parts.js';
+import {
+  dishFacts,
+  facts,
+  layout,
+  photo,
+  places,
+  plates,
+  regionOf,
+  searchBar,
+  stallPhoto,
+} from './parts.js';
 
 export { dishes } from './dishes.js';
 export { country, region, regions } from './places.js';
@@ -21,13 +31,14 @@ export function home(catalogue) {
         ${searchBar()}
         <div class="ideas"><span id="ideas">Try</span><ul aria-labelledby="ideas">${IDEAS.map((idea) => html`<li><a href="/dishes?${new URLSearchParams({ q: idea })}">${idea}</a></li>`)}</ul></div>
       </div>
-      <section class="stalls" aria-label="A dish from each region">${stalls.map(
+      <section class="stalls" aria-label="A dish from each region" data-stalls>${stalls.map(
         ({ region, dish }) => html`
         <article class="stall" data-region="${region.slug}"><h2><a href="/regions/${region.slug}">${region.name}</a></h2>
-          <a class="serve" href="/dishes/${dish.slug}"><span><b>${dish.name}</b>${places(dish)}</span>${photo(dish, { sizes: '(max-width: 760px) 48vw, 30vw', eager: true })}</a>
+          <a class="serve" href="/dishes/${dish.slug}"><span class="words"><b>${dish.name}</b><span class="from">${places(dish)}</span><span class="about">${dish.summary}</span></span><span class="window">${stallPhoto(dish)}</span></a>
         </article>`,
       )}
       </section>
+      <div class="steer"></div>
       <section class="block"><h2 class="big">${rice.headline}</h2>
         ${plates(rice.dishes, (dish) => dishFacts(dish, ['cooked', 'tastes']), 'h3')}
         <p class="more"><a class="button" href="/families/rice">Compare all four</a></p>

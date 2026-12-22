@@ -17,6 +17,12 @@ export const photo = (dish, { sizes, eager = false }) =>
     ? html`<img class="plate" src="/images/dishes/${dish.photo.file}-800.webp" srcset="/images/dishes/${dish.photo.file}-480.webp 480w, /images/dishes/${dish.photo.file}-800.webp 800w" sizes="${sizes}" width="800" height="800" alt="${dish.photo.alt}" ${eager ? html`fetchpriority="high"` : html`loading="lazy"`}>`
     : html`<span class="plate plate-empty" aria-hidden="true">${dish.name}</span>`;
 
+/** The wide photo in a homepage stall. */
+export const stallPhoto = (dish) =>
+  dish.photo
+    ? html`<img src="/images/dishes/${dish.photo.file}-wide-640.webp" srcset="/images/dishes/${dish.photo.file}-wide-640.webp 640w, /images/dishes/${dish.photo.file}-wide-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" width="1200" height="800" alt="${dish.photo.alt}" fetchpriority="high">`
+    : html`<span class="no-photo" aria-hidden="true">Photo to come</span>`;
+
 export const facts = (list) =>
   html`<dl class="facts">${list.map(([label, value]) => html`<div><dt>${label}</dt><dd>${value}</dd></div>`)}</dl>`;
 export const dishFacts = (dish, keys = FACTS.map(([key]) => key)) =>

@@ -6,7 +6,7 @@ const layout = (page) =>
   page.evaluate(() =>
     [
       ...document.querySelectorAll(
-        'header, .seek, .seek input, .top nav a, main, main *:not(iframe, .video *, .hits, .hits *, #filters, #filters *), footer, footer *',
+        'header, .seek, .seek input, .top nav a, main, main *:not(iframe, .video *, .hits, .hits *, .stalls *, #filters, #filters *), footer, footer *',
       ),
     ]
       .map((node) => {
@@ -34,6 +34,8 @@ for (const path of [
 ]) {
   test(`${path} is accessible, fits the screen and shows its images`, async ({ page }) => {
     const errors = [];
+    // Words fading in and out would be measured at a random moment.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
     page.on('pageerror', (error) => errors.push(error.message));
     page.on(
       'console',
@@ -48,11 +50,12 @@ for (const path of [
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth - document.body.offsetWidth),
     ).toBe(0);
-    for (const image of await page.locator('img').all()) {
+    for (const image of await page.locator('img:not([aria-hidden] *)').all()) {
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate((node) => node.naturalWidth)).toBeGreaterThan(0);
       const box = await image.evaluate((node) => [node.offsetWidth, node.offsetHeight]);
-      expect(Math.abs(box[0] - box[1])).toBeLessThanOrEqual(1);
+      const isWide = await image.evaluate((node) => Boolean(node.closest('.window')));
+      expect(Math.abs(box[0] - box[1] * (isWide ? 1.5 : 1))).toBeLessThanOrEqual(1);
     }
     expect(errors).toEqual([]);
   });
@@ -301,17 +304,141 @@ test('the same fact lines up across dishes', async ({ page }) => {
   expect(tops[0]).toEqual(tops[1]);
 });
 
-test('a plate rises when reached by keyboard', async ({ page }) => {
-  await page.goto('/');
-  const stall = page.locator('.serve').first();
-  const top = () =>
-    stall.locator('img').evaluate((node) => node.getBoundingClientRect().top + scrollY);
-  const height = await stall.locator('img').evaluate((node) => node.offsetHeight);
-  const before = await top();
-  await page.locator('.stall h2 a').first().focus();
-  await page.keyboard.press('Tab');
-  await expect(stall).toBeFocused();
-  await expect.poll(async () => Math.round(before - (await top()))).toBe(Math.round(height * 0.06));
+test.describe('the homepage stalls', () => {
+  const heading = (page) => page.getByRole('button', { name: 'Europe', exact: true });
+  // The row joins up with copies of itself, so the open stall may be a copy.
+  const isOpen = (page, region) =>
+    page
+      .locator(`.stall[data-region=${region}]`)
+      .evaluateAll((all) =>
+        all.some((stall) => Number(stall.style.getPropertyValue('--grown')) > 0.99),
+      );
+  const places = (page) =>
+    page.locator('.stall').evaluateAll((all) => all.map((stall) => stall.style.transform).join());
+  const watch = async (page) => {
+    await page.goto('/');
+    await page
+      .locator('.stalls')
+      .evaluate((node) => scrollTo(0, node.getBoundingClientRect().top + scrollY - 60));
+    await page.mouse.move(5, 5);
+  };
+  const point = async (page) => {
+    const { x, y, width, height } = await page.locator('.stalls').boundingBox();
+    return [x + width / 2, y + height * 0.7];
+  };
+
+  test('move by themselves, slow to a stop when pointed at, then carry on', async ({
+    page,
+    isMobile,
+  }) => {
+    test.skip(isMobile, 'phones have no pointer');
+    await watch(page);
+    const start = await places(page);
+    await expect.poll(() => places(page), { timeout: 5000 }).not.toBe(start);
+    await page.mouse.move(...(await point(page)));
+    const atOnce = await places(page);
+    await page.waitForTimeout(300);
+    expect(await places(page), 'slows rather than stopping dead').not.toBe(atOnce);
+    await page.waitForTimeout(2500);
+    const stopped = await places(page);
+    await page.waitForTimeout(500);
+    expect(await places(page)).toBe(stopped);
+    await page.mouse.move(5, 5);
+    await expect.poll(() => places(page)).not.toBe(stopped);
+  });
+
+  test('can be paused, chosen and stepped through', async ({ page }) => {
+    await watch(page);
+    await page.getByRole('button', { name: 'Pause' }).click();
+    await heading(page).click();
+    await expect.poll(() => isOpen(page, 'europe')).toBe(true);
+    await expect(heading(page)).toHaveAttribute('aria-current', 'true');
+    const told = page.locator('.stall[data-region=europe] .about');
+    await expect
+      .poll(() => told.evaluateAll((all) => all.map((node) => getComputedStyle(node).opacity)))
+      .toContain('1');
+    await page.getByRole('button', { name: 'Previous region' }).click();
+    await expect.poll(() => isOpen(page, 'south-asia')).toBe(true);
+    await page.keyboard.press('ArrowRight');
+    await expect.poll(() => isOpen(page, 'europe')).toBe(true);
+    const stopped = await places(page);
+    await page.waitForTimeout(4000);
+    expect(await places(page), 'stays paused').toBe(stopped);
+  });
+
+  test('open when reached by keyboard', async ({ page }) => {
+    await page.goto('/');
+    const top = () =>
+      page
+        .locator('.stall h2 a')
+        .first()
+        .evaluate((node) => node.getBoundingClientRect().top + scrollY);
+    const before = await top();
+    for (const region of ['africa', 'south-asia', 'europe']) {
+      await page.locator(`.stall[data-region=${region}] h2 a`).first().focus();
+      await page.keyboard.press('Tab');
+      await expect(page.locator(`.stall[data-region=${region}] .serve`).first()).toBeFocused();
+      await expect.poll(() => isOpen(page, region)).toBe(true);
+    }
+    expect(await top(), 'names stay level').toBe(before);
+  });
+
+  test('can be dragged without opening a dish, and pressed to open one', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await watch(page);
+    await page.getByRole('button', { name: 'South Asia', exact: true }).click();
+    const [x, y] = await point(page);
+    await page.mouse.move(x, y);
+    await page.mouse.down();
+    await page.mouse.move(x - 120, y, { steps: 5 });
+    await page.mouse.up();
+    await expect.poll(() => isOpen(page, 'europe')).toBe(true);
+    await expect(page).toHaveURL('/');
+    await page.mouse.click(x, y);
+    await expect(page).toHaveURL(/\/dishes\/paella$/);
+  });
+
+  test('stay still for people who ask for less movement', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await watch(page);
+    await expect(page.getByRole('button', { name: 'Play' })).toBeVisible();
+    const start = await places(page);
+    await page.waitForTimeout(3000);
+    expect(await places(page)).toBe(start);
+  });
+
+  test('start exactly where the page first drew them', async ({ page }) => {
+    const boxes = () =>
+      page.evaluate(() =>
+        [...document.querySelectorAll('.stall:not([aria-hidden]), .steer, .steer ~ *')].map(
+          (node) => {
+            const { x, y, height } = node.getBoundingClientRect();
+            return [x, y, height].map(Math.round);
+          },
+        ),
+      );
+    // Hold the script back to see the page as it first appears.
+    let send;
+    const ready = new Promise((resolve) => (send = resolve));
+    await page.route('**/js/moving-stalls.js', async (route) => {
+      await ready;
+      await route.continue();
+    });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/', { waitUntil: 'commit' });
+    await page.locator('.foot').waitFor();
+    await expect(page.locator('.stalls')).toHaveCSS('display', 'flex');
+    await page.evaluate(() => document.fonts.ready);
+    const before = await boxes();
+    send();
+    await page.getByRole('button', { name: 'Play' }).waitFor();
+    // A stall waiting off the screen may move to the other side of it.
+    const width = page.viewportSize().width;
+    const after = await boxes();
+    before.forEach((box, index) => {
+      if (box[0] < width * 0.8 || index > 2) expect(after[index]).toEqual(box);
+    });
+  });
 });
 
 test.describe('without JavaScript', () => {

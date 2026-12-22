@@ -1,6 +1,6 @@
 ---
 name: Tastify
-description: A street market of the world's food. Bold stalls of colour, plates of food and plenty of white.
+description: A street market of the world's food. Bold stalls of colour, food up close and plenty of white.
 colors:
   ink: "#22180F"
   paper: "#FFFFFF"
@@ -83,12 +83,11 @@ Bricolage Grotesque throughout, served from our own site: extra bold for heading
 
 ## Food images
 
-- Every dish photo sits in a circle, like a plate.
+- A dish photo sits in a whole circle, like a plate.
 - Choose photos taken from directly above. A high angle is the second choice, and side-on photos are avoided.
 - Crop close to the plate so the food fills the circle, with few props or hands in view.
 - Photos can come from anywhere that clearly allows our use, such as Unsplash or Creative Commons. A photo found through a general web search is not enough. Read the photographer's description to confirm it shows the right dish.
-- In the homepage stalls the circle sits low, with roughly its bottom third hidden below the edge of the stall. It rises slightly when pointed at or reached by keyboard.
-- Elsewhere the whole circle is shown.
+- The homepage stalls are the exception. Their photos are wide and fill the shopfront's window from edge to edge.
 - When there is no trustworthy photo, the circle is a plain colour with the dish's name. Never show a different food instead.
 
 ## Background
@@ -98,14 +97,28 @@ White areas have an extremely faint texture of small flecks, like market wrappin
 ## Layout
 
 - Design for phones first, and give desktop the same care because it is expected to be the main way people visit.
-- On desktop the stalls are columns. On phones they stack as full-width bands.
 - Comparisons are columns on desktop. On phones they stack, with the same facts in the same order.
 - **Nothing jumps.** Opening, searching or refreshing something never moves the rest of the page. Search results and photo credits open over the page, and space for images is reserved before they load.
 - One spacing scale, one corner size for controls, and square edges for stalls.
 
+## Stalls
+
+The homepage stalls stand in one row, like shopfronts on a market street.
+
+- Each has its region's colour and words above, and a window on the food below, meeting in a straight edge.
+- The stall in the middle is open wide. Its neighbours are narrower, so there is always more to see on both sides.
+- As a stall opens, one line about its dish fades in. The space for it is always kept.
+- On phones the open stall takes most of the screen, with a sliver of its neighbours on each side.
+- Controls sit centred underneath: back, one dot for each region, next, and pause. On phones the dots are left out once there are more than five regions.
+
 ## Movement
 
-Movement only answers something a visitor does, such as a plate rising slightly when pointed at. It is switched off for people who ask their device for less motion.
+Movement helps people see what is there, or answers something they did. It is never only decoration.
+
+- The stalls are the one thing that moves by itself. They travel from left to right at a steady, slow pace, about eight seconds for each region.
+- They slow to a stop when pointed at, and wait while someone uses the keyboard on them or types in the search bar. They gather pace again afterwards.
+- People can drag, swipe, use the arrow keys, or press Pause.
+- They start paused for people who ask their device for less motion, and other movement is switched off.
 
 ## Writing
 
@@ -117,7 +130,7 @@ Plain, friendly and specific. Buttons say what they do. Empty results suggest wh
 - Video or sound that plays by itself
 - Endless rows of identical cards
 - Long life stories before the food
-- Decorative animation, gradients and shadows
+- Movement with no purpose, gradients and shadows
 - Flags or stereotypes standing in for a culture
 - Vague marketing claims, or anything on the site that is not true
 - Small all-capital labels above headings

@@ -13,7 +13,6 @@ Each step ends with something that works and can be looked at.
 
 | Question | Needed by |
 | --- | --- |
-| How do seven stalls fit neatly on desktop? | Step 3 |
 | Does TheMealDB's free use cover a public site? | Before importing its data |
 | Does the database file work on Vercel, and do the free plan's rules cover this site? | Test version |
 | Which domain, and a neutral contact address on it? | Launch |

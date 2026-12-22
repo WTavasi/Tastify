@@ -14,6 +14,12 @@
 | Photo credits | `/credits` | Every photographer and licence |
 | Not found | any other address | What happened, with links to the dishes and regions |
 
+## The market street
+
+![The homepage stalls, with South Asia open in the middle](images/home.jpg)
+
+The homepage stalls move slowly past. Each one opens as it reaches the middle and shows a line about its dish. They slow to a stop when pointed at, and can be dragged, swiped, stepped through or paused. They start paused for people who ask their device for less motion.
+
 ## Search
 
 ![Suggestions grouped into dishes, ingredients and more](images/suggestions.jpg)

@@ -139,7 +139,7 @@ p {
   background: #4d3b2b;
   color: #fff;
 }
-:is(.plate-link, .serve):active .plate {
+:is(.plate-link .plate, .window img):is(a:active *) {
   filter: brightness(0.85);
 }
 
@@ -404,53 +404,202 @@ main:focus {
   outline-offset: -4px;
 }
 
-/* Stalls. Plates sit low and rise a little when pointed at. */
+/* Stalls. Each is a shopfront: the region's colour and words above, a window on the food below.
+   The one in the middle is open wide. moving-stalls.js reads the two widths from here. */
+@property --open {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 0px;
+}
+@property --shut {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 0px;
+}
 .stalls {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(0, 1fr);
+  --words: 9.5rem;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  container-type: inline-size;
+  height: min(70vh, 38rem);
+  min-height: 31rem;
+  overflow: auto hidden;
 }
 .stall {
-  position: relative;
-  overflow: clip;
-  height: min(66vh, 36rem);
-  min-height: 29rem;
+  --side: 1.75rem;
+  --open: 48cqi;
+  --shut: 26cqi;
+  /* How far a stall is open, how readable its words are, and whether its name shows: 0 to 1 */
+  --grown: 0;
+  --told: 0;
+  --named: 1;
+  flex: none;
   display: flex;
   flex-direction: column;
+  width: var(--shut);
+  height: 100%;
+  overflow: clip;
+}
+.stall:nth-child(2) {
+  --grown: 1;
+  --told: 1;
+  width: var(--open);
 }
 .stall h2 {
-  font-size: clamp(1.4rem, 2.4vw, 2.25rem);
-  padding: 1.5rem 1.75rem 0;
+  padding: 1.4rem var(--side) 0;
+  font-size: clamp(1.5rem, 2.2vw, 2.1rem);
+}
+.stall :is(h2 a, b, .from) {
+  white-space: nowrap;
+  overflow: clip;
+  text-overflow: ellipsis;
 }
 .stall h2 a {
+  max-width: 100%;
   text-decoration: none;
 }
-.stall h2 a:hover {
-  text-decoration: underline;
-}
-.stall h2 a:focus-visible {
-  outline-offset: 3px;
-}
-.serve {
-  flex: 1;
-  padding: 0.75rem 1.75rem;
-  text-decoration: none;
-}
-.serve span {
-  position: relative;
-  z-index: 1;
-}
-.serve b {
-  display: block;
-  font-weight: 600;
-  font-size: 1.25rem;
-}
+.stall h2 a:hover,
 .serve:hover b {
   text-decoration: underline;
 }
-.serve:focus-visible {
-  outline-offset: -5px;
+.stall h2 a:focus-visible {
+  outline-offset: -3px;
 }
+.stall :is(h2, b, .from) {
+  opacity: var(--named);
+}
+.serve {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+.serve:focus-visible {
+  outline: 0;
+}
+.serve:focus-visible::after {
+  content: '';
+  position: absolute;
+  inset: 0.25rem;
+  border: 3px solid #fff;
+  outline: 3px solid var(--ink);
+}
+.words {
+  flex: none;
+  height: var(--words);
+  padding: 0.5rem var(--side) 1rem;
+}
+.words b,
+.from {
+  display: block;
+}
+.words b {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+/* As wide as an open stall, so the words never rearrange while it opens */
+.about {
+  display: block;
+  width: min(var(--open) - 2 * var(--side), 32rem);
+  margin-top: 0.5rem;
+  line-height: 1.4;
+  opacity: var(--told);
+}
+.window {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  container-type: size;
+}
+/* The photo keeps its place while the window opens round it, then comes a little closer */
+.window img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(var(--open), 159cqh, 106cqw);
+  max-width: none;
+  transform: translate(-50%, -50%) scale(calc(0.95 + 0.1 * var(--grown)));
+}
+.no-photo {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  background: var(--ink);
+  color: #fff;
+}
+.stalls[data-moving] {
+  overflow: clip;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.stalls[data-moving] .stall {
+  position: absolute;
+  inset: 0 auto auto 0;
+  will-change: transform, width;
+}
+.stalls.held {
+  cursor: grabbing;
+}
+
+/* Controls for the stalls. The space is kept from the start, so nothing moves when they arrive. */
+.steer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  height: 4rem;
+  padding: 0.6rem var(--pad) 0;
+}
+.steer button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: var(--corner);
+  background: none;
+}
+.steer button:hover {
+  background: #22180f14;
+}
+.steer button:active {
+  background: #22180f2e;
+}
+.steer svg {
+  width: 1.4rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.steer .dot::before {
+  content: '';
+  width: 0.65rem;
+  height: 0.65rem;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+}
+.steer .dot[aria-current]::before {
+  background: var(--ink);
+}
+.steer .hold {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  width: 6rem;
+  font-weight: 600;
+}
+
+/* Plates */
 .plate {
   border-radius: 50%;
   aspect-ratio: 1;
@@ -464,18 +613,6 @@ main:focus {
   background: var(--ink);
   color: #fff;
   font-weight: 600;
-}
-.stall .plate {
-  --low: 33%;
-  position: absolute;
-  width: min(92%, 27rem);
-  left: 50%;
-  bottom: 0;
-  transform: translate(-50%, var(--low));
-  transition: transform 0.35s ease-out;
-}
-.serve:is(:hover, :focus-visible) .plate {
-  transform: translate(-50%, calc(var(--low) - 6%));
 }
 
 /* Dishes side by side */
@@ -824,6 +961,39 @@ dialog::backdrop {
   }
 } /* choices apply at once */
 @media (max-width: 760px) {
+  .stalls {
+    --words: 12.5rem;
+    height: 30rem;
+    min-height: 0;
+  }
+  .stall {
+    --side: 1.25rem;
+    --open: 76cqi;
+    --shut: 12cqi;
+    --named: 0;
+  }
+  .stall h2 {
+    width: var(--open);
+  }
+  .stall:nth-child(2) {
+    --grown: 0;
+    --told: 0;
+    width: var(--shut);
+  }
+  .stall:first-child {
+    --grown: 1;
+    --told: 1;
+    --named: 1;
+    width: var(--open);
+    margin-left: var(--shut);
+  }
+  .stalls[data-moving] .stall {
+    margin: 0;
+  }
+  /* Seven dots do not fit at a comfortable size. Swiping and the arrows still work. */
+  .steer:has(.dot:nth-child(6)) .dot {
+    display: none;
+  }
   .top {
     grid-template-columns: 1fr auto;
     padding-block: 0.75rem 1rem;
@@ -873,34 +1043,6 @@ dialog::backdrop {
   .columns,
   .next {
     grid-template-columns: minmax(0, 1fr);
-  }
-  .stalls {
-    grid-auto-flow: row;
-  }
-  .stall {
-    height: 11rem;
-    min-height: 0;
-  }
-  .stall h2 {
-    max-width: 56%;
-    padding: 1.25rem 0 0 var(--pad);
-  }
-  .serve {
-    padding: 0.4rem 0 0 var(--pad);
-  }
-  .serve span {
-    display: block;
-    max-width: 44%;
-  }
-  .stall .plate {
-    --low: 24%;
-    width: 48%;
-    left: auto;
-    right: 4%;
-    transform: translateY(var(--low));
-  }
-  .serve:is(:hover, :focus-visible) .plate {
-    transform: translateY(calc(var(--low) - 6%));
   }
   .plates {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -954,8 +1096,5 @@ dialog::backdrop {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-  .stall .plate {
-    transition: none;
   }
 }

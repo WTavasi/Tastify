@@ -12,10 +12,10 @@ Tastify began as coursework for *Internet Application Programming*. It is now a 
 
 | Measure | Result |
 | --- | --- |
-| **Automated tests** | 174 passing: 116 for content, search, API and pages, and 58 in the browser |
+| **Automated tests** | 183 passing: 116 for content, search, API and pages, and 67 in the browser |
 | **Accessibility** | No problems found by automatic WCAG 2.2 AA checks, at desktop and phone sizes |
 | **Search** | Answered in about 2 ms on a laptop |
-| **JavaScript** | 13 KB on the homepage, and every page works without it |
+| **JavaScript** | 23 KB on the homepage, and every page works without it |
 
 How these were measured, and what they do not show, is in **[docs/testing.md](docs/testing.md)**.
 
@@ -60,6 +60,7 @@ Each region has its own colour, which follows it to its countries and dishes.
 
 | Feature | What it does |
 | --- | --- |
+| **Homepage stalls** | Regions drift past and open in the middle. Drag, step or pause them |
 | **Regions and countries** | Browse from a part of the world to a country to a dish |
 | **Families** | Compare dishes built on the same idea, side by side |
 | **Dish pages** | A sourced story, variations, recipes and videos |
@@ -85,6 +86,7 @@ See them all: **[docs/features.md](docs/features.md)**. Next are "Surprise me", 
 | Topic | Where |
 | --- | --- |
 | Accessible combobox, delayed and cancelled requests | [`search-bar.js`](frontend/public/js/search-bar.js) |
+| Smooth movement, dragging and swiping, and respecting reduced motion | [`moving-stalls.js`](frontend/public/js/moving-stalls.js) |
 | History, shareable addresses and swapping page content | [`live-filters.js`](frontend/public/js/live-filters.js) |
 | Local storage, building elements and `<dialog>` | [`recent-searches.js`](frontend/public/js/recent-searches.js), [`credits-panel.js`](frontend/public/js/credits-panel.js) |
 | Understanding a typed search, and spelling help | [`backend/src/search/`](backend/src/search) |

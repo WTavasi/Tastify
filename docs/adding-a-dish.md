@@ -2,7 +2,9 @@
 
 1. Copy a file in `backend/content/dishes/` and give it the dish's address as its name, such as `pilau.json`.
 2. Fill in the dish, its story and sources, its variations and at least two recipes.
-3. Add its photo to `frontend/public/images/dishes/` as WebP squares, 160, 480 and 800 pixels wide: `pilau-160.webp`, `pilau-480.webp` and `pilau-800.webp`.
+3. Add its photo to `frontend/public/images/dishes/` as WebP files. The homepage stall uses the wide ones, cropped close to the food.
+   - Squares: `pilau-160.webp`, `pilau-480.webp` and `pilau-800.webp`
+   - Wide, three across for every two down: `pilau-wide-640.webp` and `pilau-wide-1200.webp`
 4. Run `npm run build`. It lists anything missing or misspelt.
 5. Open the dish and read it as a visitor would.
 
