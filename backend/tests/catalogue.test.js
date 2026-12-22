@@ -26,7 +26,7 @@ test('every region has a dish and a stall', async () => {
   }
 });
 
-test('a stall prefers a dish with a photo', async () => {
+test('a stall prefers a dish photographed from above', async () => {
   const home = await (await get('/')).text();
   assert.match(home, /data-region="oceania".*?\/dishes\/pavlova/s);
   assert.doesNotMatch(home, /Photo to come/);

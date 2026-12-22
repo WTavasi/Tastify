@@ -3,6 +3,8 @@
 1. Copy a file in `backend/content/dishes/` and give it the dish's address as its name, such as `pilau.json`.
 2. Fill in the dish, its story and sources, its variations and at least two recipes.
 3. Add its photo to `frontend/public/images/dishes/` as WebP files. The homepage stall uses the wide ones, cropped close to the food.
+   - Follow [Food images](../DESIGN.md#food-images): from above wherever possible, and compared with others first.
+   - If the best photo is not from above, add `"fromAbove": false` to it. Homepage stalls then prefer another dish.
    - A dish with no trustworthy photo has `"photo": null` and shows a plain circle.
    - Squares: `pilau-160.webp`, `pilau-480.webp` and `pilau-800.webp`
    - Wide, three across for every two down: `pilau-wide-640.webp` and `pilau-wide-1200.webp`

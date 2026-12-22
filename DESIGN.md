@@ -84,9 +84,11 @@ Bricolage Grotesque throughout, served from our own site: extra bold for heading
 ## Food images
 
 - A dish photo sits in a whole circle, like a plate.
-- Choose photos taken from directly above. A high angle is the second choice, and side-on photos are avoided.
+- Choose photos taken from directly above. A high angle is the second choice, and only when it is well lit, sharp and appealing. Side-on photos are avoided.
+- The photo must show what makes the dish itself, with its main parts in view. A pretty photo that leaves them out is not used.
+- Compare several photos for every dish before choosing, from more than one library. Try each one as a circle and as a wide stall photo.
 - Crop close to the plate so the food fills the circle, with few props or hands in view.
-- Photos can come from anywhere that clearly allows our use, such as Unsplash or Creative Commons. A photo found through a general web search is not enough. Read the photographer's description to confirm it shows the right dish.
+- Photos can come from anywhere that clearly allows our use, such as Pexels, Unsplash or Creative Commons. A photo found through a general web search is not enough. Read the photographer's description to confirm it shows the right dish.
 - The homepage stalls are the exception. Their photos are wide and fill the shopfront's window from edge to edge.
 - When there is no trustworthy photo, the circle is a plain colour with the dish's name. Never show a different food instead.
 

@@ -17,7 +17,7 @@ Measured on 22 December 2026, with twelve dishes, on a MacBook.
 | Browser tests, at desktop and phone sizes | 89 passed |
 | Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 18 addresses at both sizes |
 | Time to answer a search or suggestion request | About 2 to 3 ms, with the browser and server on the same computer |
-| Homepage download, before compression | 923 KB on desktop and 1.2 MB on a phone with a sharp screen, mostly photos |
+| Homepage download, before compression | 869 KB on desktop and 1.2 MB on a phone with a sharp screen, mostly photos |
 | JavaScript on the homepage, before compression | 25 KB |
 | Moving stalls | 60 frames a second, including with the processor slowed to a quarter of its speed |
 

@@ -14,7 +14,10 @@
     "The dish is now cooked across West Africa under several names. Which country makes it best is a long-running and mostly friendly argument, especially between Nigeria and Ghana."
   ],
   "sources": [
-    { "title": "Jollof rice, Wikipedia", "url": "https://en.wikipedia.org/wiki/Jollof_rice" },
+    {
+      "title": "Jollof rice, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jollof_rice"
+    },
     {
       "title": "Ceebu jën, a culinary art of Senegal, UNESCO",
       "url": "https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748"
@@ -34,11 +37,11 @@
   ],
   "photo": {
     "file": "jollof-rice",
-    "alt": "Orange-red jollof rice topped with sliced red and yellow peppers in a white dish",
-    "author": "Keesha's Kitchen",
+    "alt": "Bright orange jollof rice with dried herbs in the centre, seen from directly above",
+    "author": "Rejoice Denhere",
     "licence": "Unsplash Licence",
     "licenceUrl": "https://unsplash.com/license",
-    "source": "https://unsplash.com/photos/PqG32DYCTM8",
+    "source": "https://unsplash.com/photos/Z4u67tvjYEo",
     "changes": "Cropped"
   },
   "variations": [

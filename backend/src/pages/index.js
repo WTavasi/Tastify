@@ -23,7 +23,10 @@ export function home(catalogue) {
   const stalls = catalogue.regions
     .map((region) => {
       const from = dishes.filter((dish) => regionOf(dish) === region.slug);
-      return { region, dish: from.find((dish) => dish.photo) ?? from[0] };
+      return {
+        region,
+        dish: from.find(({ photo }) => photo && photo.fromAbove !== false) ?? from[0],
+      };
     })
     .filter(({ dish }) => dish);
   const rice = catalogue.getFamily('rice');

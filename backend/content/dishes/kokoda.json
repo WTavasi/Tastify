@@ -35,7 +35,16 @@
       "why": "Peru’s fish cured in citrus, sharper and without coconut milk."
     }
   ],
-  "photo": null,
+  "photo": {
+    "file": "kokoda",
+    "alt": "Kokoda of white fish in coconut milk, served in half a coconut with cucumber and tomato",
+    "author": "yuko_ppp2501",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kokodafood.jpg",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
   "variations": [],
   "recipes": [
     {
