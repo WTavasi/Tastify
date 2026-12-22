@@ -9,17 +9,36 @@
     "node": ">=22.13"
   },
   "scripts": {
-    "build": "node scripts/build-catalogue.js",
-    "start": "npm run build && node server/index.js",
-    "dev": "npm run build && node --watch server/index.js",
-    "test": "npm run build && node --test \"tests/*.test.js\"",
-    "test:browser": "npm run build && playwright test"
+    "build": "node backend/database/build.js",
+    "start": "npm run build && node backend/src/index.js",
+    "dev": "npm run build && node --watch backend/src/index.js",
+    "test": "npm run build && node --test \"backend/tests/*.test.js\"",
+    "test:browser": "npm run build && playwright test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky || true",
+    "screenshots": "npm run build && node frontend/scripts/screenshots.js"
   },
   "dependencies": {
     "express": "^5.3.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@playwright/test": "^1.66.1"
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.10.3"
+  },
+  "lint-staged": {
+    "*.js": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{css,json,yml}": "prettier --write"
   }
 }

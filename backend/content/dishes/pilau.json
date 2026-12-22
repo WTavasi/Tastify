@@ -1,0 +1,103 @@
+{
+  "slug": "pilau",
+  "name": "Pilau",
+  "otherNames": ["Swahili pilau", "Pilau ya nyama"],
+  "summary": "Rice cooked in stock with whole spices and well-browned onions, often made for celebrations.",
+  "facts": {
+    "cooked": "Simmered in spiced stock",
+    "tastes": "Cumin, cardamom, clove",
+    "rice": "Long-grain, such as basmati",
+    "servedWith": "Kachumbari, a fresh tomato and onion salad"
+  },
+  "story": [
+    "Pilau is popular across East Africa, and in Kenya it is eaten most on the coast. It belongs to a very large group of rice dishes cooked in seasoned stock, whose English name comes from Persian by way of Turkish.",
+    "The East African version is brown rather than yellow. The colour comes from patiently browned onions and meat, not from saffron or turmeric. It is a dish for weddings, guests and other days worth marking."
+  ],
+  "sources": [
+    {
+      "title": "Swahili Kenyan Pilau, We Eat At Last",
+      "url": "https://weeatatlast.com/swahili-kenyan-pilau-rice/"
+    },
+    {
+      "title": "East African Pilau, Chef Lola's Kitchen",
+      "url": "https://cheflolaskitchen.com/east-african-pilau/"
+    },
+    { "title": "Pilaf, Wikipedia", "url": "https://en.wikipedia.org/wiki/Pilaf" }
+  ],
+  "origins": ["kenya", "tanzania"],
+  "families": ["rice"],
+  "related": [
+    {
+      "slug": "biryani",
+      "why": "Shares the pilaf family tree, but the rice is layered instead of simmered in stock."
+    }
+  ],
+  "photo": {
+    "file": "pilau",
+    "alt": "Yellow-brown spiced rice with herbs in a white bowl, seen from above",
+    "author": "Keesha's Kitchen",
+    "licence": "Unsplash Licence",
+    "licenceUrl": "https://unsplash.com/license",
+    "source": "https://unsplash.com/photos/_VixlesGVIc",
+    "changes": "Cropped"
+  },
+  "variations": [],
+  "recipes": [
+    {
+      "title": "Swahili Kenyan pilau",
+      "author": "We Eat At Last",
+      "url": "https://weeatatlast.com/swahili-kenyan-pilau-rice/",
+      "video": "pm4TgsV7PfQ",
+      "minutes": 40,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": [],
+      "summary": "Simmer the beef first and keep its broth. Brown the onions and beef together, add tomato paste, soaked whole spices and pilau masala, then cook the rice in the broth, uncovered until most of the liquid has gone and gently after that.",
+      "ingredients": [
+        ["400 g", "long-grain basmati rice"],
+        ["450 g", "stewing beef, diced"],
+        ["1½ tbsp", "pilau masala"],
+        ["2 tbsp", "garlic, crushed"],
+        ["2 tbsp", "ginger, crushed"],
+        ["2", "onions, chopped"],
+        ["1 tbsp", "tomato paste"],
+        ["4", "bay leaves"],
+        ["80 ml", "cooking oil"],
+        ["1.2 litres", "beef broth and water, combined"],
+        ["½ tsp each", "cumin seeds, cardamom pods, black peppercorns and cloves"],
+        ["2", "cinnamon sticks"],
+        ["¾ tsp", "salt"],
+        ["4", "potatoes, cubed (optional)"],
+        ["1", "stock cube (optional)"]
+      ]
+    },
+    {
+      "title": "East African pilau",
+      "author": "Chef Lola's Kitchen",
+      "url": "https://cheflolaskitchen.com/east-african-pilau/",
+      "video": "0VV29xYzs3c",
+      "minutes": 50,
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": [],
+      "summary": "Grind a pilau masala from whole spices. Caramelise the onions and brown the beef for colour, then add fresh tomatoes, chilli and potatoes and cook everything with the rice in one pot.",
+      "ingredients": [
+        ["400 g", "basmati rice"],
+        ["450 g", "beef sirloin, cubed"],
+        ["5", "medium potatoes, quartered"],
+        ["2", "red onions, thinly sliced"],
+        ["3", "plum tomatoes, diced"],
+        ["4 cloves", "garlic, minced"],
+        ["2 tbsp", "ginger, minced"],
+        ["1", "serrano chilli, finely chopped"],
+        ["1 tbsp", "pilau masala, ground from cloves, cumin, peppercorns, cardamom and cinnamon"],
+        ["60 ml", "vegetable oil"],
+        ["2", "beef stock cubes"],
+        ["950 ml", "water"],
+        ["2", "bay leaves"],
+        ["A handful", "fresh coriander, chopped"],
+        ["To taste", "salt"]
+      ]
+    }
+  ]
+}

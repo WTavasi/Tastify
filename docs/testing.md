@@ -1,0 +1,40 @@
+# Testing
+
+```bash
+npm test
+npm run test:browser
+```
+
+GitHub runs both on every push and pull request, along with the lint and layout checks and a check for known problems in dependencies.
+
+## Results
+
+Measured on 22 December 2026, with four dishes, on a MacBook.
+
+| Check | Result |
+| --- | --- |
+| Content, search, API and page tests | 116 passed |
+| Browser tests, at desktop and phone sizes | 56 passed |
+| Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 14 addresses at both sizes |
+| Time to answer a search or suggestion request | About 2 ms, with the browser and server on the same computer |
+| Homepage download, before compression | 256 KB on desktop and 401 KB on a phone with a sharp screen |
+| JavaScript on the homepage, before compression | 13 KB |
+
+## What is covered
+
+| Tests | What they check |
+| --- | --- |
+| [Content](../backend/tests/content.test.js) | Each content rule catches a dish that breaks it |
+| [Search](../backend/tests/search.test.js) | Ingredients, times, dietary needs, close matches, spelling and suggestions |
+| [Site](../backend/tests/site.test.js) | Every page and API request, bad input, security headers, caching and every link inside the site |
+| [Browser](../frontend/tests/site.spec.js) | Search by keyboard, filters and the back button, credits, videos, and use without JavaScript |
+
+Opening suggestions, filters, credits or a video is also checked to move nothing else on the page.
+
+## What the tests do not show
+
+- Speed on a real phone or a slow connection, or once the site is hosted
+- Browsers other than Chrome
+- A person using a screen reader. Automatic checks find only some accessibility problems
+- Playing a real YouTube video. The tests use a stand-in
+- Whether outside recipe links still work

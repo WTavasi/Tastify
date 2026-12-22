@@ -1,0 +1,101 @@
+---
+name: Tastify
+description: A street market of the world's food. Bold stalls of colour, plates of food and plenty of white.
+colors:
+  ink: "#22180F"
+  paper: "#FFFFFF"
+  hint: "#6B6157"
+  highlight: "#F5B51B"
+  africa: "#1E7A4C"
+  americas: "#C32F1E"
+  south-asia: "#F5B51B"
+  east-and-southeast-asia: "#2A3F93"
+  europe: "#A8245A"
+  west-and-central-asia: "#0B6673"
+  oceania: "#5B3A8E"
+typography:
+  fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+  title: { fontSize: "clamp(2.75rem, 6vw, 5.5rem)", fontWeight: 800 }
+  heading: { fontSize: "1.75rem", fontWeight: 800 }
+  body: { fontSize: "1.0625rem", fontWeight: 400, lineHeight: 1.55 }
+  label: { fontSize: "1.0625rem", fontWeight: 600 }
+shape:
+  corner: "6px"
+  border: "2px solid ink"
+---
+
+# Design
+
+The visual system: colour, type, photos, layout and what to avoid. Who Tastify is for is in [PRODUCT.md](PRODUCT.md), and the styles themselves are in [main.css](frontend/public/css/main.css).
+
+The direction is a **street market**: bold stalls of colour with food on them, surrounded by plenty of white. It should feel lively and still be easy to read at a glance.
+
+## Colour
+
+Colour means place. Each region has one colour, used on its stall and its pages, and always shown with the region's name. Colours are not taken from national flags.
+
+| Region | Colour | Text on it |
+| --- | --- | --- |
+| Africa | `#1E7A4C` | White |
+| The Americas | `#C32F1E` | White |
+| South Asia | `#F5B51B` | `#22180F` |
+| East and Southeast Asia | `#2A3F93` | White |
+| Europe | `#A8245A` | White |
+| West and Central Asia | `#0B6673` | White |
+| Oceania | `#5B3A8E` | White |
+
+Everything else is white, with a faint texture, and `#22180F` text. Buttons and form borders use the same dark colour. The one shared accent is the South Asia yellow, used to highlight the search bar and the chosen suggestion, always together with a dark outline.
+
+## Type
+
+Bricolage Grotesque throughout, served from our own site: extra bold for headings, regular for reading and semi-bold for labels. Body text is at least 17px, and lines stay under about 75 characters.
+
+## Search bar
+
+- One joined piece: the border and the highlight go round the whole bar, never round one part of it.
+- From left to right: search icon, what you type, a `/` hint on desktop, and the Search button inside the border.
+- On the homepage it is centred under the heading, with four ideas to try. On every other page the same bar sits in the header.
+- Suggestions open over the page, the same width as the bar, in groups divided by a thin line.
+- On phones it takes the full width and the `/` hint is left out.
+
+## Food images
+
+- Every dish photo sits in a circle, like a plate.
+- Choose photos taken from directly above. A high angle is the second choice, and side-on photos are avoided.
+- Crop close to the plate so the food fills the circle, with few props or hands in view.
+- Photos can come from anywhere that clearly allows our use, such as Unsplash or Creative Commons. A photo found through a general web search is not enough. Read the photographer's description to confirm it shows the right dish.
+- In the homepage stalls the circle sits low, with roughly its bottom third hidden below the edge of the stall. It rises slightly when pointed at or reached by keyboard.
+- Elsewhere the whole circle is shown.
+- When there is no trustworthy photo, the circle is a plain colour with the dish's name. Never show a different food instead.
+
+## Background
+
+White areas have an extremely faint texture of small flecks, like market wrapping paper. It should go unnoticed unless someone looks for it. It never appears on the coloured stalls or behind form fields, and it must not affect how easily text can be read.
+
+## Layout
+
+- Design for phones first, and give desktop the same care because it is expected to be the main way people visit.
+- On desktop the stalls are columns. On phones they stack as full-width bands.
+- Comparisons are columns on desktop. On phones they stack, with the same facts in the same order.
+- **Nothing jumps.** Opening, searching or refreshing something never moves the rest of the page. Search results and photo credits open over the page, and space for images is reserved before they load.
+- One spacing scale, one corner size for controls, and square edges for stalls.
+
+## Movement
+
+Movement only answers something a visitor does, such as a plate rising slightly when pointed at. It is switched off for people who ask their device for less motion.
+
+## Writing
+
+Plain, friendly and specific. Buttons say what they do. Empty results suggest what to try next. British spelling and metric units.
+
+## What we avoid
+
+- Pop-ups, banners and anything that looks like an advert
+- Video or sound that plays by itself
+- Endless rows of identical cards
+- Long life stories before the food
+- Decorative animation, gradients and shadows
+- Flags or stereotypes standing in for a culture
+- Vague marketing claims, or anything on the site that is not true
+- Small all-capital labels above headings
+- Links that go nowhere
