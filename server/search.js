@@ -5,7 +5,7 @@ import { speller } from './spelling.js';
 import { duration, listOf } from './wording.js';
 
 /** Shown before anyone types. We chose these; they are not based on what visitors search for. */
-export const IDEAS = ['rice, beef, onions', 'Kenya', '45-minute meals', 'pescatarian'];
+export const IDEAS = ['rice, beef, onions', 'Kenya', '45-minute meals', 'Pescatarian'];
 export const TIMES = [45, 60, 120];
 const PER_GROUP = 4;
 

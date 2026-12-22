@@ -24,15 +24,17 @@ export const plates = (dishes, detail = summary, heading = 'h2') => html`
       <p>${places(dish)}</p>${detail(dish)}</li>`)}
   </ul>`;
 
-const searchBar = (q) => html`
+export const searchBar = (q = '') => html`
   <search class="seek"><form action="/dishes" data-search>
     <label class="unseen" for="q">Search dishes, ingredients and places</label>
-    <input id="q" name="q" type="search" value="${q}" maxlength="80" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="Dish, ingredient or place">
+    <svg class="glass" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+    <input id="q" name="q" type="search" value="${q}" maxlength="80" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="Dish, ingredient, place">
     <kbd aria-hidden="true">/</kbd><button>Search</button>
     <p class="unseen" role="status"></p>
   </form></search>`;
 
-export const layout = ({ title, description, main, q = '' }) => String(html`<!DOCTYPE html>
+/** Every page has one search bar. It sits in the header unless `ownSearch` says the page places it itself. */
+export const layout = ({ title, description, main, q = '', ownSearch = false }) => String(html`<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -46,7 +48,7 @@ export const layout = ({ title, description, main, q = '' }) => String(html`<!DO
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><a class="logo" href="/">Tastify</a>${searchBar(q)}<nav aria-label="Main"><a href="/regions">Regions</a><a href="/families">Families</a></nav></header>
+<header class="top"><a class="logo" href="/">Tastify</a>${!ownSearch && searchBar(q)}<nav aria-label="Main"><a href="/regions">Regions</a><a href="/families">Families</a></nav></header>
 <main id="main" tabindex="-1">${main}</main>
 <footer class="foot"><p>© 2026 Tastify</p><a href="/dishes">All dishes</a><a href="/credits" data-credits>Photo credits</a></footer>
 </body>

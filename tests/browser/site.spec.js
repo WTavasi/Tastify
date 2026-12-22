@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 
 /** Where everything on the page sits, to prove that opening something moved nothing. */
 const layout = (page) => page.evaluate(() =>
-  [...document.querySelectorAll('header, .seek, .seek input, .top nav a, main, main *:not(iframe, .video *, #filters, #filters *), footer, footer *')].map((node) => {
+  [...document.querySelectorAll('header, .seek, .seek input, .top nav a, main, main *:not(iframe, .video *, .hits, .hits *, #filters, #filters *), footer, footer *')].map((node) => {
     const { x, y, width, height } = node.getBoundingClientRect();
     return [x + scrollX, y + scrollY, width, height].map(Math.round).join();
   }).join(' '));
@@ -62,6 +62,31 @@ test('suggestions are grouped, sit over the page and can be used by keyboard', a
   await page.keyboard.press('ArrowDown');
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/\/dishes\/pilau$/);
+});
+
+test('the search bar is one joined piece with one highlight', async ({ page }) => {
+  for (const path of ['/', '/regions/africa']) {
+    await page.goto(path);
+    await expect(page.locator('.seek')).toHaveCount(1);
+    await bar(page).focus();
+    const look = await page.locator('.seek form').evaluate((form) => {
+      const outer = form.getBoundingClientRect();
+      const [input, button] = ['input', 'button'].map((name) => form.querySelector(`:scope > ${name}`).getBoundingClientRect());
+      return {
+        gap: Math.round(button.left - input.right),
+        inside: input.left > outer.left && button.right < outer.right && button.top > outer.top && button.bottom < outer.bottom,
+        highlight: getComputedStyle(form).outlineWidth,
+        inner: getComputedStyle(form.querySelector('input')).outlineStyle,
+      };
+    });
+    expect(look).toEqual({ gap: 4, inside: true, highlight: '3px', inner: 'none' });
+  }
+});
+
+test('ideas under the homepage search can be opened', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('list', { name: 'Try' }).getByRole('link', { name: 'rice, beef, onions' }).click();
+  await expect(page.locator('.also')).toContainText('No beef');
 });
 
 test('Enter searches for exactly what was typed', async ({ page }) => {

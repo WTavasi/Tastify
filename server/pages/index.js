@@ -1,6 +1,7 @@
 import { html } from '../html.js';
+import { IDEAS } from '../search.js';
 import { duration } from '../wording.js';
-import { dishFacts, facts, layout, photo, places, plates, regionOf } from './parts.js';
+import { dishFacts, facts, layout, photo, places, plates, regionOf, searchBar } from './parts.js';
 
 export { dishes } from './dishes.js';
 export { country, region, regions } from './places.js';
@@ -12,9 +13,13 @@ export function home(catalogue) {
     .filter(({ dish }) => dish);
   const rice = catalogue.getFamily('rice');
   return layout({
+    ownSearch: true,
     description: 'Find a dish, learn where it comes from and compare the different ways people make it.',
     main: html`
-      <div class="hello"><h1>What’s the world eating?</h1></div>
+      <div class="hello"><h1>What’s the world eating?</h1>
+        ${searchBar()}
+        <div class="ideas"><span id="ideas">Try</span><ul aria-labelledby="ideas">${IDEAS.map((idea) => html`<li><a href="/dishes?${new URLSearchParams({ q: idea })}">${idea}</a></li>`)}</ul></div>
+      </div>
       <section class="stalls" aria-label="A dish from each region">${stalls.map(({ region, dish }) => html`
         <article class="stall" data-region="${region.slug}"><h2><a href="/regions/${region.slug}">${region.name}</a></h2>
           <a class="serve" href="/dishes/${dish.slug}"><span><b>${dish.name}</b>${places(dish)}</span>${photo(dish, { sizes: '(max-width: 760px) 48vw, 30vw', eager: true })}</a>
