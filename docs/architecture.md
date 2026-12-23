@@ -17,6 +17,9 @@ frontend/
   scripts/     retakes the pictures used in these documents
   tests/       browser and accessibility tests
 docs/          these documents
+server.js      where Vercel starts the app
+vercel.json    Vercel's settings
+public         a link to frontend/public, for Vercel
 ```
 
 `backend` and `frontend` are one app with one `package.json`, started by one command.
