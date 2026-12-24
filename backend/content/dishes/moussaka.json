@@ -26,6 +26,10 @@
   "families": ["savoury-bakes"],
   "related": [
     {
+      "slug": "bobotie",
+      "why": "South Africa’s spiced mince, baked under egg custard."
+    },
+    {
       "slug": "dolma",
       "why": "Vine leaves with rice and herbs, found on many of the same tables."
     },

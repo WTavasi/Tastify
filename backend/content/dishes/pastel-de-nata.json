@@ -1,0 +1,115 @@
+{
+  "slug": "pastel-de-nata",
+  "name": "Pastel de nata",
+  "otherNames": ["Portuguese custard tart"],
+  "summary": "A small, crisp pastry case filled with egg custard and baked until the top scorches.",
+  "facts": {
+    "cooked": "Quickly, in a very hot oven",
+    "tastes": "Creamy and sweet, with a hint of burnt sugar",
+    "servedWith": "Cinnamon, and a small strong coffee"
+  },
+  "story": [
+    "These tarts are usually traced to the Jerónimos Monastery in Belém, now part of Lisbon. One popular explanation is that egg whites were used to starch clothes there, which left a great many yolks to use up.",
+    "Portugal closed its monasteries in 1834, and someone from this one began selling pastries in a nearby shop. In 1837 baking moved into the sugar refinery next door. The bakery is still there, and still keeps its recipe secret. A historian at the University of Coimbra argues that the pastry first came from France."
+  ],
+  "sources": [
+    {
+      "title": "History, Pastéis de Belém",
+      "url": "https://pasteisdebelem.pt/en/history/"
+    },
+    {
+      "title": "Who invented the Portuguese custard tart? The Irish Times",
+      "url": "https://www.irishtimes.com/life-and-style/food-and-drink/who-invented-the-portuguese-custard-tart-1.3561637"
+    },
+    {
+      "title": "Pastel de nata, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pastel_de_nata"
+    }
+  ],
+  "origins": ["portugal"],
+  "families": ["cakes-and-bakes"],
+  "related": [
+    {
+      "slug": "pavlova",
+      "why": "This uses the yolks. Pavlova is what to do with the whites."
+    },
+    {
+      "slug": "arroz-con-leche",
+      "why": "Spain’s rice pudding, often finished with burnt sugar too."
+    }
+  ],
+  "photo": {
+    "file": "pastel-de-nata",
+    "alt": "Custard tarts with crisp edges and dark scorched patches, close together on a baker’s tray, seen from above",
+    "author": "Adrian Radic",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisboa_(51411323440).jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Portuguese custard tarts",
+      "author": "Anneka Manning, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/portuguese-custard-tarts-pasteis-de-nata/0669ew7br",
+      "variation": "cinnamon-pastry",
+      "minutes": 90,
+      "serves": "12",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Thicken a custard of eggs, milk and cream, then cool it. Sandwich two sheets of puff pastry with cinnamon sugar, roll them into a log and slice it, so each case bakes in spirals.",
+      "ingredients": [
+        ["2 sheets", "puff pastry"],
+        ["2 yolks and 1 whole", "eggs"],
+        ["100 g, plus 2 tbsp", "caster sugar"],
+        ["1 1/2 tbsp", "cornflour"],
+        ["310 ml", "milk"],
+        ["125 ml", "cream"],
+        ["1 1/2 tsp", "vanilla"],
+        ["2 tsp", "cinnamon"],
+        ["To grease", "butter"]
+      ]
+    },
+    {
+      "title": "Portuguese custard tarts",
+      "author": "Gemma Stafford, Bigger Bolder Baking",
+      "url": "https://www.biggerbolderbaking.com/portuguese-custard-tarts-pastel-de-nata/",
+      "video": "5S4yil-kt2U",
+      "variation": "syrup",
+      "minutes": 45,
+      "serves": "14",
+      "difficulty": "Medium",
+      "diets": ["vegetarian"],
+      "summary": "Simmer sugar, water and cinnamon into a syrup and whisk it into a thick, yolky custard. Fill rounds of puff pastry and bake at 250°C so the tops blister.",
+      "ingredients": [
+        ["1 pack", "puff pastry"],
+        ["5 yolks and 1 whole", "eggs"],
+        ["296 g", "sugar"],
+        ["115 ml", "water"],
+        ["1 stick", "cinnamon"],
+        ["225 ml", "whole milk"],
+        ["115 ml", "double cream"],
+        ["1 tbsp", "vanilla"],
+        ["28 g", "cornflour"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "cinnamon-pastry",
+      "name": "Cinnamon in the pastry",
+      "place": "Home kitchens",
+      "cooked": "With a cooked custard, at a gentler heat",
+      "tastes": "Lightly spiced and creamy",
+      "difference": "The spice is rolled into the pastry, and the custard is hard to spoil."
+    },
+    {
+      "slug": "syrup",
+      "name": "Made with sugar syrup",
+      "place": "Portugal",
+      "cooked": "Very hot and quick",
+      "tastes": "Sweeter, with a silky set",
+      "difference": "Hot syrup goes into the custard, and a fierce oven scorches the top."
+    }
+  ]
+}

@@ -22,6 +22,6 @@ Vercel fixes where a few things live:
 
 Vercel's own build was run on a laptop in December 2026. The database file is included, and the browser tests pass on the result with its files set to read-only.
 
-The [test version](https://tastify-liard.vercel.app) went online the same month. The database works there, every dish page opens, and 114 of the 115 browser tests passed against it. The other found a homepage photo that arrived late, which is on the [roadmap](../roadmap.md). From South Africa, a page already saved nearby starts to arrive in about a quarter of a second, and any other in about half a second.
+The [test version](https://tastify-liard.vercel.app) went online the same month. The database works there, every dish page opens, and 114 of the 115 browser tests passed against it. The other found a homepage photo that arrived late. Phones now get smaller photos, and the page fetches the rest of the stalls as soon as it has loaded. From South Africa, a page already saved nearby starts to arrive in about a quarter of a second, and any other in about half a second.
 
 Sources: [Render free plan](https://render.com/docs/free), [Vercel runtimes](https://vercel.com/docs/functions/runtimes), [Express on Vercel](https://vercel.com/docs/frameworks/backend/express), [Vercel fair use](https://vercel.com/docs/limits/fair-use-guidelines), [Vercel terms](https://vercel.com/legal/terms).

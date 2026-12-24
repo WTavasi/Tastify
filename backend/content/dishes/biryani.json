@@ -27,6 +27,10 @@
   "families": ["rice"],
   "related": [
     {
+      "slug": "kabsa",
+      "why": "Rice, meat and warm spices from the Arabian Peninsula."
+    },
+    {
       "slug": "pilau",
       "why": "Also descends from pilaf, but everything simmers together in stock."
     }

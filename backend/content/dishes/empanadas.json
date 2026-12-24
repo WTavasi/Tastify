@@ -22,6 +22,10 @@
   "families": ["stuffed-doughs", "savoury-bakes"],
   "related": [
     {
+      "slug": "cornish-pasty",
+      "why": "A bigger, plainer folded pastry from Cornwall."
+    },
+    {
       "slug": "samosa",
       "why": "South Asia’s fried pastry parcel, folded into a triangle."
     },

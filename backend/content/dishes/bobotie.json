@@ -1,0 +1,128 @@
+{
+  "slug": "bobotie",
+  "name": "Bobotie",
+  "otherNames": [],
+  "summary": "Curried minced meat with fruit and chutney, baked under a golden egg custard.",
+  "facts": {
+    "cooked": "Fried with spices, then baked under egg and milk",
+    "tastes": "Mildly spiced, sweet and tangy",
+    "servedWith": "Yellow rice and chutney"
+  },
+  "story": [
+    "Bobotie has been cooked at the Cape since the 17th century, and is closely tied to Cape Town’s Cape Malay community. Many of its ancestors were brought there by the Dutch, some of them enslaved, from what are now Indonesia and Malaysia.",
+    "Where the dish began is argued over. Its name probably comes from a Malay word for curry spices, though some link it to bobotok, an Indonesian dish. Others think the recipe came with Dutch settlers. What everyone agrees on is the finish: bay leaves pressed into a savoury custard."
+  ],
+  "sources": [
+    {
+      "title": "Bobotie, Dictionary of South African English",
+      "url": "https://dsae.co.za/entry/bobotie/e00925"
+    },
+    {
+      "title": "Bobotie, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bobotie"
+    }
+  ],
+  "origins": ["south-africa"],
+  "families": ["savoury-bakes"],
+  "related": [
+    {
+      "slug": "moussaka",
+      "why": "Spiced mince again, this time under a thick white sauce."
+    },
+    {
+      "slug": "biryani",
+      "why": "Another dish that sets warm spices against sweet dried fruit."
+    }
+  ],
+  "photo": {
+    "file": "bobotie",
+    "alt": "A round dish of bobotie with a yellow egg topping and four bay leaves, seen from above",
+    "author": "Deodora333",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%88%D1%83%D0%B6%D0%BD%D0%BE%D0%B0%D1%84%D1%80%D0%B8%D1%87%D0%BA%D0%BE_%D0%B1%D0%BE%D0%B1%D0%BE%D1%82%D0%B8.jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Bobotie",
+      "author": "Warren Mendes, SBS Food",
+      "url": "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/bobotie/2cl3ywvhe",
+      "variation": "beef",
+      "minutes": 80,
+      "serves": "5",
+      "difficulty": "Easy",
+      "diets": [],
+      "summary": "Fry onion, curry powder and curry leaves, then add beef, chutney, sultanas and almonds. Press it flat, pour over eggs beaten with milk and turmeric, and bake until golden. Uses one pan throughout.",
+      "ingredients": [
+        ["1 kg", "beef mince"],
+        ["2 thick slices", "white bread"],
+        ["125 ml, plus 250 ml for the topping", "milk"],
+        ["50 g", "butter"],
+        ["2", "brown onions"],
+        ["3 cloves", "garlic"],
+        ["1 tbsp", "ginger"],
+        ["2 tbsp", "mild curry powder"],
+        ["4", "curry leaves"],
+        ["60 g", "tomato paste"],
+        ["2 tbsp", "fruit chutney"],
+        ["2 tbsp", "apple cider vinegar"],
+        ["60 g", "sultanas"],
+        ["45 g", "slivered almonds"],
+        ["2", "eggs"],
+        ["1/4 tsp", "turmeric"],
+        ["5", "bay leaves"]
+      ]
+    },
+    {
+      "title": "Spiced minced meat with savoury custard topping",
+      "author": "Ross Lusted, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/spiced-minced-meat-with-savoury-custard-topping-bobotie/sss542t0b",
+      "variation": "beef-lamb",
+      "minutes": 70,
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Pound whole spices, ginger, turmeric and chilli into a paste. Fry it with beef and lamb, then stir in apple, raisins and chutney. Bake gently under the custard and rest for ten minutes so it finishes setting.",
+      "ingredients": [
+        ["500 g", "beef mince"],
+        ["500 g", "lamb mince"],
+        ["2 slices", "bread"],
+        ["125 ml, plus 200 ml for the topping", "milk"],
+        ["2", "onions"],
+        ["3 cloves", "garlic"],
+        ["1 piece each", "fresh ginger and turmeric"],
+        ["3 in all", "green and hot chillies"],
+        ["2 tsp", "coriander seeds"],
+        ["1 tsp", "cumin seeds"],
+        ["1/2 tsp", "allspice"],
+        ["1 tsp", "curry powder"],
+        ["1", "green apple"],
+        ["75 g", "raisins"],
+        ["1 tbsp", "fruit chutney"],
+        ["1/2, juice", "lemon"],
+        ["2 large", "eggs"],
+        ["4", "bay leaves"],
+        ["50 ml", "vegetable oil"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "beef",
+      "name": "Beef with sultanas",
+      "place": "South Africa",
+      "cooked": "In one pan, with curry powder",
+      "tastes": "Mild, sweet and savoury",
+      "difference": "Ready-made curry powder and tomato paste keep it simple."
+    },
+    {
+      "slug": "beef-lamb",
+      "name": "Beef and lamb with apple",
+      "place": "South Africa",
+      "cooked": "With a spice paste pounded by hand",
+      "tastes": "Hotter and fresher",
+      "difference": "Fresh chilli, ginger and turmeric, with green apple for sharpness."
+    }
+  ]
+}

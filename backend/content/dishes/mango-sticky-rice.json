@@ -1,0 +1,101 @@
+{
+  "slug": "mango-sticky-rice",
+  "name": "Mango sticky rice",
+  "otherNames": ["Khao niao mamuang"],
+  "summary": "Ripe mango with warm sticky rice, sweetened with coconut and finished with a salty coconut sauce.",
+  "facts": {
+    "cooked": "Soaked, steamed, then left to soak up coconut cream",
+    "tastes": "Sweet, creamy and a little salty",
+    "servedWith": "More coconut sauce, and sometimes toasted seeds"
+  },
+  "story": [
+    "In Thailand this is a street food and a sign of the season. It is at its best in April and May, when mangoes such as Nam Dok Mai are ripe. The rice is a sticky kind that is soaked and steamed, and it drinks up the coconut cream while still hot.",
+    "It is thought to go back to the late Ayutthaya period, which ended in 1767. People were eating coconut sticky rice with ripe mango by the reign of King Chulalongkorn, who came to the throne in 1868. Laos, Cambodia and the Philippines serve sticky rice with mango in their own ways."
+  ],
+  "sources": [
+    {
+      "title": "Mango sticky rice, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mango_sticky_rice"
+    }
+  ],
+  "origins": ["thailand"],
+  "families": ["rice-puddings"],
+  "related": [
+    {
+      "slug": "kheer",
+      "why": "South Asia’s rice pudding, simmered in milk and scented with cardamom."
+    },
+    {
+      "slug": "pad-thai",
+      "why": "Thailand again, for the course before."
+    }
+  ],
+  "photo": {
+    "file": "mango-sticky-rice",
+    "alt": "Cubes of ripe mango and a mound of sticky rice on a banana leaf, with an orchid and a small jug of coconut sauce, seen from above",
+    "author": "Abhishek Shekhawat",
+    "licence": "Pexels Licence",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "source": "https://www.pexels.com/photo/delicious-mango-sticky-rice-with-coconut-milk-32278417/",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Mango and sticky rice",
+      "author": "David Thompson, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/mango-and-sticky-rice-kao-niaw-mamuang/zyh6m7can",
+      "variation": "coconut-cream",
+      "timeNote": "35 minutes, plus at least 2 hours to soak the rice",
+      "serves": "4",
+      "difficulty": "Medium",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Soak the rice, then steam it in muslin until tender. Stir it into sweet, salted coconut cream while hot. A second coconut sauce, thickened with a little rice flour, goes on top.",
+      "ingredients": [
+        ["200 g", "sticky rice"],
+        ["250 ml in all", "coconut cream"],
+        ["100 g, plus 2 tbsp", "caster sugar"],
+        ["1 tsp, plus a pinch", "salt"],
+        ["1/2 tsp", "rice flour"],
+        ["1 or 2", "ripe mangoes"]
+      ]
+    },
+    {
+      "title": "Mango sticky rice",
+      "author": "Maggie Zhu, Omnivore’s Cookbook",
+      "url": "https://omnivorescookbook.com/mango-sticky-rice/",
+      "variation": "one-sauce",
+      "minutes": 100,
+      "serves": "4 to 6",
+      "difficulty": "Easy",
+      "diets": ["vegan", "gluten-free"],
+      "summary": "Steam the soaked rice in a bowl, with no special basket needed. Warm one can of coconut milk with sugar and salt, stir some through the rice and keep the rest for pouring.",
+      "ingredients": [
+        ["1 cup", "sticky rice"],
+        ["1 can, 400 g", "full-fat coconut milk"],
+        ["1/4 cup", "sugar"],
+        ["1/2 tsp", "salt"],
+        ["2 tsp, optional", "cornflour"],
+        ["3", "ripe mangoes"],
+        ["Optional", "toasted sesame seeds"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "coconut-cream",
+      "name": "With coconut cream",
+      "place": "Thailand",
+      "cooked": "Steamed in muslin and dressed while hot",
+      "tastes": "Rich, sweet and salty",
+      "difference": "Two coconut mixtures: one to season the rice and one to pour."
+    },
+    {
+      "slug": "one-sauce",
+      "name": "One simple sauce",
+      "place": "Home kitchens",
+      "cooked": "Steamed in a bowl",
+      "tastes": "Lighter and less sweet",
+      "difference": "A single coconut milk sauce does both jobs."
+    }
+  ]
+}

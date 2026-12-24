@@ -22,6 +22,10 @@
   "families": ["savoury-bakes"],
   "related": [
     {
+      "slug": "cornish-pasty",
+      "why": "Cornwall’s hand-held meal, with the filling baked from raw."
+    },
+    {
       "slug": "empanadas",
       "why": "Argentina’s way of putting beef in pastry, folded and crimped."
     },

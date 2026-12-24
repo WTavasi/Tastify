@@ -22,6 +22,10 @@
   "families": ["rice-puddings"],
   "related": [
     {
+      "slug": "mango-sticky-rice",
+      "why": "Thailand’s sweet rice, with coconut and ripe mango."
+    },
+    {
       "slug": "arroz-con-leche",
       "why": "Spain’s slow-cooked rice pudding, with lemon and cinnamon where kheer has cardamom."
     },

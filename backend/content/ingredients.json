@@ -459,7 +459,8 @@
   },
   {
     "slug": "mango",
-    "name": "Mango"
+    "name": "Mango",
+    "also": ["mangoes"]
   },
   {
     "slug": "kiwifruit",
@@ -476,7 +477,8 @@
   },
   {
     "slug": "coconut-milk",
-    "name": "Coconut milk"
+    "name": "Coconut milk",
+    "also": ["coconut cream"]
   },
   {
     "slug": "cream",
@@ -639,7 +641,8 @@
   },
   {
     "slug": "raisins",
-    "name": "raisins"
+    "name": "raisins",
+    "also": ["sultanas"]
   },
   {
     "slug": "almonds",
@@ -939,5 +942,42 @@
     "slug": "pastry",
     "name": "pastry",
     "also": ["shortcrust pastry", "puff pastry"]
+  },
+  {
+    "slug": "sticky-rice",
+    "name": "sticky rice",
+    "also": ["glutinous rice"],
+    "isA": "rice"
+  },
+  {
+    "slug": "scallops",
+    "name": "scallops"
+  },
+  {
+    "slug": "swede",
+    "name": "swede",
+    "also": ["rutabaga"]
+  },
+  {
+    "slug": "dried-lime",
+    "name": "dried lime",
+    "also": ["dried limes", "black lime", "loomi"]
+  },
+  {
+    "slug": "chutney",
+    "name": "chutney",
+    "also": ["fruit chutney"]
+  },
+  {
+    "slug": "bread",
+    "name": "bread"
+  },
+  {
+    "slug": "margarine",
+    "name": "margarine"
+  },
+  {
+    "slug": "rice-flour",
+    "name": "rice flour"
   }
 ]

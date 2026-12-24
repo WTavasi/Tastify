@@ -9,7 +9,7 @@ GitHub runs both on every push and pull request, along with the lint and layout 
 
 ## Results
 
-Measured on 23 December 2026, with 53 dishes, on a MacBook.
+Measured on 24 December 2026, with 60 dishes, on a MacBook.
 
 | Check | Result |
 | --- | --- |
@@ -17,7 +17,8 @@ Measured on 23 December 2026, with 53 dishes, on a MacBook.
 | Browser tests, at desktop and phone sizes | 115 passed |
 | Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 31 addresses at both sizes |
 | Time to answer a search or suggestion request | About 4 to 7 ms, with the browser and server on the same computer |
-| Homepage download, before compression | 855 KB on desktop and 1.1 MB on a phone with a sharp screen, mostly photos |
+| Homepage download, before compression | 936 KB on desktop and 588 KB on a phone, mostly photos |
+| Main photo on a phone, on a simulated slow connection | 1.8 seconds on the homepage, 1.4 on a dish page and 1.2 on the list of dishes |
 | JavaScript on the homepage, before compression | 25 KB |
 | Moving stalls | 60 frames a second, including with the processor slowed to a quarter of its speed |
 
@@ -39,7 +40,7 @@ Opening suggestions, filters, credits or a video is also checked to move nothing
 
 ## What the tests do not show
 
-- Speed on a real phone or a slow connection, or once the site is hosted
+- Speed on a real phone. The slow connection is simulated, at 1.6 megabits a second with a processor four times slower
 - Browsers other than Chrome
 - A person using a screen reader. Automatic checks find only some accessibility problems
 - Playing a real YouTube video. The tests use a stand-in

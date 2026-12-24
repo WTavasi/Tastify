@@ -200,6 +200,16 @@
     "region": "europe"
   },
   {
+    "slug": "portugal",
+    "name": "Portugal",
+    "region": "europe"
+  },
+  {
+    "slug": "saudi-arabia",
+    "name": "Saudi Arabia",
+    "region": "west-and-central-asia"
+  },
+  {
     "slug": "senegal",
     "name": "Senegal",
     "region": "africa"
@@ -208,6 +218,11 @@
     "slug": "singapore",
     "name": "Singapore",
     "region": "east-and-southeast-asia"
+  },
+  {
+    "slug": "south-africa",
+    "name": "South Africa",
+    "region": "africa"
   },
   {
     "slug": "south-korea",
@@ -248,6 +263,11 @@
     "slug": "uganda",
     "name": "Uganda",
     "region": "africa"
+  },
+  {
+    "slug": "united-kingdom",
+    "name": "The United Kingdom",
+    "region": "europe"
   },
   {
     "slug": "uzbekistan",

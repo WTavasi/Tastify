@@ -1,0 +1,133 @@
+{
+  "slug": "kabsa",
+  "name": "Kabsa",
+  "otherNames": ["Machboos", "Makbous"],
+  "summary": "Rice cooked in the spiced stock of its own meat, with dried lime, and piled on one big plate.",
+  "facts": {
+    "rice": "Basmati",
+    "cooked": "Meat first, then the rice in the same stock",
+    "tastes": "Warmly spiced, with a sour edge from dried lime",
+    "servedWith": "Fresh tomato and chilli sauce, nuts and raisins"
+  },
+  "story": [
+    "Kabsa leads the table in Saudi Arabia. It is the dish set before guests and served on special occasions, on one large plate shared by four to ten people. The name comes from a word for pressing, because everything is packed into a single pot.",
+    "Its neighbours around the Gulf call it machboos or makbous and count it as theirs too. Whether it began in Saudi Arabia or Yemen is not settled. One story gives it to the Bedouin of the Arabian desert, and another sees it as a relative of mandi, Yemen’s pit-cooked meat and rice."
+  ],
+  "sources": [
+    {
+      "title": "Saudi Kabsa, Saudipedia",
+      "url": "https://saudipedia.com/en/saudi-kabsa"
+    },
+    {
+      "title": "Kabsa, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kabsa"
+    }
+  ],
+  "origins": ["saudi-arabia"],
+  "families": ["rice"],
+  "related": [
+    {
+      "slug": "biryani",
+      "why": "South Asia’s spiced rice and meat, cooked in layers."
+    },
+    {
+      "slug": "plov",
+      "why": "Central Asia’s one-pot rice, sweet with carrots."
+    }
+  ],
+  "photo": {
+    "file": "kabsa",
+    "alt": "A white plate of machboos, the Gulf’s name for kabsa: brown spiced rice with chicken, almonds, dried lime and a green chilli, seen from above",
+    "author": "Miansari66",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Machboos.JPG",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "Nadeem’s lamb kabsa",
+      "author": "Nadeem Turkia, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/nadeems-lamb-kabsa/ka1481hl8",
+      "variation": "lamb",
+      "minutes": 130,
+      "serves": "10",
+      "difficulty": "Medium",
+      "diets": ["dairy-free", "gluten-free"],
+      "summary": "Simmer lamb shanks with whole spices, dried lime and orange rind until nearly off the bone. Cook the rice in that stock with grated carrot. A piece of hot coal in the pot adds smoke, if you like.",
+      "ingredients": [
+        ["2 kg", "lamb shanks"],
+        ["1 kg", "basmati rice"],
+        ["1", "dried lime"],
+        ["5, plus 3 for the sauce", "tomatoes"],
+        ["1 tbsp", "tomato paste"],
+        ["1", "onion"],
+        ["4 cloves", "garlic"],
+        ["1 tbsp", "ginger"],
+        ["1/2 cup", "red pepper"],
+        ["2", "carrots"],
+        ["Rind of half, juice of 1", "oranges"],
+        ["2 sticks", "cinnamon"],
+        ["1 tsp, plus 4 pods", "cardamom"],
+        ["8 to 10", "cloves"],
+        ["2 tsp", "coriander seeds"],
+        ["20", "black peppercorns"],
+        ["1", "nutmeg"],
+        ["6 to 8", "bay leaves"],
+        ["1 cup", "roasted cashews"],
+        ["1/2 cup", "mint"],
+        ["1", "hot chilli"]
+      ]
+    },
+    {
+      "title": "Chicken kabsa",
+      "author": "The Delicious Crescent",
+      "url": "https://www.thedeliciouscrescent.com/chicken-kabsa/",
+      "variation": "chicken",
+      "minutes": 80,
+      "serves": "12",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Fry almonds and raisins for the top, then brown the onions and chicken. Everything simmers with tomato, dried lime and a home-made spice mix before the rice goes in.",
+      "ingredients": [
+        ["3 pounds", "chicken on the bone"],
+        ["2 cups", "basmati rice"],
+        ["2", "dried limes"],
+        ["2 cups", "tomatoes"],
+        ["2 tbsp", "tomato paste"],
+        ["2 large", "yellow onions"],
+        ["5 cloves", "garlic"],
+        ["1 tsp", "ginger"],
+        ["3", "carrots"],
+        ["4 in all", "green and red chillies"],
+        ["4 cups", "chicken stock"],
+        ["1/4 cup", "almonds"],
+        ["1/2 cup in all", "raisins and sultanas"],
+        ["2 sticks", "cinnamon"],
+        ["2", "bay leaves"],
+        ["1/2 tsp each", "cardamom, allspice, cumin and paprika"],
+        ["1/2 tsp", "saffron, or turmeric"],
+        ["1/4 cup", "olive oil"],
+        ["1 tbsp, optional", "ghee"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "lamb",
+      "name": "Lamb with orange",
+      "place": "Saudi Arabia",
+      "cooked": "Long and slow, with the rice cooked in the stock",
+      "tastes": "Deep and aromatic, with a little smoke",
+      "difference": "Shanks, orange and cashews make a feast for ten."
+    },
+    {
+      "slug": "chicken",
+      "name": "Chicken with raisins",
+      "place": "The Gulf",
+      "cooked": "In one pot, in under an hour and a half",
+      "tastes": "Lighter, with sweet fruit",
+      "difference": "Fried almonds and raisins go over the top."
+    }
+  ]
+}
