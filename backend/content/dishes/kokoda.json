@@ -31,6 +31,10 @@
   "families": ["citrus-cured-fish"],
   "related": [
     {
+      "slug": "aguachile",
+      "why": "Raw prawns with lime again, but fiery instead of creamy."
+    },
+    {
       "slug": "ceviche",
       "why": "Peru’s fish cured in citrus, sharper and without coconut milk."
     }

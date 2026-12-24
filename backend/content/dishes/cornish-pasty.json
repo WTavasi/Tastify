@@ -1,0 +1,116 @@
+{
+  "slug": "cornish-pasty",
+  "name": "Cornish pasty",
+  "otherNames": [],
+  "summary": "Beef, potato, swede and onion sealed raw in pastry, crimped along one side and baked slowly.",
+  "facts": {
+    "cooked": "Filled raw, then baked until the meat is tender",
+    "tastes": "Peppery and savoury, with rich gravy inside",
+    "servedWith": "Nothing. It is a whole meal in the hand"
+  },
+  "story": [
+    "The pasty was food for the rich before it was food for workers. By the 18th century it was common among working people in Cornwall, and tin miners took it underground because it stayed warm and needed no cutlery. When mining declined, Cornish families carried it to Australia, Mexico and the United States.",
+    "Since 2011 the name has been protected. A Cornish pasty must be made in Cornwall, be shaped like a D, and hold beef, potato, swede and onion. It is often said that miners held the crimped edge and threw it away. Old photographs show many of them eating pasties from end to end, wrapped in paper or cloth."
+  ],
+  "sources": [
+    {
+      "title": "About the pasty, Cornish Pasty Association",
+      "url": "https://cornishpastyassociation.co.uk/about-the-pasty/"
+    },
+    {
+      "title": "Pasty, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pasty"
+    }
+  ],
+  "origins": ["united-kingdom"],
+  "families": ["savoury-bakes", "stuffed-doughs"],
+  "related": [
+    {
+      "slug": "empanadas",
+      "why": "Argentina’s folded pastry, with spiced beef inside."
+    },
+    {
+      "slug": "meat-pie",
+      "why": "A pie for one hand, from Australia and New Zealand."
+    }
+  ],
+  "photo": {
+    "file": "cornish-pasty",
+    "alt": "A golden Cornish pasty on a white plate, crimped along one side, with gravy baked onto the crust",
+    "author": "David Johnson",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornish_pasty.jpeg",
+    "changes": "Cropped",
+    "fromAbove": false
+  },
+  "recipes": [
+    {
+      "title": "Mary’s Cornish pasty",
+      "author": "Mary Torr, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/marys-cornish-pasty/gqz9z9m4f",
+      "variation": "layered",
+      "timeNote": "1 hour 40 minutes, plus 2 hours to chill the pastry",
+      "serves": "2",
+      "difficulty": "Involved",
+      "diets": [],
+      "summary": "Fold and roll lard into the dough three times to build up layers. Fill it with raw skirt steak and chopped vegetables, crimp, and bake for about an hour. Makes two big ones.",
+      "ingredients": [
+        ["280 g", "beef skirt steak"],
+        ["1", "potato"],
+        ["1/2", "swede"],
+        ["2", "onions"],
+        ["1", "leek"],
+        ["455 g in all", "plain and strong flour"],
+        ["115 g", "lard"],
+        ["115 g", "margarine"],
+        ["300 ml", "water"],
+        ["1", "egg"],
+        ["50 ml", "milk"],
+        ["1 small knob", "butter"],
+        ["1/2 tsp", "white pepper"]
+      ]
+    },
+    {
+      "title": "Cornish pasties",
+      "author": "King Arthur Test Kitchen",
+      "url": "https://www.kingarthurbaking.com/recipes/cornish-pasties-recipe",
+      "variation": "shortcrust",
+      "minutes": 70,
+      "serves": "6",
+      "difficulty": "Medium",
+      "diets": [],
+      "summary": "Make a quick pastry with egg and vinegar, chill it and roll out six rounds. The filling is stirred together raw with thyme. A good size for lunch.",
+      "ingredients": [
+        ["340 g", "lean beef"],
+        ["1 cup", "potatoes"],
+        ["1/2 cup", "swede, parsnip or turnip"],
+        ["1/2 cup", "onion"],
+        ["360 g", "flour"],
+        ["1/2 cup", "lard, or butter"],
+        ["2", "eggs"],
+        ["2 tsp", "cider vinegar"],
+        ["1 tbsp fresh, or 1 tsp dried", "thyme"],
+        ["3 to 5 tbsp", "water"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "layered",
+      "name": "Layered pastry",
+      "place": "Cornwall, England",
+      "cooked": "With lard folded in, then a long bake",
+      "tastes": "Flaky and rich",
+      "difference": "More work, for a pastry that comes apart in layers. This one adds a leek."
+    },
+    {
+      "slug": "shortcrust",
+      "name": "Quick shortcrust",
+      "place": "United States",
+      "cooked": "A shorter bake, in smaller rounds",
+      "tastes": "Crumbly, with a hint of thyme",
+      "difference": "Simpler pastry, and herbs that the protected recipe leaves out."
+    }
+  ]
+}

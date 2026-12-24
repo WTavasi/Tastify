@@ -13,9 +13,10 @@ export function fourDishes() {
   const folder = mkdtempSync(join(tmpdir(), 'four-dishes-'));
   process.on('exit', () => rmSync(folder, { recursive: true, force: true }));
   const file = join(folder, 'catalogue.db');
-  writeDatabase(
-    { ...content, dishes: content.dishes.filter(({ slug }) => DISHES.includes(slug)) },
-    file,
-  );
+  const isKept = ({ slug }) => DISHES.includes(slug);
+  const dishes = content.dishes
+    .filter(isKept)
+    .map((dish) => ({ ...dish, related: dish.related.filter(isKept) }));
+  writeDatabase({ ...content, dishes }, file);
   return openCatalogue(file);
 }

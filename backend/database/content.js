@@ -4,7 +4,7 @@ import { DIETS } from '../src/diets.js';
 import { ingredientFinder } from '../src/search/ingredients.js';
 
 /** Squares for plates and suggestions, and a wide crop for the homepage stalls. */
-const PHOTO_SIZES = ['160', '480', '800', 'wide-640', 'wide-1200'];
+const PHOTO_SIZES = ['160', '480', '800', 'wide-640', 'wide-800', 'wide-1200'];
 const DIFFICULTIES = ['Easy', 'Medium', 'Involved'];
 const PHOTO_FOLDER = 'frontend/public/images/dishes';
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;

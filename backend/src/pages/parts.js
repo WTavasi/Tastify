@@ -12,15 +12,18 @@ export const countDishes = (total) => `${total} ${total === 1 ? 'dish' : 'dishes
 export const places = (dish) => dish.origins.map((origin) => origin.name).join(', ');
 export const regionOf = (dish) => dish.origins[0]?.region.slug;
 
-export const photo = (dish, { sizes, eager = false }) =>
+const loading = { first: html`fetchpriority="high"`, early: '', later: html`loading="lazy"` };
+
+/** `when` is `first` for a page's main photo, `early` for others in view at the start, or `later`. */
+export const photo = (dish, { sizes, when = 'later' }) =>
   dish.photo
-    ? html`<img class="plate" src="/images/dishes/${dish.photo.file}-800.webp" srcset="/images/dishes/${dish.photo.file}-480.webp 480w, /images/dishes/${dish.photo.file}-800.webp 800w" sizes="${sizes}" width="800" height="800" alt="${dish.photo.alt}" ${eager ? html`fetchpriority="high"` : html`loading="lazy"`}>`
+    ? html`<img class="plate" src="/images/dishes/${dish.photo.file}-800.webp" srcset="/images/dishes/${dish.photo.file}-480.webp 480w, /images/dishes/${dish.photo.file}-800.webp 800w" sizes="${sizes}" width="800" height="800" alt="${dish.photo.alt}" ${loading[when]}>`
     : html`<span class="plate plate-empty" aria-hidden="true">${dish.name}</span>`;
 
-/** The wide photo in a homepage stall. Those in view at the start are `eager`. */
-export const stallPhoto = (dish, eager) =>
+/** The wide photo in a homepage stall. Phones always get the 800 one, which is sharp enough and quick. */
+export const stallPhoto = (dish, when) =>
   dish.photo
-    ? html`<img src="/images/dishes/${dish.photo.file}-wide-640.webp" srcset="/images/dishes/${dish.photo.file}-wide-640.webp 640w, /images/dishes/${dish.photo.file}-wide-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" width="1200" height="800" alt="${dish.photo.alt}" ${eager ? html`fetchpriority="high"` : html`loading="lazy"`}>`
+    ? html`<picture><source media="(max-width: 760px)" srcset="/images/dishes/${dish.photo.file}-wide-800.webp"><img src="/images/dishes/${dish.photo.file}-wide-640.webp" srcset="/images/dishes/${dish.photo.file}-wide-640.webp 640w, /images/dishes/${dish.photo.file}-wide-1200.webp 1200w" sizes="50vw" width="1200" height="800" alt="${dish.photo.alt}" ${loading[when]}></picture>`
     : html`<span class="no-photo" aria-hidden="true">Photo to come</span>`;
 
 export const facts = (list) =>
@@ -38,11 +41,11 @@ export const summary = (dish) => html`<p class="quiet">${dish.summary}</p>`;
 export const favouriteButton = (dish) =>
   html`<button class="button favourite" type="button" data-favourite="${dish.slug}" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.6a5 5 0 0 1 7.1-7l.7.7.7-.7a5 5 0 0 1 7.1 7z"/></svg>Favourite<span class="unseen"> ${dish.name}</span></button>`;
 
-/** Dishes as a row of plates. `detail` adds something under each one. */
+/** Dishes as a row of plates. `detail` adds something under each one. Rows under an h2 start the page. */
 export const plates = (dishes, detail = summary, heading = 'h2') => html`
   <ul class="plates">${dishes.map(
-    (dish) => html`
-    <li><a class="plate-link" href="/dishes/${dish.slug}">${photo(dish, { sizes: '(max-width: 760px) 45vw, 22vw' })}
+    (dish, index) => html`
+    <li><a class="plate-link" href="/dishes/${dish.slug}">${photo(dish, { sizes: '(max-width: 760px) 40vw, 22vw', when: heading === 'h2' && index < 4 ? 'early' : 'later' })}
       ${heading === 'h3' ? html`<h3>${dish.name}</h3>` : html`<h2>${dish.name}</h2>`}</a>
       <p>${places(dish)}</p>${detail(dish)}</li>`,
   )}

@@ -27,6 +27,10 @@
   "families": ["citrus-cured-fish"],
   "related": [
     {
+      "slug": "aguachile",
+      "why": "Mexico’s hotter, quicker version, usually with prawns."
+    },
+    {
       "slug": "kokoda",
       "why": "Fish cured in citrus on the other side of the Pacific, softened with coconut milk."
     }

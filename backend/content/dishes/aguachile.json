@@ -1,0 +1,109 @@
+{
+  "slug": "aguachile",
+  "name": "Aguachile",
+  "otherNames": [],
+  "summary": "Raw prawns or scallops in lime juice and fierce green chilli, served at once with cucumber and red onion.",
+  "facts": {
+    "cooked": "Not cooked. Dressed in lime and chilli just before eating",
+    "tastes": "Very hot, sharp and fresh",
+    "servedWith": "Crisp corn tortillas, cucumber and avocado"
+  },
+  "story": [
+    "The name means chilli water, and that is how it began. In the mountains of Sinaloa, in north-west Mexico, meat went into boiling water with chiltepín, a tiny and very hot local chilli. When the recipe reached the coast, prawns replaced the meat and lime juice joined the chilli.",
+    "The lime and chilli go on at the last minute, so aguachile is rawer and hotter than most ceviche. Green versions are blended with fresh chilli and coriander. There are red and black ones too, and some use octopus, clams or scallops.",
+    "Lime juice does not kill germs as cooking does. The prawns or scallops have to be very fresh and eaten straight away."
+  ],
+  "sources": [
+    {
+      "title": "Aguachile, Sinaloa Science Center on Google Arts and Culture",
+      "url": "https://artsandculture.google.com/story/_AUhwDbmKAqfLw"
+    },
+    {
+      "title": "The classic shrimp aguachile, Rick Bayless",
+      "url": "https://www.rickbayless.com/recipe/shrimp-in-aguachile/"
+    }
+  ],
+  "origins": ["mexico"],
+  "families": ["citrus-cured-fish"],
+  "related": [
+    {
+      "slug": "ceviche",
+      "why": "Peru’s cured fish, given longer in the lime."
+    },
+    {
+      "slug": "tacos-al-pastor",
+      "why": "Mexico again, cooked over fire this time."
+    }
+  ],
+  "photo": {
+    "file": "aguachile",
+    "alt": "Green aguachile of scallops with half-moons of cucumber and curls of red onion on a white plate",
+    "author": "T.Tseng",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Scallops_aguachile_(42113842215)_(cropped).jpg",
+    "changes": "Cropped"
+  },
+  "recipes": [
+    {
+      "title": "The classic shrimp aguachile",
+      "author": "Rick Bayless",
+      "url": "https://www.rickbayless.com/recipe/shrimp-in-aguachile/",
+      "variation": "prawns",
+      "timeNote": "The source does not give a time",
+      "serves": "6",
+      "difficulty": "Easy",
+      "diets": ["pescatarian", "dairy-free", "gluten-free"],
+      "summary": "Blend lime juice with serrano chillies and salt. Lay halved raw prawns on cold plates, pour the lime over and serve right away with onion and coriander.",
+      "ingredients": [
+        ["1 pound", "large, very fresh prawns"],
+        ["1 1/4 cups", "lime juice"],
+        ["1 to 2", "serrano chillies"],
+        ["1/2 cup", "red onion"],
+        ["1 cup", "coriander leaves"],
+        ["To taste", "salt"]
+      ]
+    },
+    {
+      "title": "Mexican aguachile scallops",
+      "author": "Pablo Galindo, SBS Food",
+      "url": "https://www.sbs.com.au/food/recipe/mexican-aguachile-scallops/khkvopk8b",
+      "variation": "scallops",
+      "minutes": 20,
+      "serves": "4",
+      "difficulty": "Easy",
+      "diets": ["pescatarian", "dairy-free"],
+      "summary": "Slice scallops thinly and leave them in lemon juice, salt and chilli for ten minutes. Blend some of the liquid into a green sauce, then serve with a mango salsa and fried tortillas.",
+      "ingredients": [
+        ["6", "scallops"],
+        ["1 cup", "lemon juice"],
+        ["4", "hot green chillies"],
+        ["1/2 bunch", "coriander"],
+        ["1", "cucumber"],
+        ["1", "mango"],
+        ["1", "red onion"],
+        ["1", "red pepper"],
+        ["4", "corn tortillas"],
+        ["2 tbsp", "olive oil"]
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "slug": "prawns",
+      "name": "Classic prawns",
+      "place": "Sinaloa, Mexico",
+      "cooked": "Dressed on the plate and served at once",
+      "tastes": "Sharp and very hot",
+      "difference": "Little more than prawns, lime and chilli."
+    },
+    {
+      "slug": "scallops",
+      "name": "Scallops with mango",
+      "place": "Mexico",
+      "cooked": "Ten minutes in lemon juice",
+      "tastes": "Softer, with some sweetness",
+      "difference": "Mango salsa cools the chilli, and lemon stands in for lime."
+    }
+  ]
+}

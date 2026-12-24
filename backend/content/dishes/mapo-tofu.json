@@ -22,6 +22,10 @@
   "families": ["wok-dishes"],
   "related": [
     {
+      "slug": "lomo-saltado",
+      "why": "What happened when Chinese stir-frying reached Peru."
+    },
+    {
       "slug": "jiaozi",
       "why": "A milder side of Chinese cooking, with vinegar for dipping."
     },

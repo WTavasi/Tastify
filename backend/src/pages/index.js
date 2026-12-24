@@ -18,14 +18,20 @@ import {
 export { dishes } from './dishes.js';
 export { country, region, regions } from './places.js';
 
+/** Chosen by eye, for photos that suit a wide window. Other regions show their first photo from above. */
+const IN_THE_WINDOW = ['injera', 'ceviche', 'biryani', 'adobo', 'moussaka', 'dolma', 'lamington'];
+
 export function home(catalogue) {
-  const dishes = catalogue.listDishes({ pageSize: 50 }).data;
+  const dishes = catalogue.allCards();
   const stalls = catalogue.regions
     .map((region) => {
       const from = dishes.filter((dish) => regionOf(dish) === region.slug);
       return {
         region,
-        dish: from.find(({ photo }) => photo && photo.fromAbove !== false) ?? from[0],
+        dish:
+          from.find(({ slug }) => IN_THE_WINDOW.includes(slug)) ??
+          from.find(({ photo }) => photo && photo.fromAbove !== false) ??
+          from[0],
       };
     })
     .filter(({ dish }) => dish);
@@ -42,7 +48,7 @@ export function home(catalogue) {
       <section class="stalls" aria-label="A dish from each region" data-stalls>${stalls.map(
         ({ region, dish }, index) => html`
         <article class="stall" data-region="${region.slug}"><h2><a href="/regions/${region.slug}">${region.name}</a></h2>
-          <a class="serve" href="/dishes/${dish.slug}"><span class="words"><b>${dish.name}</b><span class="from">${places(dish)}</span><span class="about">${dish.summary}</span></span><span class="window">${stallPhoto(dish, index < 3)}</span></a>
+          <a class="serve" href="/dishes/${dish.slug}"><span class="words"><b>${dish.name}</b><span class="from">${places(dish)}</span><span class="about">${dish.summary}</span></span><span class="window">${stallPhoto(dish, ['first', 'early'][index] ?? 'later')}</span></a>
         </article>`,
       )}
       </section>
@@ -86,7 +92,7 @@ export const dish = (item) =>
         <div><h1>${item.name}</h1><p class="origins">${item.origins.map((origin, index) => html`${index > 0 && ', '}<a href="/countries/${origin.slug}">${origin.name}</a>`)}</p><p class="lead">${item.summary}</p>
           ${item.otherNames.length > 0 && html`<p>Also called ${item.otherNames.join(', ')}</p>`}
           ${favouriteButton(item)}</div>
-        ${photo(item, { sizes: '(max-width: 760px) 80vw, 34vw', eager: true })}
+        ${photo(item, { sizes: '(max-width: 760px) 80vw, 34vw', when: 'first' })}
       </header>
       <section class="block story"><div><h2>The story</h2>${item.story.map((paragraph) => html`<p>${paragraph}</p>`)}
         <p class="quiet">Sources: ${item.sources.map((source, index) => html`${index > 0 && '; '}<a href="${source.url}" rel="noopener">${source.title}</a>`)}</p></div>

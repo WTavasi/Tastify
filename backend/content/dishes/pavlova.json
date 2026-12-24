@@ -26,6 +26,10 @@
   "families": ["cakes-and-bakes"],
   "related": [
     {
+      "slug": "pastel-de-nata",
+      "why": "A good use for the egg yolks you have left."
+    },
+    {
       "slug": "lamington",
       "why": "Australia’s other famous dessert, made of sponge, chocolate and coconut."
     },

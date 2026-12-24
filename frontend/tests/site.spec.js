@@ -446,20 +446,15 @@ test.describe('the homepage stalls', () => {
 
   test('have their photos ready before they slide into view', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await watch(page);
-    for (let turn = 0; turn < 7; turn++) {
-      await page.waitForLoadState('networkidle');
-      await page.getByRole('button', { name: 'Next region' }).click();
-      const blank = await page.locator('.window img').evaluateAll((all) =>
-        all
-          .filter((node) => {
-            const { left, right } = node.closest('.stall').getBoundingClientRect();
-            return right > 0 && left < innerWidth && !node.naturalWidth;
-          })
-          .map((node) => node.alt),
-      );
-      expect(blank).toEqual([]);
-    }
+    await page.goto('/');
+    // Nobody has moved the stalls yet, but the ones still out of sight are ready too.
+    await expect
+      .poll(() =>
+        page
+          .locator('.window img')
+          .evaluateAll((all) => all.filter((node) => !node.naturalWidth).map((node) => node.alt)),
+      )
+      .toEqual([]);
   });
 
   test('stay still for people who ask for less movement', async ({ page }) => {

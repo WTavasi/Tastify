@@ -2,11 +2,13 @@
 
 **Explore the world's food, one dish at a time.** Find a dish, learn where it comes from, compare the different ways people make it, then follow links to full recipes and videos.
 
+**Visit the site: [tastify-liard.vercel.app](https://tastify-liard.vercel.app)**
+
 ![The Tastify homepage, with search and a stall for each region](docs/images/home.jpg)
 
 Tastify began as coursework for *Internet Application Programming*. It is now a small, complete web application built with Node.js, SQLite and plain JavaScript, with no front-end framework.
 
-> **In development.** 53 dishes so far, from every region, in 14 families: rice dishes, rice and beans, rice puddings, maize and cassava staples, flatbreads, stuffed doughs and dumplings, noodle soups, stews, skewers and grills, citrus-cured fish, wok dishes, breakfasts, savoury pies and bakes, and cakes and bakes.
+> **Test version.** 60 dishes so far, from every region, in 14 families: rice dishes, rice and beans, rice puddings, maize and cassava staples, flatbreads, stuffed doughs and dumplings, noodle soups, stews, skewers and grills, citrus-cured fish, wok dishes, breakfasts, savoury pies and bakes, and cakes and bakes.
 
 ## Results
 
