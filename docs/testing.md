@@ -13,7 +13,7 @@ Measured on 23 December 2026, with 53 dishes, on a MacBook.
 
 | Check | Result |
 | --- | --- |
-| Content, search, API and page tests | 130 passed |
+| Content, search, API and page tests | 132 passed |
 | Browser tests, at desktop and phone sizes | 115 passed |
 | Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 31 addresses at both sizes |
 | Time to answer a search or suggestion request | About 4 to 7 ms, with the browser and server on the same computer |
@@ -28,6 +28,7 @@ Measured on 23 December 2026, with 53 dishes, on a MacBook.
 | [Content](../backend/tests/content.test.js) | Each content rule catches a dish that breaks it |
 | [Catalogue](../backend/tests/catalogue.test.js) | Every region has a dish, every dish can be found by name, dietary labels, and every link inside the site |
 | [Suggestions](../backend/tests/suggestions.test.js) | "You may like" ranks matches sensibly, gives a reason for each and never repeats a dish |
+| [Vercel](../backend/tests/vercel.test.js) | Vercel finds the public files and sends them with the same headers as the app |
 | [Search](../backend/tests/search.test.js) | Ingredients, times, dietary needs, close matches, spelling and suggestions |
 | [Site](../backend/tests/site.test.js) | Every page and API request, bad input, security headers and caching |
 | [Browser](../frontend/tests/site.spec.js) | Search by keyboard, filters and the back button, the moving stalls, favourites, narrow phones, credits, videos, and use without JavaScript |

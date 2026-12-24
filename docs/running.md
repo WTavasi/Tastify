@@ -28,6 +28,14 @@ Then open <http://localhost:3000>.
 
 Each commit tidies and checks the files in it.
 
+## Putting it on Vercel
+
+1. Sign in to [Vercel](https://vercel.com/new) with GitHub and import the repository.
+2. Leave every setting as it is. Vercel recognises Express and reads the rest from `vercel.json`.
+3. Choose **Deploy**.
+
+The first deployment is public straight away. After that, merging to `main` updates the site, and every other branch gets its own preview address.
+
 ## When something goes wrong
 
 | Problem | What to do |

@@ -12,6 +12,14 @@ We chose Vercel because it suits a small, read-only, non-commercial site and avo
 
 ## Consequences
 
-Before launch we test that the database file works there and confirm that the free plan's rules cover this site. If Tastify ever becomes commercial, we review the plan.
+The free plan is for personal, non-commercial use, which covers Tastify: it earns nothing and has no adverts. It allows about 100 GB of downloads and a million page or API requests a month. A site that goes over can be paused. If Tastify ever becomes commercial, we review the plan.
 
-Sources: [Render free plan](https://render.com/docs/free), [Vercel runtimes](https://vercel.com/docs/functions/runtimes), [Express on Vercel](https://vercel.com/docs/frameworks/backend/express).
+Vercel fixes where a few things live:
+
+- It looks for the app in the main folder, so [`server.js`](../../server.js) is there and only starts the real one.
+- It serves photos, styles and scripts itself, from a folder called `public`. Ours is a link to `frontend/public`.
+- Those files skip Express, so [`vercel.json`](../../vercel.json) repeats their headers. A test checks that the two match.
+
+Vercel's own build was run on a laptop in December 2026. The database file is included, and the browser tests pass on the result with its files set to read-only.
+
+Sources: [Render free plan](https://render.com/docs/free), [Vercel runtimes](https://vercel.com/docs/functions/runtimes), [Express on Vercel](https://vercel.com/docs/frameworks/backend/express), [Vercel fair use](https://vercel.com/docs/limits/fair-use-guidelines), [Vercel terms](https://vercel.com/legal/terms).

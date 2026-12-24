@@ -29,3 +29,6 @@ build/
 # Browser test output
 test-results/
 playwright-report/
+
+# Vercel's local files
+.vercel/
