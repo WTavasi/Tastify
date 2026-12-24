@@ -5,10 +5,10 @@
    - `related` holds dishes you would suggest yourself, each with a `why`. "You may like" fills up to four from shared families, places and ingredients.
 3. Add its photo to `frontend/public/images/dishes/` as WebP files. The homepage stall uses the wide ones, cropped close to the food.
    - Follow [Food images](../DESIGN.md#food-images): from above wherever possible, and compared with others first.
-   - If the best photo is not from above, add `"fromAbove": false` to it. Homepage stalls then prefer another dish.
+   - If the best photo is not from above, add `"fromAbove": false` to it. Homepage stalls then prefer another dish. The ones shown now are chosen by name in [`pages/index.js`](../backend/src/pages/index.js).
    - A dish with no trustworthy photo has `"photo": null` and shows a plain circle.
    - Squares: `pilau-160.webp`, `pilau-480.webp` and `pilau-800.webp`
-   - Wide, three across for every two down: `pilau-wide-640.webp` and `pilau-wide-1200.webp`
+   - Wide, three across for every two down: `pilau-wide-640.webp`, `pilau-wide-800.webp` and `pilau-wide-1200.webp`. Phones get the 800 one, so keep it under about 70 KB
 4. Run `npm run build`. It lists anything missing or misspelt.
 5. Open the dish and read it as a visitor would.
 

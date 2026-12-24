@@ -96,8 +96,6 @@ export function movingStalls(stalls) {
     const hidesNames = open > width / 2;
     for (const { stall, away: distance, grown, width: wide, left } of row) {
       const gap = Math.abs(distance);
-      // Photos load well before their stall slides into view, but not before they are needed.
-      if (gap < 2.6) stall.querySelector('img')?.setAttribute('loading', 'eager');
       stall.style.width = `${wide + 1}px`; // the extra pixel hides hairlines between stalls
       stall.style.transform = `translateX(${left + shift}px)`;
       stall.style.setProperty('--grown', grown.toFixed(4));
@@ -259,6 +257,13 @@ export function movingStalls(stalls) {
     drawn = position;
     frame = isSeen ? requestAnimationFrame(move) : undefined;
   }
+
+  // Once the page has what it needs, fetch the rest, so no stall slides into view without its photo.
+  const fetchPhotos = () => {
+    for (const image of stalls.querySelectorAll('img')) image.loading = 'eager';
+  };
+  if (document.readyState === 'complete') fetchPhotos();
+  else addEventListener('load', fetchPhotos, { once: true });
 
   new ResizeObserver(measure).observe(stalls);
   // Nothing runs while the stalls are out of sight.
