@@ -1,5 +1,4 @@
 import { html } from './html.js';
-import { IDEAS } from '../search/index.js';
 import { duration } from '../wording.js';
 import {
   dishFacts,
@@ -7,59 +6,16 @@ import {
   favouriteButton,
   layout,
   photo,
-  places,
   plates,
   regionOf,
-  searchBar,
-  stallPhoto,
   summary,
 } from './parts.js';
 
+export { about } from './about.js';
 export { dishes } from './dishes.js';
+export { home } from './home.js';
 export { copyright, privacy, terms } from './legal.js';
 export { country, region, regions } from './places.js';
-
-/** Chosen by eye, for photos that suit a wide window. Other regions show their first photo from above. */
-const IN_THE_WINDOW = ['injera', 'ceviche', 'biryani', 'adobo', 'moussaka', 'dolma', 'lamington'];
-
-export function home(catalogue) {
-  const dishes = catalogue.allCards();
-  const stalls = catalogue.regions
-    .map((region) => {
-      const from = dishes.filter((dish) => regionOf(dish) === region.slug);
-      return {
-        region,
-        dish:
-          from.find(({ slug }) => IN_THE_WINDOW.includes(slug)) ??
-          from.find(({ photo }) => photo && photo.fromAbove !== false) ??
-          from[0],
-      };
-    })
-    .filter(({ dish }) => dish);
-  const rice = catalogue.getFamily('rice');
-  return layout({
-    ownSearch: true,
-    description:
-      'Find a dish, learn where it comes from and compare the different ways people make it.',
-    main: html`
-      <div class="hello"><h1>What’s the world eating?</h1>
-        ${searchBar()}
-        <div class="ideas"><span id="ideas">Try</span><ul aria-labelledby="ideas">${IDEAS.map((idea) => html`<li><a href="/dishes?${new URLSearchParams({ q: idea })}">${idea}</a></li>`)}<li><a class="surprise" href="/surprise">Surprise me</a></li></ul></div>
-      </div>
-      <section class="stalls" aria-label="A dish from each region" data-stalls>${stalls.map(
-        ({ region, dish }, index) => html`
-        <article class="stall" data-region="${region.slug}"><h2><a href="/regions/${region.slug}">${region.name}</a></h2>
-          <a class="serve" href="/dishes/${dish.slug}"><span class="words"><b>${dish.name}</b><span class="from">${places(dish)}</span><span class="about">${dish.summary}</span></span><span class="window">${stallPhoto(dish, ['first', 'early'][index] ?? 'later')}</span></a>
-        </article>`,
-      )}
-      </section>
-      <div class="steer"></div>
-      <section class="block"><h2 class="big">${rice.headline}</h2>
-        ${plates(rice.dishes.slice(0, 4), (dish) => dishFacts(dish, ['cooked', 'tastes']), 'h3')}
-        <p class="more"><a class="button" href="/families/rice">Compare all ${rice.dishes.length}</a></p>
-      </section>`,
-  });
-}
 
 const recipe = (item, dish) => {
   const variation = dish.variations.find(({ slug }) => slug === item.variation);

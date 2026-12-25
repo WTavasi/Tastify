@@ -14,10 +14,10 @@ Tastify began as coursework for *Internet Application Programming*. It is now a 
 
 | Measure | Result |
 | --- | --- |
-| **Automated tests** | 271 passing: 150 for content, search, API and pages, and 121 in the browser |
+| **Automated tests** | 284 passing: 152 for content, search, API and pages, and 132 in the browser |
 | **Accessibility** | No problems found by automatic WCAG 2.2 AA checks, at desktop and phone sizes |
 | **Search** | Answered in about 4 to 7 ms on a laptop |
-| **JavaScript** | 25 KB on the homepage, and every page but Favourites works without it |
+| **JavaScript** | 28 KB on the homepage, and every page but Favourites works without it |
 
 How these were measured, and what they do not show, is in **[docs/testing.md](docs/testing.md)**.
 
@@ -62,7 +62,7 @@ Each region has its own colour, which follows it to its countries and dishes.
 
 | Feature | What it does |
 | --- | --- |
-| **Homepage stalls** | Regions drift past and open in the middle. Drag, step or pause them |
+| **Homepage stalls** | Regions drift past and open in the middle, with new dishes on each lap. Drag, step or pause them |
 | **Regions and countries** | Browse from a part of the world to a country to a dish |
 | **Families** | Compare dishes built on the same idea, side by side |
 | **Dish pages** | A sourced story, variations, recipes and videos |

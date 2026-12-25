@@ -78,6 +78,17 @@ export const layout = ({ title, description, main, q = '', ownSearch = false }) 
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="logo" href="/">Tastify</a>${!ownSearch && searchBar(q)}<nav aria-label="Main"><a href="/regions">Regions</a><a href="/families">Families</a><a href="/favourites">Favourites</a></nav></header>
 <main id="main" tabindex="-1">${main}</main>
-<footer class="foot"><p>© 2026 Tastify</p><a href="/dishes">All dishes</a><a href="/credits" data-credits>Photo credits</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/copyright">Copyright</a></footer>
+<footer class="foot"><p>© 2026 Tastify</p><a href="/dishes">All dishes</a><a href="/credits" data-credits>Photo credits</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/copyright">Copyright</a></footer>
 </body>
 </html>`);
+
+/** A page of plain text, as pairs of a heading and what goes under it. */
+export const textPage = ({ title, description, lead, sections, updated }) =>
+  layout({
+    title,
+    description,
+    main: html`
+    <div class="intro"><h1>${title}</h1><p class="lead">${lead}</p></div>
+    <div class="block block-close reading">${sections.map(([heading, text]) => html`<section><h2>${heading}</h2>${text}</section>`)}
+      ${updated && html`<p class="quiet">Last updated ${updated}</p>`}</div>`,
+  });

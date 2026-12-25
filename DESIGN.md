@@ -55,7 +55,7 @@ From Apple's detailed guidance:
 
 ## Colour
 
-Colour means place. Each region has one colour, used on its stall and its pages, and always shown with the region's name. Colours are not taken from national flags.
+Colour means place. Each region has one colour, used on its stall and its pages, and always shown with the region's name. A family tile takes the colour of the dish in its photo, and names both. Colours are not taken from national flags.
 
 | Region | Colour | Text on it |
 | --- | --- | --- |
@@ -117,9 +117,12 @@ The homepage stalls stand in one row, like shopfronts on a market street.
 
 Movement helps people see what is there, or answers something they did. It is never only decoration.
 
-- The stalls are the one thing that moves by itself. They travel from left to right at a steady, slow pace, about eight seconds for each region.
+- The stalls are the one thing that keeps moving by itself. They travel from left to right at a steady, slow pace, about eight seconds for each region.
 - They slow to a stop when pointed at, and wait while someone uses the keyboard on them or types in the search bar. They gather pace again afterwards.
 - People can drag, swipe, use the arrow keys, or press Pause.
+- A stall changes its dish only while it moves by itself, and only when it is as far from view as it can get. Moving the stalls by hand never changes them, so people can go back to what they just saw.
+- A family tile on the homepage shows more of its dishes while pointed at. On phones it does so twice as it reaches the middle of the screen, then rests. The colour changes with the dish's region.
+- Plates behave like plates: they turn into place as they scroll in, and turn a little when pointed at.
 - They start paused for people who ask their device for less motion, and other movement is switched off.
 
 ## Writing

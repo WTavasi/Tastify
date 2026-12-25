@@ -1,22 +1,12 @@
 import { html } from './html.js';
-import { layout } from './parts.js';
+import { textPage } from './parts.js';
 
 const UPDATED = '25 December 2026';
 const ISSUES = 'https://github.com/WTavasi/Tastify/issues';
 
-/** A page of plain text, as pairs of a heading and what goes under it. */
-const textPage = ({ title, description, lead, sections }) =>
-  layout({
-    title,
-    description,
-    main: html`
-    <div class="intro"><h1>${title}</h1><p class="lead">${lead}</p></div>
-    <div class="block block-close reading">${sections.map(([heading, text]) => html`<section><h2>${heading}</h2>${text}</section>`)}
-      <p class="quiet">Last updated ${UPDATED}</p></div>`,
-  });
-
 export const privacy = () =>
   textPage({
+    updated: UPDATED,
     title: 'Privacy',
     description: 'What Tastify keeps, what it does not, and who else is involved.',
     lead: 'Tastify has no accounts, adverts or tracking, and it sets no cookies.',
@@ -56,6 +46,7 @@ export const privacy = () =>
 
 export const terms = () =>
   textPage({
+    updated: UPDATED,
     title: 'Terms of use',
     description: 'What to expect from Tastify, and what we ask of you.',
     lead: 'Tastify is a free, personal project for exploring food. By using it, you agree to these terms.',
@@ -93,6 +84,7 @@ export const terms = () =>
 
 export const copyright = () =>
   textPage({
+    updated: UPDATED,
     title: 'Copyright',
     description: 'Who owns the words, photos and recipes on Tastify, and how to report a problem.',
     lead: 'Much of what you see here was made by other people, and we want them to get the credit.',

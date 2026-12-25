@@ -267,6 +267,11 @@ export function openCatalogue(file) {
     families,
     diets,
     ingredients,
+    totals: db
+      .prepare(
+        'SELECT (SELECT count(*) FROM dish) AS dishes, (SELECT count(DISTINCT country) FROM dish_country) AS countries, (SELECT count(*) FROM recipe) AS recipes',
+      )
+      .get(),
     listDishes,
     dishesUsingSome,
     getDish,

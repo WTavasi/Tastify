@@ -77,10 +77,43 @@ export function movingStalls(stalls) {
     restUntil = performance.now() + time;
   };
 
+  /** Puts another of the region's dishes in a stall that nobody can see. */
+  async function changeDish(stall) {
+    const others = stall.querySelector('template')?.content;
+    if (!others?.children.length) return;
+    const pick = others.children[Math.floor(Math.random() * others.children.length)];
+    const next = document.importNode(pick, true);
+    next.draggable = false;
+    const image = next.querySelector('img');
+    Object.assign(image, { draggable: false, loading: 'eager' });
+    try {
+      await image.decode();
+    } catch {
+      return; // keep the dish that is there
+    }
+    const { left, right } = stall.getBoundingClientRect();
+    if ((right > 0 && left < width) || stall.contains(document.activeElement)) return;
+    const old = stall.querySelector('.serve');
+    old.replaceWith(next);
+    pick.replaceWith(old);
+  }
+
+  const lastAway = new Map();
+  /** A stall passes from one end of the row to the other as far from view as it can get. Dishes only
+      change there, and only while the stalls move by themselves, so stepping back shows what was there. */
+  function changeUnseen(row) {
+    for (const { stall, away } of row) {
+      const hasPassed = Math.abs(away - (lastAway.get(stall) ?? away)) > all.length / 2;
+      lastAway.set(stall, away);
+      if (hasPassed && !glide && !held && speed) changeDish(stall);
+    }
+  }
+
   function draw() {
     const row = all
       .map((stall, index) => ({ stall, away: wrap(index - position, all.length) }))
       .sort((a, b) => a.away - b.away);
+    changeUnseen(row);
     let edge = 0;
     for (const each of row) {
       each.grown = Math.abs(each.away) < 1 ? Math.cos((each.away * Math.PI) / 2) ** 2 : 0;

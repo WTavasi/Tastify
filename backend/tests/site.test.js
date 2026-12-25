@@ -179,6 +179,7 @@ const pages = [
   ['/favourites', 200, /this browser only.*Favourites need JavaScript/s],
   ['/surprise', 200, /Recipes to cook/],
   ['/credits', 200, /Douglas Lopez/],
+  ['/about', 200, /personal project/],
   ['/privacy', 200, /sets no cookies/],
   ['/terms', 200, /Always check the full recipe/],
   ['/copyright', 200, /photo credits/],
@@ -238,4 +239,10 @@ test('a new page never uses an old stylesheet or script', async () => {
 test('keeps the promise of no cookies', async () => {
   for (const path of ['/', '/dishes/pilau', '/surprise', '/privacy', '/api/v1/dishes'])
     assert.equal((await get(path, { redirect: 'manual' })).headers.get('set-cookie'), null, path);
+});
+
+test('the homepage counts what is really in the catalogue', async () => {
+  const page = await (await get('/')).text();
+  assert.match(page, /there are 4 dishes from \d+ countries/);
+  assert.match(page, /Same dish, different cooks.*Nigerian jollof.*Ghanaian jollof/s);
 });

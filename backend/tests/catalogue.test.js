@@ -28,12 +28,15 @@ test('every region has a dish and a stall', async () => {
 
 test('a stall prefers a dish photographed from above', async () => {
   const home = await (await get('/')).text();
-  const chosen = [...home.matchAll(/class="serve" href="\/dishes\/([^"]+)"/g)].map(
+  const shown = home.replace(/<template>.*?<\/template>/gs, '');
+  const chosen = [...shown.matchAll(/class="serve" href="\/dishes\/([^"]+)"/g)].map(
     ([, slug]) => slug,
   );
   assert.equal(chosen.length, catalogue.regions.length);
   for (const slug of chosen) assert.notEqual(catalogue.getDish(slug).photo.fromAbove, false, slug);
   assert.doesNotMatch(home, /Photo to come/);
+  // The first dish, and three more for each stall to change to.
+  assert.equal(home.split('class="serve"').length - 1, catalogue.regions.length * 4);
 });
 
 test('every search idea finds something', () => {

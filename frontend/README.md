@@ -6,7 +6,8 @@ Everything sent to the browser. Pages arrive finished from the server, so each s
 | --- | --- |
 | [`public/css/main.css`](public/css/main.css) | All styles, following [DESIGN.md](../DESIGN.md) |
 | [`public/js/main.js`](public/js/main.js) | Starts the modules below |
-| [`public/js/moving-stalls.js`](public/js/moving-stalls.js) | Moves the homepage stalls, with dragging, keyboard control and pause |
+| [`public/js/family-tiles.js`](public/js/family-tiles.js) | Shows more of a family's dishes in its homepage tile |
+| [`public/js/moving-stalls.js`](public/js/moving-stalls.js) | Moves the homepage stalls and changes their dishes out of sight, with dragging, keyboard control and pause |
 | [`public/js/search-bar.js`](public/js/search-bar.js) | Suggestions while typing, and keyboard control |
 | [`public/js/recent-searches.js`](public/js/recent-searches.js) | Remembers the last few searches in this browser only |
 | [`public/js/favourites.js`](public/js/favourites.js) | Saves dishes in this browser and shows them on the Favourites page |
