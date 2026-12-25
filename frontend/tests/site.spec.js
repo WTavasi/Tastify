@@ -47,6 +47,9 @@ for (const path of [
   '/dishes?q=rice,beef,onions',
   '/favourites',
   '/credits',
+  '/privacy',
+  '/terms',
+  '/copyright',
   '/nope',
 ]) {
   test(`${path} is accessible, fits the screen and shows its images`, async ({ page }) => {

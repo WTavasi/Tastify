@@ -719,6 +719,14 @@ main:focus {
   padding: 0.4rem 0;
 }
 
+/* Pages of plain text */
+.reading section {
+  margin-bottom: 2.75rem;
+}
+.reading p {
+  margin-top: 0.75rem;
+}
+
 /* Regions and countries */
 .band {
   display: grid;
