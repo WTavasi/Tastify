@@ -33,5 +33,4 @@ Start with the first two. The rest is for when you want the detail.
 | Document | What it covers |
 | --- | --- |
 | [Decisions](decisions/README.md) | Choices that are not obvious from the code, and why |
-| [PRODUCT.md](../PRODUCT.md) | Who Tastify is for and what must stay true |
 | [DESIGN.md](../DESIGN.md) | Colour, type, photos, layout and what to avoid |

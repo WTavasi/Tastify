@@ -26,7 +26,7 @@ shape:
 
 # Design
 
-The visual system: colour, type, photos, layout and what to avoid. Who Tastify is for is in [PRODUCT.md](PRODUCT.md), and the styles themselves are in [main.css](frontend/public/css/main.css).
+The visual system: colour, type, photos, layout and what to avoid. The styles themselves are in [main.css](frontend/public/css/main.css).
 
 The direction is a **street market**: bold stalls of colour with food on them, surrounded by plenty of white. It should feel lively and still be easy to read at a glance.
 

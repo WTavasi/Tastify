@@ -14,7 +14,7 @@ Tastify began as coursework for *Internet Application Programming*. It is now a 
 
 | Measure | Result |
 | --- | --- |
-| **Automated tests** | 257 passing: 136 for content, search, API and pages, and 121 in the browser |
+| **Automated tests** | 271 passing: 150 for content, search, API and pages, and 121 in the browser |
 | **Accessibility** | No problems found by automatic WCAG 2.2 AA checks, at desktop and phone sizes |
 | **Search** | Answered in about 4 to 7 ms on a laptop |
 | **JavaScript** | 25 KB on the homepage, and every page but Favourites works without it |
@@ -119,7 +119,7 @@ Then open <http://localhost:3000>. Every command, and help with common problems,
 | Add a dish | [Adding a dish](docs/adding-a-dish.md), [Glossary](docs/glossary.md) |
 | Call the API | [API reference](docs/api.md) |
 | Know why a choice was made | [Decisions](docs/decisions/README.md) |
-| Follow the design rules | [PRODUCT.md](PRODUCT.md), [DESIGN.md](DESIGN.md) |
+| Follow the design rules | [DESIGN.md](DESIGN.md) |
 
 The full list is in [docs/README.md](docs/README.md).
 
