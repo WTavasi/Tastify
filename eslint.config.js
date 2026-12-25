@@ -16,13 +16,13 @@ export default [
     },
   },
   {
-    files: ['backend/**', 'frontend/scripts/**', '*.js'],
+    files: ['backend/**', '*.js'],
     languageOptions: { globals: globals.node },
   },
   { files: ['frontend/public/**'], languageOptions: { globals: globals.browser } },
-  // Browser tests run in Node and hand small functions to the page.
+  // Browser tests and pictures run in Node and hand small functions to the page.
   {
-    files: ['frontend/tests/**'],
+    files: ['frontend/tests/**', 'frontend/scripts/**'],
     languageOptions: { globals: { ...globals.node, ...globals.browser } },
   },
 ];

@@ -25,7 +25,7 @@ Then open <http://localhost:3000>.
 | `npm run check:links` | Visits every recipe, source, photo and video link, and lists any that are broken |
 | `npm run lint` | Looks for likely mistakes in the code |
 | `npm run format` | Tidies the layout of the code |
-| `npm run screenshots` | Retakes the pictures used in the documents |
+| `npm run screenshots` | Retakes the pictures used in the documents, and the one shown when the site is shared |
 
 Each commit tidies and checks the files in it.
 

@@ -598,6 +598,60 @@ test('no caption changes the height of its tile', async ({ page }) => {
   }
 });
 
+test('every control can be reached by keyboard, with a short name and a visible ring', async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(isMobile, 'the same controls as on a desktop');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  const controls = page.locator(
+    ':is(a[href], button, input:not([type=radio]), input[type=radio]:checked):visible:not([tabindex="-1"])',
+  );
+  const total = await controls.count();
+  let reached = 0;
+  for (; reached < total + 5; reached++) {
+    await page.keyboard.press('Tab');
+    const at = await page.evaluate(() => {
+      const node = document.activeElement;
+      if (node === document.body) return null;
+      const rings = [node, node.closest('label'), node.closest('form')].filter(Boolean);
+      const hasRing =
+        rings.some((each) => getComputedStyle(each).outlineStyle !== 'none') ||
+        getComputedStyle(node, '::after').outlineStyle !== 'none';
+      return { hasRing, html: node.outerHTML.slice(0, 120) };
+    });
+    if (!at) break;
+    expect(at.hasRing, at.html).toBe(true);
+  }
+  expect(reached).toBe(total);
+  await expect(page.locator('.rolling .plate-link').first()).toHaveAccessibleName('Bibimbap');
+});
+
+test('a new count is announced when a filter changes', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'the filters are in a drawer');
+  await page.goto('/dishes');
+  await page.locator('.count').evaluate((node) => (node.dataset.same = 'yes'));
+  await page.getByLabel('Vegan').check();
+  const count = page.locator('.count[data-same=yes][role=status]');
+  await expect(count).not.toHaveText('60 dishes');
+  await expect(count).toHaveText(/^\d+ dish/);
+  const total = await page.locator('[data-results] .plates').first().locator('li').count();
+  await expect(count).toHaveText(new RegExp(`^${total} `));
+});
+
+test('the chosen comparison shows in high contrast mode', async ({ page }) => {
+  await page.emulateMedia({ forcedColors: 'active' });
+  await page.goto('/');
+  const outline = (name) =>
+    page
+      .locator('.choices label')
+      .filter({ hasText: name })
+      .evaluate((node) => getComputedStyle(node).outlineStyle);
+  expect(await outline('Jollof rice')).toBe('solid');
+  expect(await outline('Ramen')).toBe('none');
+});
+
 test('choosing a dish to compare moves nothing', async ({ page }) => {
   await page.goto('/');
   const height = () => page.evaluate(() => document.documentElement.scrollHeight);

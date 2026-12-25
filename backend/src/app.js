@@ -4,6 +4,7 @@ import { PUBLIC } from './asset-version.js';
 import { InvalidFilter, readFilters } from './filters.js';
 import * as pages from './pages/index.js';
 import { requestLimit } from './request-limit.js';
+import { robots, sitemap } from './sitemap.js';
 import { createSearch } from './search/index.js';
 
 const SECURITY_HEADERS = {
@@ -91,6 +92,10 @@ export function createApp(catalogue, { requestsPerMinute = 300, behindProxy = fa
     response.send(pages.credits(catalogue.photoCredits())),
   );
 
+  app.get('/robots.txt', (request, response) => response.type('text').send(robots));
+  app.get('/sitemap.xml', (request, response) =>
+    response.type('application/xml').send(sitemap(catalogue)),
+  );
   app.get('/about', (request, response) => response.send(pages.about()));
   app.get('/privacy', (request, response) => response.send(pages.privacy()));
   app.get('/terms', (request, response) => response.send(pages.terms()));

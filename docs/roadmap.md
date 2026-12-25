@@ -20,9 +20,9 @@ Each step ends with something that works and can be looked at.
 ## Planned for launch
 
 - A private way to get in touch, to replace the GitHub link on the privacy, terms and copyright pages
-- A manual keyboard and screen reader check
+- A person listening to the site with a screen reader. Keyboard use, names and announcements have been checked
 - Removing the `noindex` header from `vercel.json`, which keeps the test version out of search engines
-- A little more speed on the homepage. On a simulated slow phone connection, the live site's main photo takes 2.1 to 3.1 seconds. The goal is 2.5
+- Changing the address in `backend/src/site-address.js` once there is a domain, which updates link previews and the sitemap
 
 ## Later
 

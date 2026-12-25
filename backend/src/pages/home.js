@@ -76,7 +76,7 @@ const oneFamily = (family) => html`
 
 const caption = (dish) => `Pictured: ${dish.name}, ${dish.origins[0].region.name}`;
 const wayPhoto = (dish) =>
-  html`<img src="/images/dishes/${dish.photo.file}-wide-640.webp" srcset="/images/dishes/${dish.photo.file}-wide-640.webp 640w, /images/dishes/${dish.photo.file}-wide-1200.webp 1200w" sizes="(max-width: 760px) 40vw, 31vw" width="1200" height="800" alt="${dish.photo.alt}" loading="lazy" data-home="${regionOf(dish)}" data-caption="${caption(dish)}">`;
+  html`<img src="/images/dishes/${dish.photo.file}-wide-640.webp" srcset="/images/dishes/${dish.photo.file}-wide-640.webp 640w, /images/dishes/${dish.photo.file}-wide-1200.webp 1200w" sizes="(max-width: 760px) 40vw, 31vw" width="1200" height="800" alt="${dish.photo.alt}" aria-hidden="true" loading="lazy" data-home="${regionOf(dish)}" data-caption="${caption(dish)}">`;
 
 const moreWays = (catalogue) => {
   const ways = MORE_WAYS.map(([slug, pictured]) => {
@@ -133,6 +133,7 @@ const promises = html`
 
 export const home = (catalogue) =>
   layout({
+    path: '/',
     ownSearch: true,
     description:
       'Find a dish, learn where it comes from and compare the different ways people make it.',

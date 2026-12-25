@@ -14,9 +14,14 @@ export function liveFilters(finder) {
       if (!response.ok) throw new Error('Results are unavailable');
       const page = new DOMParser().parseFromString(await response.text(), 'text/html');
       if (signal.aborted) return;
-      // The section itself stays, so screen readers hear the new count.
       const section = results();
-      section.replaceChildren(...page.querySelector('[data-results]').childNodes);
+      const next = page.querySelector('[data-results]');
+      // Screen readers only announce a count that changes in place, so its element stays.
+      const count = section.querySelector('.count');
+      count.textContent = next.querySelector('.count').textContent;
+      next.querySelector('.count').remove();
+      while (count.nextSibling) count.nextSibling.remove();
+      section.append(...next.childNodes);
       section.ariaBusy = 'false';
       if (form)
         finder.querySelector('[data-filters]').replaceWith(page.querySelector('[data-filters]'));

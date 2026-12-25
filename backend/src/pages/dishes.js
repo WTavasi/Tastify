@@ -65,6 +65,8 @@ export function dishes({ filters, results, catalogue }) {
     ...filters.diets,
     filters.maxMinutes && `${duration(filters.maxMinutes)} or less`,
   ].filter(Boolean);
+  // Searches are endless, so only the full list is offered to search engines.
+  const isPlain = address(filters) === '/dishes' && page === 1;
   const heading = q ? `Results for “${q}”` : 'All dishes';
   const pageLink = (to, label) =>
     html`<a class="button" href="${address(filters, { page: to })}">${label}</a>`;
@@ -72,6 +74,7 @@ export function dishes({ filters, results, catalogue }) {
   return layout({
     q,
     title: q ? `Search: ${q}` : 'All dishes',
+    path: isPlain && '/dishes',
     description: 'Find a dish by name, ingredient, place, dietary need or cooking time.',
     main: html`
       <div class="finder">
