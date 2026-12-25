@@ -16,6 +16,7 @@ import {
 } from './parts.js';
 
 export { dishes } from './dishes.js';
+export { copyright, privacy, terms } from './legal.js';
 export { country, region, regions } from './places.js';
 
 /** Chosen by eye, for photos that suit a wide window. Other regions show their first photo from above. */

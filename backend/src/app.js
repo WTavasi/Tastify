@@ -79,6 +79,10 @@ export function createApp(catalogue) {
     response.send(pages.credits(catalogue.photoCredits())),
   );
 
+  app.get('/privacy', (request, response) => response.send(pages.privacy()));
+  app.get('/terms', (request, response) => response.send(pages.terms()));
+  app.get('/copyright', (request, response) => response.send(pages.copyright()));
+
   app.use((request, response) => response.status(404).send(pages.notFound()));
   app.use((error, request, response, next) => {
     response.set('Cache-Control', 'no-store');

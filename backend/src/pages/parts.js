@@ -78,6 +78,6 @@ export const layout = ({ title, description, main, q = '', ownSearch = false }) 
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="logo" href="/">Tastify</a>${!ownSearch && searchBar(q)}<nav aria-label="Main"><a href="/regions">Regions</a><a href="/families">Families</a><a href="/favourites">Favourites</a></nav></header>
 <main id="main" tabindex="-1">${main}</main>
-<footer class="foot"><p>© 2026 Tastify</p><a href="/dishes">All dishes</a><a href="/credits" data-credits>Photo credits</a></footer>
+<footer class="foot"><p>© 2026 Tastify</p><a href="/dishes">All dishes</a><a href="/credits" data-credits>Photo credits</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/copyright">Copyright</a></footer>
 </body>
 </html>`);

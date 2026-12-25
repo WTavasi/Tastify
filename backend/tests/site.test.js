@@ -179,6 +179,9 @@ const pages = [
   ['/favourites', 200, /this browser only.*Favourites need JavaScript/s],
   ['/surprise', 200, /Recipes to cook/],
   ['/credits', 200, /Douglas Lopez/],
+  ['/privacy', 200, /sets no cookies/],
+  ['/terms', 200, /Always check the full recipe/],
+  ['/copyright', 200, /photo credits/],
   ['/dishes/nope', 404, /couldn’t find/],
   ['/families/nope', 404, /couldn’t find/],
   ['/nope', 404, /couldn’t find/],
@@ -230,4 +233,9 @@ test('a new page never uses an old stylesheet or script', async () => {
   }
   // Scripts import each other without a version, so the browser has to check those too.
   assert.equal((await get('/js/search-bar.js')).headers.get('cache-control'), 'no-cache');
+});
+
+test('keeps the promise of no cookies', async () => {
+  for (const path of ['/', '/dishes/pilau', '/surprise', '/privacy', '/api/v1/dishes'])
+    assert.equal((await get(path, { redirect: 'manual' })).headers.get('set-cookie'), null, path);
 });
