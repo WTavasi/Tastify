@@ -22,6 +22,7 @@ Then open <http://localhost:3000>.
 | `npm run build` | Checks the content and builds the database |
 | `npm test` | Tests the content, search, API and pages |
 | `npm run test:browser` | Tests the site in Chrome at desktop and phone sizes |
+| `npm run check:links` | Visits every recipe, source, photo and video link, and lists any that are broken |
 | `npm run lint` | Looks for likely mistakes in the code |
 | `npm run format` | Tidies the layout of the code |
 | `npm run screenshots` | Retakes the pictures used in the documents |

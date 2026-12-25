@@ -16,6 +16,8 @@ The server, the content and the database. It sends every page and answers the AP
 | [`src/catalogue.js`](src/catalogue.js) | Every database query |
 | [`src/search/`](src/search) | Reading a search, finding matches, suggestions and spelling help |
 | [`src/pages/`](src/pages) | Page templates, and the `html` function that escapes text |
+| [`src/request-limit.js`](src/request-limit.js) | Limits how many requests one visitor can make in a minute |
+| [`scripts/check-links.js`](scripts/check-links.js) | Visits every outside link and lists the broken ones |
 | [`tests/`](tests) | Content, search, API and page tests |
 
 To add a dish, see [Adding a dish](../docs/adding-a-dish.md).
