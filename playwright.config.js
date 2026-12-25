@@ -17,7 +17,8 @@ export default defineConfig({
   webServer: {
     command: 'node backend/src/index.js',
     url: 'http://localhost:3210',
-    env: { PORT: '3210' },
+    // The tests all come from one address, far faster than a person.
+    env: { PORT: '3210', REQUESTS_PER_MINUTE: '100000' },
     reuseExistingServer: false,
   },
 });

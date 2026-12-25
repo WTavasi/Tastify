@@ -46,4 +46,5 @@ They also include `closest` (near matches, with what each `has` and `lacks`), `u
 | --- | --- |
 | 400 | A filter is unknown, repeated or out of range |
 | 404 | The address or item does not exist |
+| 429 | More than 300 requests in a minute from one address. `Retry-After` says how many seconds to wait |
 | 500 | Something unexpected went wrong. No internal details are given |

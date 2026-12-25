@@ -67,4 +67,5 @@ In the browser, [`search-bar.js`](../frontend/public/js/search-bar.js) waits for
 - Database queries are prepared, and filters are checked against known values first.
 - A content security policy allows scripts and styles only from Tastify itself, and frames only from YouTube's privacy-enhanced player.
 - Unexpected errors are logged on the server and never shown to visitors.
+- One visitor can make 300 API requests and dish searches a minute. Vercel may run several copies of the server, and each keeps its own count, so this softens misuse but is not a firm ceiling. Pages from the shared cache are not counted.
 - There are no accounts, cookies or analytics.

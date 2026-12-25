@@ -29,7 +29,7 @@ export const privacy = () =>
       [
         'What reaches our server',
         html`<p>Like any website, Tastify receives a request each time you open a page. It includes your IP address, your type of browser and the address of the page. What you type in the search bar is sent as you type, to find suggestions, and a search becomes part of the page’s address. Please don’t put anything personal in a search.</p>
-        <p>We use this only to show you the page, keep the site working and protect it from misuse. We do not use it to work out who you are, and we never sell it.</p>`,
+        <p>We use this only to show you the page, keep the site working and protect it from misuse. We do not use it to work out who you are, and we never sell it. To stop misuse, the server counts how many searches and other requests come from each IP address. The count is held in memory, never saved, and starts again every minute.</p>`,
       ],
       [
         'Our hosting company',
