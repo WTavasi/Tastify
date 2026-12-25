@@ -1,8 +1,9 @@
 import express from 'express';
-import { createApi } from './api.js';
+import { createApi, tooManyRequests } from './api.js';
 import { PUBLIC } from './asset-version.js';
 import { InvalidFilter, readFilters } from './filters.js';
 import * as pages from './pages/index.js';
+import { requestLimit } from './request-limit.js';
 import { createSearch } from './search/index.js';
 
 const SECURITY_HEADERS = {
@@ -20,10 +21,12 @@ const SECURITY_HEADERS = {
   'Strict-Transport-Security': 'max-age=31536000',
 };
 
-export function createApp(catalogue) {
+/** `behindProxy` is only for hosts that write the visitor's address themselves, as Vercel does. */
+export function createApp(catalogue, { requestsPerMinute = 300, behindProxy = false } = {}) {
   const search = createSearch(catalogue);
   const app = express();
   app.disable('x-powered-by');
+  app.set('trust proxy', behindProxy);
   app.use((request, response, next) => {
     response.set(SECURITY_HEADERS);
     next();
@@ -44,6 +47,15 @@ export function createApp(catalogue) {
     response.set('Cache-Control', 'public, max-age=0, s-maxage=86400, must-revalidate');
     next();
   });
+  // Searches cost the most work. The API and the list of dishes share one count.
+  app.use(
+    ['/api/v1', '/dishes'],
+    requestLimit(requestsPerMinute, (request, response) =>
+      request.baseUrl === '/api/v1'
+        ? tooManyRequests(response)
+        : response.send(pages.tooManyRequests()),
+    ),
+  );
   app.use('/api/v1', createApi(catalogue, search));
 
   app.get('/', (request, response) => response.send(pages.home(catalogue)));

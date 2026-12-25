@@ -4,6 +4,14 @@ import { InvalidFilter, readFilters, readSearch } from './filters.js';
 const fail = (response, status, code, message) =>
   response.status(status).json({ error: { code, message } });
 
+export const tooManyRequests = (response) =>
+  fail(
+    response,
+    429,
+    'TOO_MANY_REQUESTS',
+    'That was a lot of requests. Please try again in a minute.',
+  );
+
 export function createApi(catalogue, search) {
   const api = Router();
 

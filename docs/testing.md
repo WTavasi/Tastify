@@ -7,13 +7,15 @@ npm run test:browser
 
 GitHub runs both on every push and pull request, along with the lint and layout checks and a check for known problems in dependencies.
 
+Every Monday, GitHub also visits each outside link and emails the repository's owner if a recipe, source, photo or video has gone. Some sites refuse automatic visits, so those are listed separately and need checking by hand. GitHub pauses the weekly check after 60 days without changes to the repository, and it can be switched back on in the **Actions** tab.
+
 ## Results
 
 Measured on 24 and 25 December 2026, with 60 dishes, on a MacBook.
 
 | Check | Result |
 | --- | --- |
-| Content, search, API and page tests | 136 passed |
+| Content, search, API and page tests | 150 passed |
 | Browser tests, at desktop and phone sizes | 121 passed |
 | Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 34 addresses at both sizes |
 | Time to answer a search or suggestion request | About 4 to 7 ms, with the browser and server on the same computer |
@@ -30,6 +32,8 @@ Measured on 24 and 25 December 2026, with 60 dishes, on a MacBook.
 | [Catalogue](../backend/tests/catalogue.test.js) | Every region has a dish, every dish can be found by name, dietary labels, and every link inside the site |
 | [Suggestions](../backend/tests/suggestions.test.js) | "You may like" ranks matches sensibly, gives a reason for each and never repeats a dish |
 | [Vercel](../backend/tests/vercel.test.js) | Vercel finds the public files and sends them with the same headers as the app |
+| [Request limit](../backend/tests/request-limit.test.js) | Too many requests are refused, visitors are counted separately, and the count starts again |
+| [Outside links](../backend/tests/check-links.test.js) | Broken, working and unclear answers are told apart |
 | [Search](../backend/tests/search.test.js) | Ingredients, times, dietary needs, close matches, spelling and suggestions |
 | [Site](../backend/tests/site.test.js) | Every page and API request, bad input, security headers and caching |
 | [Browser](../frontend/tests/site.spec.js) | Search by keyboard, filters and the back button, the moving stalls, favourites, narrow phones, credits, videos, and use without JavaScript |

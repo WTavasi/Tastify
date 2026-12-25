@@ -14,6 +14,7 @@
     "dev": "npm run build && node --watch backend/src/index.js",
     "test": "npm run build && node --test \"backend/tests/*.test.js\"",
     "test:browser": "npm run build && playwright test",
+    "check:links": "node backend/scripts/check-links.js",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",

@@ -178,5 +178,7 @@ export const notFound = () =>
     'It may have moved, or the address may have a typing mistake. Try the search bar above.',
   );
 export const badSearch = (reason) => message('That search didn’t work', reason);
+export const tooManyRequests = () =>
+  message('Just a moment', 'That was a lot of requests at once. Please try again in a minute.');
 export const fault = () =>
   message('Something went wrong', 'The problem is on our side. Please try again in a moment.');
