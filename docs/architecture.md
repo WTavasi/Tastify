@@ -61,6 +61,13 @@ In the browser, [`search-bar.js`](../frontend/public/js/search-bar.js) waits for
 - **Photos and fonts:** kept for a day.
 - **Pages and API responses:** a shared cache may keep them until the next deployment. Browsers always check for a newer copy.
 
+## Sharing and search engines
+
+- Each page names its own address, and carries the title, text and photo that chat and social apps show for a link. A dish shows its own photo, a region, country or family shows its first dish, and other pages show a picture of the homepage.
+- `/sitemap.xml` lists every page worth finding, and is made from the catalogue. Searches, favourites and error pages ask search engines to leave them out.
+- Recipes are not marked up as recipes for search engines, because the full recipes belong to other sites.
+- The site's address is kept in one file, [`site-address.js`](../backend/src/site-address.js).
+
 ## Security and privacy
 
 - Page templates escape all text unless it was made by another template.

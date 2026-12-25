@@ -187,7 +187,7 @@ export function createSearch(catalogue) {
         items: pick(
           ingredients.filter((item) => !already.has(item.slug)),
           (item) => ({
-            label: item.name,
+            label: capital(item.name),
             detail: count(item.dishCount),
             url: searchUrl({
               q: before ? `${before} ${item.name.toLowerCase()}` : item.name.toLowerCase(),

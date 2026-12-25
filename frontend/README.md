@@ -17,6 +17,6 @@ Everything sent to the browser. Pages arrive finished from the server, so each s
 | [`public/js/click-to-play.js`](public/js/click-to-play.js) | Connects to YouTube only when a video is played |
 | [`public/js/dom.js`](public/js/dom.js) | A small helper for making elements safely |
 | [`tests/`](tests) | Browser and accessibility tests, at desktop and phone sizes |
-| [`scripts/screenshots.js`](scripts/screenshots.js) | Retakes the pictures used in the documents |
+| [`scripts/screenshots.js`](scripts/screenshots.js) | Retakes the pictures used in the documents, and the one shown when the site is shared |
 
 There is no bundler: browsers load these modules as they are.

@@ -8,6 +8,7 @@ export const privacy = () =>
   textPage({
     updated: UPDATED,
     title: 'Privacy',
+    path: '/privacy',
     description: 'What Tastify keeps, what it does not, and who else is involved.',
     lead: 'Tastify has no accounts, adverts or tracking, and it sets no cookies.',
     sections: [
@@ -48,6 +49,7 @@ export const terms = () =>
   textPage({
     updated: UPDATED,
     title: 'Terms of use',
+    path: '/terms',
     description: 'What to expect from Tastify, and what we ask of you.',
     lead: 'Tastify is a free, personal project for exploring food. By using it, you agree to these terms.',
     sections: [
@@ -86,6 +88,7 @@ export const copyright = () =>
   textPage({
     updated: UPDATED,
     title: 'Copyright',
+    path: '/copyright',
     description: 'Who owns the words, photos and recipes on Tastify, and how to report a problem.',
     lead: 'Much of what you see here was made by other people, and we want them to get the credit.',
     sections: [

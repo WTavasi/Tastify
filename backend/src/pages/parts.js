@@ -1,4 +1,5 @@
 import { ASSET_VERSION } from '../asset-version.js';
+import { SITE } from '../site-address.js';
 import { html } from './html.js';
 
 const FACTS = [
@@ -14,16 +15,22 @@ export const regionOf = (dish) => dish.origins[0]?.region.slug;
 
 const loading = { first: html`fetchpriority="high"`, early: '', later: html`loading="lazy"` };
 
+/**
+ * Photos inside a link are left out of its name, or screen readers would hear the whole description
+ * before every dish. The dish page describes the photo.
+ */
+const inLink = html`aria-hidden="true"`;
+
 /** `when` is `first` for a page's main photo, `early` for others in view at the start, or `later`. */
-export const photo = (dish, { sizes, when = 'later' }) =>
+export const photo = (dish, { sizes, when = 'later', isInLink = false }) =>
   dish.photo
-    ? html`<img class="plate" src="/images/dishes/${dish.photo.file}-800.webp" srcset="/images/dishes/${dish.photo.file}-480.webp 480w, /images/dishes/${dish.photo.file}-800.webp 800w" sizes="${sizes}" width="800" height="800" alt="${dish.photo.alt}" ${loading[when]}>`
+    ? html`<img class="plate" src="/images/dishes/${dish.photo.file}-800.webp" srcset="/images/dishes/${dish.photo.file}-480.webp 480w, /images/dishes/${dish.photo.file}-800.webp 800w" sizes="${sizes}" width="800" height="800" alt="${dish.photo.alt}" ${loading[when]} ${isInLink && inLink}>`
     : html`<span class="plate plate-empty" aria-hidden="true">${dish.name}</span>`;
 
 /** The wide photo in a homepage stall. Phones always get the 800 one, which is sharp enough and quick. */
 export const stallPhoto = (dish, when) =>
   dish.photo
-    ? html`<picture><source media="(max-width: 760px)" srcset="/images/dishes/${dish.photo.file}-wide-800.webp"><img src="/images/dishes/${dish.photo.file}-wide-640.webp" srcset="/images/dishes/${dish.photo.file}-wide-640.webp 640w, /images/dishes/${dish.photo.file}-wide-1200.webp 1200w" sizes="50vw" width="1200" height="800" alt="${dish.photo.alt}" ${loading[when]}></picture>`
+    ? html`<picture><source media="(max-width: 760px)" srcset="/images/dishes/${dish.photo.file}-wide-800.webp"><img src="/images/dishes/${dish.photo.file}-wide-640.webp" srcset="/images/dishes/${dish.photo.file}-wide-640.webp 640w, /images/dishes/${dish.photo.file}-wide-1200.webp 1200w" sizes="50vw" width="1200" height="800" alt="${dish.photo.alt}" ${loading[when]} ${inLink}></picture>`
     : html`<span class="no-photo" aria-hidden="true">Photo to come</span>`;
 
 export const facts = (list) =>
@@ -45,7 +52,7 @@ export const favouriteButton = (dish) =>
 export const plates = (dishes, detail = summary, heading = 'h2') => html`
   <ul class="plates">${dishes.map(
     (dish, index) => html`
-    <li><a class="plate-link" href="/dishes/${dish.slug}">${photo(dish, { sizes: '(max-width: 760px) 40vw, 22vw', when: heading === 'h2' && index < 4 ? 'early' : 'later' })}
+    <li><a class="plate-link" href="/dishes/${dish.slug}">${photo(dish, { sizes: '(max-width: 760px) 40vw, 22vw', when: heading === 'h2' && index < 4 ? 'early' : 'later', isInLink: true })}
       ${heading === 'h3' ? html`<h3>${dish.name}</h3>` : html`<h2>${dish.name}</h2>`}</a>
       <p>${places(dish)}</p>${detail(dish)}</li>`,
   )}
@@ -60,8 +67,39 @@ export const searchBar = (q = '') => html`
     <p class="unseen" role="status"></p>
   </form></search>`;
 
+const CARD = {
+  file: '/images/card.jpg',
+  width: 1200,
+  height: 630,
+  alt: 'What’s the world eating? Colourful stalls of food from Africa, the Americas and South Asia',
+};
+/** The wide photo of a dish, for when someone shares a link to it. */
+export const previewOf = (dish) =>
+  dish?.photo && {
+    file: `/images/dishes/${dish.photo.file}-wide-1200.webp`,
+    width: 1200,
+    height: 800,
+    alt: dish.photo.alt,
+  };
+
+/** What chat and social apps show for a link. Pages without an address of their own are kept out of search. */
+const preview = ({ title, description, path, picture }) =>
+  path
+    ? html`<link rel="canonical" href="${SITE}${path}">
+<meta property="og:site_name" content="Tastify">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${title ?? 'Explore the world’s food'}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${SITE}${path}">
+<meta property="og:image" content="${SITE}${picture.file}">
+<meta property="og:image:width" content="${picture.width}">
+<meta property="og:image:height" content="${picture.height}">
+<meta property="og:image:alt" content="${picture.alt}">
+<meta name="twitter:card" content="summary_large_image">`
+    : html`<meta name="robots" content="noindex">`;
+
 /** Every page has one search bar. It sits in the header unless `ownSearch` says the page places it itself. */
-export const layout = ({ title, description, main, q = '', ownSearch = false }) =>
+export const layout = ({ title, description, main, path, picture, q = '', ownSearch = false }) =>
   String(html`<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -69,6 +107,7 @@ export const layout = ({ title, description, main, q = '', ownSearch = false }) 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title ? `${title} | Tastify` : 'Tastify: explore the world’s food'}</title>
 <meta name="description" content="${description}">
+${preview({ title, description, path, picture: picture || CARD })}
 <link rel="icon" href="/images/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/main.css?v=${ASSET_VERSION}">
@@ -83,9 +122,10 @@ export const layout = ({ title, description, main, q = '', ownSearch = false }) 
 </html>`);
 
 /** A page of plain text, as pairs of a heading and what goes under it. */
-export const textPage = ({ title, description, lead, sections, updated }) =>
+export const textPage = ({ title, path, description, lead, sections, updated }) =>
   layout({
     title,
+    path,
     description,
     main: html`
     <div class="intro"><h1>${title}</h1><p class="lead">${lead}</p></div>

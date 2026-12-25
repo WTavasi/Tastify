@@ -6,6 +6,7 @@ const PROJECT = 'https://github.com/WTavasi/Tastify';
 export const about = () =>
   textPage({
     title: 'About Tastify',
+    path: '/about',
     description: 'What Tastify is, how its dishes are chosen and who makes it.',
     lead: 'Tastify is a place to explore the world’s food, one dish at a time.',
     sections: [

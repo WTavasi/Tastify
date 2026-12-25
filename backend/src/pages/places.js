@@ -1,5 +1,5 @@
 import { html } from './html.js';
-import { countDishes, layout, plates, summary } from './parts.js';
+import { countDishes, layout, plates, previewOf, summary } from './parts.js';
 
 const quiet = (text) => html`<span class="tally">${text}</span>`;
 const countryLinks = (countries) => html`
@@ -10,6 +10,7 @@ export function regions({ regions: all, getRegion }) {
   const waiting = all.filter((region) => !region.dishCount).map((region) => region.name);
   return layout({
     title: 'Regions',
+    path: '/regions',
     description: 'Choose a part of the world, then a country, and see what people eat there.',
     main: html`
       <div class="intro"><h1>Where to?</h1><p class="lead">Choose a part of the world, then a country, and see what people eat there.</p></div>
@@ -24,6 +25,8 @@ export function regions({ regions: all, getRegion }) {
 export const region = ({ slug, name, dishCount, countries, dishes }) =>
   layout({
     title: name,
+    path: dishCount > 0 && `/regions/${slug}`,
+    picture: previewOf(dishes[0]),
     description: `Dishes from ${name} and the countries they are associated with.`,
     main: html`
     <header class="band band-top" data-region="${slug}"><div><p><a href="/regions">Regions</a></p><h1>${name}</h1></div>
@@ -41,6 +44,8 @@ export function country({ slug, name, region: home, dishes }) {
   const others = home.countries.filter((other) => other.slug !== slug && other.dishCount);
   return layout({
     title: name,
+    path: dishes.length > 0 && `/countries/${slug}`,
+    picture: previewOf(dishes[0]),
     description: `Dishes associated with ${name}, and the different ways people make them.`,
     main: html`
       <header class="band band-top" data-region="${home.slug}"><div><p><a href="/regions">Regions</a> / <a href="/regions/${home.slug}">${home.name}</a></p><h1>${name}</h1></div></header>

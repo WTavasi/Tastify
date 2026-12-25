@@ -33,8 +33,9 @@ img {
   width: 100%;
   height: auto;
 }
+/* An empty marker, as Safari stops announcing lists that have none */
 ul {
-  list-style: none;
+  list-style-type: '';
   padding: 0;
 }
 a {
@@ -1339,6 +1340,22 @@ dialog::backdrop {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* High contrast mode replaces every background, so what is chosen needs an outline instead */
+@media (forced-colors: active) {
+  .choices label:has(:checked) {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+  .steer .dot[aria-current]::before {
+    forced-color-adjust: none;
+    background: CanvasText;
+    border-color: CanvasText;
+  }
+  .play {
+    forced-color-adjust: none;
   }
 }
 

@@ -7,6 +7,7 @@ import {
   layout,
   photo,
   plates,
+  previewOf,
   regionOf,
   summary,
 } from './parts.js';
@@ -42,6 +43,8 @@ const recipe = (item, dish) => {
 export const dish = (item) =>
   layout({
     title: item.name,
+    path: `/dishes/${item.slug}`,
+    picture: previewOf(item),
     description: item.summary,
     main: html`
     <article>
@@ -97,6 +100,7 @@ export const favourites = (catalogue) =>
 export const families = (all) =>
   layout({
     title: 'Families',
+    path: '/families',
     description: 'Groups of dishes built on the same idea, compared side by side.',
     main: html`
     <div class="intro"><h1>Food families</h1><p class="lead">Dishes built on the same idea, compared side by side.</p></div>
@@ -106,6 +110,8 @@ export const families = (all) =>
 export const family = (item) =>
   layout({
     title: item.name,
+    path: `/families/${item.slug}`,
+    picture: previewOf(item.dishes[0]),
     description: item.intro,
     main: html`
     <div class="intro"><h1>${item.headline}</h1><p class="lead">${item.intro}</p></div>
@@ -115,6 +121,7 @@ export const family = (item) =>
 export const credits = (list) =>
   layout({
     title: 'Photo credits',
+    path: '/credits',
     description: 'The photographers whose work appears on Tastify.',
     main: html`
     <div class="intro"><h1>Photo credits</h1><p class="lead">Thank you to the photographers whose work appears here.</p>
