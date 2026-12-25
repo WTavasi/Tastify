@@ -2,8 +2,12 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
 /** Where everything on the page sits, to prove that opening something moved nothing. */
-const layout = (page) =>
-  page.evaluate(() =>
+const layout = async (page) => {
+  // Plates turn as the page scrolls. Give them a moment to catch up.
+  await page.evaluate(
+    () => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))),
+  );
+  return page.evaluate(() =>
     [
       ...document.querySelectorAll(
         'header, .seek, .seek input, .top nav a, main, main *:not(iframe, .video *, .hits, .hits *, .stalls *, #filters, #filters *), footer, footer *',
@@ -15,6 +19,7 @@ const layout = (page) =>
       })
       .join(' '),
   );
+};
 
 for (const path of [
   '/',
@@ -47,6 +52,7 @@ for (const path of [
   '/dishes?q=rice,beef,onions',
   '/favourites',
   '/credits',
+  '/about',
   '/privacy',
   '/terms',
   '/copyright',
@@ -75,9 +81,15 @@ for (const path of [
       await image.evaluate((node) => (node.loading = 'eager'));
       await image.scrollIntoViewIfNeeded();
       await expect.poll(() => image.evaluate((node) => node.naturalWidth)).toBeGreaterThan(0);
-      const box = await image.evaluate((node) => [node.offsetWidth, node.offsetHeight]);
-      const isWide = await image.evaluate((node) => Boolean(node.closest('.window')));
-      expect(Math.abs(box[0] - box[1] * (isWide ? 1.5 : 1))).toBeLessThanOrEqual(1);
+      const { width, height, natural, cropped } = await image.evaluate((node) => ({
+        width: node.offsetWidth,
+        height: node.offsetHeight,
+        natural: node.naturalWidth / node.naturalHeight,
+        cropped: getComputedStyle(node).objectFit === 'cover',
+      }));
+      // Never stretched: either its own shape, or cropped to fit.
+      expect(height).toBeGreaterThan(0);
+      if (!cropped) expect(Math.abs(width / height / natural - 1)).toBeLessThan(0.01);
     }
     expect(errors).toEqual([]);
   });
@@ -460,6 +472,46 @@ test.describe('the homepage stalls', () => {
       .toEqual([]);
   });
 
+  /** Every dish now in the row, and the ones on the screen, by region. */
+  const served = (page) =>
+    page.locator('.stall').evaluateAll((all) =>
+      all.map((stall) => {
+        const { left, right } = stall.getBoundingClientRect();
+        const dish = stall.querySelector('.serve').getAttribute('href');
+        return { dish, isSeen: right > 0 && left < innerWidth };
+      }),
+    );
+
+  test('change dishes out of sight as they move by themselves', async ({ page }) => {
+    await page.clock.install();
+    await watch(page);
+    const first = await served(page);
+    // A lap takes about a minute. Look often enough to catch a dish changing on the screen.
+    let before = first;
+    for (let look = 0; look < 40; look++) {
+      await page.clock.runFor(1500);
+      const now = await served(page);
+      now.forEach(({ dish, isSeen }, index) => {
+        if (isSeen && before[index].isSeen) expect(dish).toBe(before[index].dish);
+      });
+      before = now;
+    }
+    const changed = before.filter(({ dish }, index) => dish !== first[index].dish);
+    expect(changed.length).toBeGreaterThan(3);
+    await expect(page.locator('.stall .serve')).toHaveCount(first.length);
+  });
+
+  test('keep their dishes when someone moves them by hand', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await watch(page);
+    const dishes = async () => (await served(page)).map(({ dish }) => dish);
+    const before = await dishes();
+    for (let turn = 0; turn < 9; turn++)
+      await page.getByRole('button', { name: 'Next region' }).click();
+    await page.waitForTimeout(500);
+    expect(await dishes()).toEqual(before);
+  });
+
   test('stay still for people who ask for less movement', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await watch(page);
@@ -502,6 +554,61 @@ test.describe('the homepage stalls', () => {
       if (box[0] < width * 0.8 || index >= stalls) expect(after[index]).toEqual(box);
     });
   });
+});
+
+test('a family tile shows more of its dishes while pointed at', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'phones have no pointer');
+  await page.goto('/');
+  const tile = page.locator('.way').first();
+  await tile.scrollIntoViewIfNeeded();
+  const caption = tile.locator('.pictured');
+  await expect(caption).toHaveText('Pictured: Momo, South Asia');
+  const size = await tile.boundingBox();
+  await tile.hover();
+  await expect(caption).not.toHaveText(/Momo/);
+  await expect(tile.locator('img')).toHaveCount(1);
+  const alt = await tile.locator('img').getAttribute('data-caption');
+  await page.mouse.move(2, 2);
+  await expect(caption).toHaveText(alt);
+  const after = await tile.boundingBox();
+  expect([after.width, after.height]).toEqual([size.width, size.height]);
+});
+
+test('no caption changes the height of its tile', async ({ page }) => {
+  await page.goto('/');
+  await page.evaluate(() => document.fonts.ready);
+  for (const width of [320, 375, 412, 800, 1000, 1360]) {
+    await page.setViewportSize({ width, height: 800 });
+    const moved = await page.locator('.way').evaluateAll((tiles) =>
+      tiles.flatMap((tile) => {
+        const caption = tile.querySelector('.pictured');
+        const own = caption.textContent;
+        const height = tile.offsetHeight;
+        return [...tile.querySelector('template').content.children]
+          .map(({ dataset }) => {
+            caption.textContent = dataset.caption;
+            const change = tile.offsetHeight - height;
+            caption.textContent = own;
+            return [dataset.caption, change];
+          })
+          .filter(([, change]) => change);
+      }),
+    );
+    expect(moved, `at ${width}`).toEqual([]);
+  }
+});
+
+test('choosing a dish to compare moves nothing', async ({ page }) => {
+  await page.goto('/');
+  const height = () => page.evaluate(() => document.documentElement.scrollHeight);
+  const before = await height();
+  await expect(page.getByRole('heading', { name: 'Nigerian jollof' })).toBeVisible();
+  await page.getByText('Ramen', { exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Miso ramen' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Nigerian jollof' })).toBeHidden();
+  await page.keyboard.press('ArrowRight');
+  await expect(page.getByRole('heading', { name: 'Lamb with dried fruit' })).toBeVisible();
+  expect(await height()).toBe(before);
 });
 
 test.describe('favourites', () => {

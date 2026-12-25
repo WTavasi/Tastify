@@ -3,6 +3,7 @@ import { rememberSearch } from './recent-searches.js';
 import { liveFilters } from './live-filters.js';
 import { creditsPanel } from './credits-panel.js';
 import { clickToPlay } from './click-to-play.js';
+import { familyTile } from './family-tiles.js';
 import { movingStalls } from './moving-stalls.js';
 import { favouriteButtons, favouritesPage } from './favourites.js';
 
@@ -13,6 +14,7 @@ document.querySelectorAll('[data-filters]').forEach((form) => liveFilters(form.p
 document.querySelectorAll('[data-credits]').forEach(creditsPanel);
 clickToPlay(document);
 document.querySelectorAll('[data-stalls]').forEach(movingStalls);
+document.querySelectorAll('.way').forEach(familyTile);
 favouriteButtons(document.querySelectorAll('[data-favourite]'));
 document.querySelectorAll('[data-favourites]').forEach(favouritesPage);
 

@@ -727,6 +727,147 @@ main:focus {
   margin-top: 0.75rem;
 }
 
+/* Homepage: what Tastify is, food families and one dish compared */
+.welcome {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem clamp(2rem, 6vw, 6rem);
+}
+.welcome .big {
+  margin-bottom: 0;
+}
+.welcome .lead {
+  margin-top: 0.35rem;
+}
+.ways {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.way {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  gap: 0;
+  text-decoration: none;
+}
+.way-words {
+  padding: 1.5rem;
+}
+.way p {
+  margin-top: 0.35rem;
+}
+/* Room for the longest caption, so a change of dish never changes the tile's height */
+.way .pictured {
+  min-height: 1lh;
+}
+@media (max-width: 1100px) {
+  .way .pictured {
+    min-height: 2lh;
+  }
+}
+.way:hover h3 {
+  text-decoration: underline;
+}
+.way:focus-visible {
+  outline-offset: -6px;
+}
+.way-photo {
+  position: relative;
+  aspect-ratio: 3/2;
+  overflow: hidden;
+}
+.way-photo img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  object-fit: cover;
+}
+/* Every comparison shares one space, as tall as the tallest, so choosing another moves nothing */
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  min-width: 0;
+  margin-bottom: 2rem;
+  padding: 0;
+  border: 0;
+}
+.choices label {
+  position: relative;
+  padding: 0.55rem 0.9rem;
+  border: 2px solid var(--ink);
+  border-radius: var(--corner);
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.choices label:hover {
+  background: #22180f14;
+}
+.choices label:has(:checked) {
+  background: var(--ink);
+  color: #fff;
+}
+.choices label:has(:focus-visible) {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.shown {
+  display: grid;
+}
+.shown > * {
+  grid-area: 1/1;
+}
+.versus {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: 1fr repeat(4, auto) 1fr auto;
+  align-content: start;
+  gap: 0 clamp(2rem, 4vw, 4rem);
+}
+.versus .plate {
+  grid-row: 1/-2;
+}
+.versus .more {
+  grid-column: 1/-1;
+}
+/* The same fact sits on the same line for both cooks */
+.versus article {
+  display: grid;
+  grid-row: 2 / span 4;
+  grid-template-rows: subgrid;
+}
+.versus .facts {
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+}
+.promises {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem clamp(2rem, 4vw, 4rem);
+}
+.promises p {
+  margin-top: 0.5rem;
+}
+
+/* A turning plate must not widen the page */
+.rolling,
+.compare {
+  overflow-x: clip;
+}
+/* One rule for each choice. The rest keep their space but cannot be seen, pressed or read out. */
+.versus {
+  visibility: hidden;
+}
+.compare:has(.choices label:nth-of-type(1) :checked) .versus:nth-child(1),
+.compare:has(.choices label:nth-of-type(2) :checked) .versus:nth-child(2),
+.compare:has(.choices label:nth-of-type(3) :checked) .versus:nth-child(3),
+.compare:has(.choices label:nth-of-type(4) :checked) .versus:nth-child(4),
+.compare:has(.choices label:nth-of-type(5) :checked) .versus:nth-child(5) {
+  visibility: visible;
+}
+
 /* Regions and countries */
 .band {
   display: grid;
@@ -1085,8 +1226,42 @@ dialog::backdrop {
   .dish-top,
   .story,
   .columns,
-  .next {
+  .next,
+  .welcome,
+  .ways,
+  .versus,
+  .promises {
     grid-template-columns: minmax(0, 1fr);
+  }
+  /* Words beside the photo, so six families stay short */
+  .way {
+    grid-row: auto;
+    grid-template: auto / 3fr 2fr;
+  }
+  .way-words {
+    align-self: center;
+    padding: 1rem 1.25rem;
+  }
+  .way .pictured {
+    min-height: 3lh;
+  }
+  .way-photo {
+    aspect-ratio: auto;
+    min-height: 8rem;
+  }
+  .versus {
+    grid-template-rows: none;
+    row-gap: 1.75rem;
+  }
+  .versus :is(.plate, article) {
+    grid-row: auto;
+  }
+  .versus article {
+    display: block;
+  }
+  .versus .plate {
+    width: min(100%, 16rem);
+    margin: auto;
   }
   .plates {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1150,6 +1325,9 @@ dialog::backdrop {
   }
 }
 @media (max-width: 359px) {
+  .way .pictured {
+    min-height: 4lh;
+  }
   .top,
   .top:not(:has(.seek)) {
     grid-template-columns: minmax(0, 1fr);
@@ -1161,5 +1339,69 @@ dialog::backdrop {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* Movement, only for people who have not asked for less of it */
+@media (prefers-reduced-motion: no-preference) {
+  .way {
+    transition:
+      background-color 0.45s,
+      color 0.45s;
+  }
+  .way-photo img {
+    transition: scale 0.8s ease-out;
+  }
+  .plate-link .plate {
+    transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+  @media (hover: hover) {
+    .way:hover img {
+      scale: 1.05;
+    }
+    .plate-link:hover .plate {
+      transform: rotate(10deg);
+    }
+  }
+  /* A plate turns into place as its section scrolls in, and stops well before the middle */
+  @supports (animation-timeline: view()) {
+    .rolling .plate {
+      animation: roll-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 40%;
+    }
+  }
+  /* The chosen plate turns into place, like one set down on a table. Only choosing sets this off. */
+  .versus .plate {
+    rotate: -70deg;
+    scale: 0.85;
+  }
+  .versus article {
+    translate: 0 0.75rem;
+    opacity: 0;
+  }
+  .compare:has(.choices label:nth-of-type(1) :checked) .versus:nth-child(1),
+  .compare:has(.choices label:nth-of-type(2) :checked) .versus:nth-child(2),
+  .compare:has(.choices label:nth-of-type(3) :checked) .versus:nth-child(3),
+  .compare:has(.choices label:nth-of-type(4) :checked) .versus:nth-child(4),
+  .compare:has(.choices label:nth-of-type(5) :checked) .versus:nth-child(5) {
+    .plate,
+    article {
+      rotate: none;
+      scale: none;
+      translate: none;
+      opacity: 1;
+      transition:
+        rotate 0.7s cubic-bezier(0.2, 0.8, 0.3, 1),
+        scale 0.7s cubic-bezier(0.2, 0.8, 0.3, 1),
+        translate 0.45s ease-out,
+        opacity 0.45s;
+    }
+  }
+}
+@keyframes roll-in {
+  from {
+    rotate: -50deg;
+    scale: 0.85;
   }
 }

@@ -4,7 +4,7 @@
 
 | Page | Address | What it shows |
 | --- | --- | --- |
-| Home | `/` | Search, a stall for each region with dishes, and one family compared |
+| Home | `/` | Search, a stall for each region, what Tastify is, food families, and one dish made two ways |
 | Regions | `/regions` | Every region with its countries |
 | Region | `/regions/africa` | Its countries and dishes |
 | Country | `/countries/kenya` | Its dishes |
@@ -14,13 +14,17 @@
 | Surprise me | `/surprise` | Opens a dish chosen at random |
 | Search results | `/dishes` | Matches, close matches, filters and sorting |
 | Photo credits | `/credits` | Every photographer and licence |
+| About | `/about` | What Tastify is, how dishes are chosen and where stories come from |
+| Privacy, terms and copyright | `/privacy`, `/terms`, `/copyright` | What happens to visitors' information, what to expect, and who owns what |
 | Not found | any other address | What happened, with links to the dishes and regions |
 
 ## The market street
 
 ![The homepage stalls, with South Asia open in the middle](images/home.jpg)
 
-The homepage stalls move slowly past. Each one opens as it reaches the middle and shows a line about its dish. They slow to a stop when pointed at, and can be dragged, swiped, stepped through or paused. They start paused for people who ask their device for less motion.
+The homepage stalls move slowly past. Each one opens as it reaches the middle and shows a line about its dish. Each region has four dishes, which take turns out of sight as the stalls move by themselves. They slow to a stop when pointed at, and can be dragged, swiped, stepped through or paused. They start paused for people who ask their device for less motion.
+
+Further down, the food family tiles show more of their dishes while pointed at, and "Same dish, different cooks" sets two versions of a dish side by side, with five dishes to choose from. The chooser is plain HTML and CSS, so it works without JavaScript.
 
 ## You may like
 

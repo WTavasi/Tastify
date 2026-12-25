@@ -15,13 +15,13 @@ Measured on 24 and 25 December 2026, with 60 dishes, on a MacBook.
 
 | Check | Result |
 | --- | --- |
-| Content, search, API and page tests | 150 passed |
-| Browser tests, at desktop and phone sizes | 121 passed |
-| Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 34 addresses at both sizes |
+| Content, search, API and page tests | 152 passed |
+| Browser tests, at desktop and phone sizes | 132 passed |
+| Automatic accessibility checks (WCAG 2.2 AA rules in axe) | No problems found on 35 addresses at both sizes |
 | Time to answer a search or suggestion request | About 4 to 7 ms, with the browser and server on the same computer |
-| Homepage download, before compression | 936 KB on desktop and 588 KB on a phone, mostly photos |
+| Homepage download, before compression | 982 KB on desktop and 634 KB on a phone, mostly photos |
 | Main photo on a phone, on a simulated slow connection | On the live site, about 2.5 seconds on the homepage and 1.4 on a dish page and the list of dishes (middle of three tries) |
-| JavaScript on the homepage, before compression | 25 KB |
+| JavaScript on the homepage, before compression | 28 KB |
 | Moving stalls | 60 frames a second, including with the processor slowed to a quarter of its speed |
 
 ## What is covered
@@ -36,7 +36,7 @@ Measured on 24 and 25 December 2026, with 60 dishes, on a MacBook.
 | [Outside links](../backend/tests/check-links.test.js) | Broken, working and unclear answers are told apart |
 | [Search](../backend/tests/search.test.js) | Ingredients, times, dietary needs, close matches, spelling and suggestions |
 | [Site](../backend/tests/site.test.js) | Every page and API request, bad input, security headers and caching |
-| [Browser](../frontend/tests/site.spec.js) | Search by keyboard, filters and the back button, the moving stalls, favourites, narrow phones, credits, videos, and use without JavaScript |
+| [Browser](../frontend/tests/site.spec.js) | Search by keyboard, filters and the back button, the moving stalls and tiles, favourites, narrow phones, credits, videos, and use without JavaScript |
 
 The search and site tests use a [fixed set of four dishes](../backend/tests/four-dishes.js), so they stay the same as the catalogue grows. The table's other tests use the real one.
 

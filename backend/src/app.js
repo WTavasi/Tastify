@@ -91,6 +91,7 @@ export function createApp(catalogue, { requestsPerMinute = 300, behindProxy = fa
     response.send(pages.credits(catalogue.photoCredits())),
   );
 
+  app.get('/about', (request, response) => response.send(pages.about()));
   app.get('/privacy', (request, response) => response.send(pages.privacy()));
   app.get('/terms', (request, response) => response.send(pages.terms()));
   app.get('/copyright', (request, response) => response.send(pages.copyright()));
